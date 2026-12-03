@@ -64,6 +64,7 @@
     const m = Math.floor(s / 60), r = s - m * 60;
     return `${m}:${r.toFixed(2).padStart(5, "0")}`;
   };
+  const fmtAxis = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const fmtDate = iso => {
     if (!iso) return "";
@@ -534,6 +535,7 @@
           ${rows.length > 10 ? `<button type="button" class="btn ghost on-navy more-runners" data-roster-toggle>${state.rosterAll ? "Show the top ten" : `Show all ${rows.length} runners`}</button>` : ""}
         </section>
         ${sel ? runnerCardHTML(sel) : ""}
+        ${packTrendHTML()}
       </div>`;
     chartRow = sel || null;
     const host = view.querySelector(".chart");
@@ -740,6 +742,84 @@
     if (sub === "import") wireImport();
   }
 
+  /* ---------- the pack: how tightly the team runs together ---------- */
+  // Fastest earlier mark in this event (earlier meets, past seasons, or the PR coming in).
+  function priorBest(r) {
+    const a = athletesById[r.a];
+    const before = D.results.filter(x => x.a === r.a && x.event === r.event && x.t != null && x.m !== r.m && (meetsById[x.m].season < SEASON || meetOrder[x.m] < meetOrder[r.m])).map(x => x.t);
+    if (a && a.startPR && a.startPR.event === r.event) before.push(a.startPR.t);
+    return before.length ? Math.min(...before) : null;
+  }
+
+  // The event most of this team ran at the meet (5K wins a tie).
+  function mainEvent(mid, g) {
+    const n = ev => D.results.filter(r => r.m === mid && r.event === ev && r.t != null && athletesById[r.a] && athletesById[r.a].gender === g).length;
+    return n("3K") > n("5K") ? "3K" : "5K";
+  }
+
+  function pack(mid, g, ev) {
+    const rs = D.results.filter(r => r.m === mid && r.event === ev && r.t != null && athletesById[r.a] && athletesById[r.a].gender === g).sort((p, q) => p.t - q.t);
+    if (!rs.length) return null;
+    const top = rs.slice(0, 5).map(r => r.t);
+    const full = top.length === 5;
+    return { rs, n: rs.length, avg: full ? top.reduce((s, x) => s + x, 0) / 5 : null, split: full ? top[4] - top[0] : null };
+  }
+
+  // One dot per runner on a shared time axis: scorers, then the 6th and 7th runners.
+  function stripHTML(rs, lo, hi, opts) {
+    const pos = t => Math.max(0, Math.min(100, ((t - lo) / (hi - lo)) * 100));
+    const dots = rs.slice(0, opts.limit || rs.length).map((r, i) => {
+      const a = athletesById[r.a];
+      return `<i class="${i < 5 ? "sc" : i < 7 ? "d67" : ""}" style="left:${pos(r.t).toFixed(2)}%" title="${i + 1}. ${esc(a.first)} ${esc(a.last)} · ${fmt(r.t)}"></i>`;
+    }).reverse().join("");
+    const label = rs.slice(0, 5).map(r => `${athletesById[r.a].first} ${fmt(r.t)}`).join(", ");
+    return `<div class="strip" role="img" aria-label="Scoring five: ${esc(label)}">${dots}${opts.axis ? `<span class="lo">${fmtAxis(lo)}</span><span class="hi">${fmtAxis(hi)}</span>` : ""}</div>`;
+  }
+
+  function packSummaryHTML(m, g) {
+    const ev = mainEvent(m.id, g);
+    const p = pack(m.id, g, ev);
+    if (!p) return "";
+    const other = D.results.some(r => r.m === m.id && r.event !== ev && r.t != null && athletesById[r.a] && athletesById[r.a].gender === g);
+    const drops = p.rs.map(r => ({ r, pb: priorBest(r) })).filter(x => x.pb != null && x.r.t < x.pb)
+      .map(x => ({ a: athletesById[x.r.a], d: x.r.t - x.pb })).sort((x, y) => x.d - y.d);
+    const lo = Math.floor((p.rs[0].t - 5) / 5) * 5, hi = Math.ceil((p.rs[p.n - 1].t + 5) / 5) * 5;
+    const gains = drops.slice(0, 3).map(x => `<b>${esc(x.a.first)} ${esc(x.a.last)}</b> <em>${fmtDelta(x.d)}</em>`).join(" · ");
+    return `<div class="pack">
+      <dl class="pack-fig">
+        <div><dt>Top-5 avg</dt><dd>${p.avg != null ? fmt(p.avg) : "—"}</dd></div>
+        <div><dt>1–5 split</dt><dd>${p.split != null ? p.split.toFixed(1) + "s" : "—"}</dd></div>
+        <div><dt>Finishers</dt><dd>${p.n}</dd></div>
+        <div><dt>PRs</dt><dd>${drops.length}</dd></div>
+      </dl>
+      ${stripHTML(p.rs, lo, hi, { axis: true })}
+      <p class="pack-note">${p.avg == null ? `Only ${p.n} ${ev} finisher${p.n === 1 ? "" : "s"}, so no team score. ` : ""}${other ? `Team figures count ${ev} runners only. ` : ""}${gains ? `Biggest PR drops: ${gains}` : "No PRs at this meet."}</p>
+    </div>`;
+  }
+
+  function packTrendHTML() {
+    const G = state.gender === "girls" ? "Girls" : "Boys";
+    const rows = D.meets.filter(m => m.season === SEASON)
+      .map(m => ({ m, p: pack(m.id, state.gender, state.event) }))
+      .filter(x => x.p && x.p.avg != null);
+    if (!rows.length) return "";
+    const lo = Math.floor((Math.min(...rows.map(x => x.p.rs[0].t)) - 5) / 15) * 15;
+    const hi = Math.ceil((Math.max(...rows.map(x => x.p.rs[Math.min(6, x.p.n - 1)].t)) + 5) / 15) * 15;
+    const tightest = rows.reduce((p, q) => (q.p.split < p.p.split ? q : p));
+    const li = rows.map(({ m, p }) => `<li class="pt-row${m === tightest.m ? " best" : ""}">
+        <span class="pt-name"><a href="#meets/${esc(m.id)}">${esc(shortMeet(m.name))}</a>${m.fast ? ' <span class="fastnote">fast course</span>' : ""}<small>${m.date ? fmtDate(m.date) + " · " : ""}${p.n} ran</small></span>
+        ${stripHTML(p.rs, lo, hi, { limit: 7 })}
+        <span class="pt-num">${fmt(p.avg)}</span>
+        <span class="pt-num">${p.split.toFixed(1)}s</span>
+      </li>`).join("");
+    return `<section class="panel pack-trend" aria-labelledby="pt-title">
+      <h2 id="pt-title">${G} ${state.event} pack by meet</h2>
+      <p>Each row is one meet: dark dots are the scoring five, light dots the 6th and 7th runners. A shorter spread means a tighter pack. Tightest so far: ${esc(shortMeet(tightest.m.name))} (${tightest.p.split.toFixed(1)}s). Meets with fewer than five ${state.event} finishers are left out.</p>
+      <div class="pt-row pt-head" aria-hidden="true"><span>Meet</span><span class="pt-axis"><span>${fmtAxis(lo)}</span><span>${fmtAxis(hi)}</span></span><span class="pt-num">Top-5 avg</span><span class="pt-num">1–5 split</span></div>
+      <ol class="pt-list">${li}</ol>
+    </section>`;
+  }
+
   function meetResultsHTML(m) {
     if (!m) return `<section class="panel"><p>No meets yet.</p></section>`;
     const prior0 = D.meets.find(x => x.season === SEASON - 1 && x.name === m.name);
@@ -765,7 +845,7 @@
           <span class="mx2">${pr ? '<b class="prb">PR</b>' : ""}${d != null ? `<em class="${d < 0 ? "up" : "dn"}">${fmtDelta(d)}</em>` : ""}</span>
         </a></li>`;
       }).join("");
-      return `<h3 class="gh">${g === "girls" ? "Girls" : "Boys"} · ${rs.length} runner${rs.length === 1 ? "" : "s"}</h3><ol class="stack">${rows}</ol>`;
+      return `<h3 class="gh">${g === "girls" ? "Girls" : "Boys"} · ${rs.length} runner${rs.length === 1 ? "" : "s"}</h3>${packSummaryHTML(m, g)}<ol class="stack">${rows}</ol>`;
     };
     const body = board("girls") + board("boys");
     return `<section class="board meet-board" aria-labelledby="meet-title">

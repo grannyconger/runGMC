@@ -540,3 +540,48 @@ svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-widt
   .blank > .st { grid-area: st; justify-self: start; display: flex; gap: 8px; align-items: center; margin-top: 4px; }
   .detail { grid-template-columns: 1fr; }
 }
+
+/* ---------- The pack: team summary on a meet, and pack by meet on Season ---------- */
+.pack { margin: 0 0 12px; padding: 12px 16px 10px; background: var(--navy-hi); border-radius: 8px; }
+.pack-fig { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 8px; }
+.pack-fig div { min-width: 0; }
+.pack-fig dt { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--sky); white-space: nowrap; }
+.pack-fig dd { margin: 3px 0 0; font: 700 20px/1.1 var(--display); letter-spacing: .03em; font-variant-numeric: tabular-nums; color: var(--white); }
+.strip { position: relative; height: 22px; margin: 0 7px; }
+.strip::before { content: ""; position: absolute; left: -7px; right: -7px; top: 10px; border-top: 2px solid rgba(191, 223, 239, .3); }
+.strip i { position: absolute; top: 4px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--light); border: 2px solid var(--navy-hi); opacity: .75; }
+.strip i.d67 { background: var(--sky); opacity: 1; }
+.strip i.sc { background: var(--gold); opacity: 1; }
+.pack .strip { height: 40px; }
+.strip .lo, .strip .hi { position: absolute; top: 24px; font-size: 12px; color: var(--light); font-variant-numeric: tabular-nums; }
+.strip .lo { left: -7px; } .strip .hi { right: -7px; }
+.pack-note { margin: 2px 0 0; font-size: 13px; color: var(--light); }
+.pack-note b { color: var(--white); font-weight: 600; }
+.pack-note em { font-style: normal; font-weight: 700; color: #8FE0A8; }
+
+.pack-trend { grid-column: 2; }
+.pt-list { list-style: none; margin: 0; padding: 0; }
+.pt-row { display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) 84px 76px; gap: 0 18px; align-items: center; padding: 8px 0; border-top: 1px solid var(--plate); }
+.pt-row.best { background: var(--gold-soft); margin: 0 -10px; padding: 8px 10px; border-radius: 6px; }
+.pt-head { border-top: 0; padding-top: 2px; font: 500 12px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--gray); }
+.pt-axis { display: flex; justify-content: space-between; font-family: var(--text); letter-spacing: 0; text-transform: none; font-variant-numeric: tabular-nums; }
+.pt-name { min-width: 0; display: grid; }
+.pt-name a { color: var(--navy); font-weight: 700; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pt-name a:hover { text-decoration: underline; }
+.pt-name small { font-size: 13px; color: var(--ink-2); }
+.pt-name .fastnote { font-size: 12px; font-weight: 600; color: var(--fast-ink); }
+.pt-num { text-align: right; font: 700 16px/1 var(--display); letter-spacing: .03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pt-head .pt-num { font: 500 12px/1 var(--display); letter-spacing: .1em; }
+.pack-trend .strip::before { border-top-color: var(--line); }
+.pack-trend .strip i { border-color: var(--white); background: var(--light); opacity: 1; }
+.pack-trend .strip i.sc { background: var(--royal); }
+.pack-trend .pt-row.best .strip i { border-color: var(--gold-soft); }
+
+@media (max-width: 760px) {
+  .pack { padding: 10px 12px 8px; margin: 0 6px 12px; }
+  .pack-fig { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; }
+  .pt-row { grid-template-columns: minmax(0, 1fr) auto auto; gap: 6px 14px; }
+  .pt-row > .strip { grid-column: 1 / -1; order: 4; }
+  .pt-head > .pt-axis { display: none; }
+  .pack-trend { grid-column: auto; }
+}

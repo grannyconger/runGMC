@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#E3E9EE;font:15px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1C3664}
+.top{height:64px;background:#1C3664;display:flex;align-items:center;padding:0 32px;gap:40px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;font:600 18px Oswald;letter-spacing:.06em;text-transform:uppercase}
+.seal{width:40px;height:40px;border-radius:50%;background:#BFDFEF;border:3px solid #A7A9AC;display:grid;place-items:center;color:#1C3664;font:600 11px Oswald}
+.tabs{display:flex;gap:4px;height:100%}
+.tabs a{display:flex;align-items:center;padding:0 18px;color:#BFDFEF;font:500 15px Oswald;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:4px solid transparent}
+.tabs a.on{color:#fff;border-bottom-color:#F1A42B}
+.who{margin-left:auto;color:#BFDFEF;font-size:13px}
+.bar{height:68px;background:#BFDFEF;display:flex;align-items:center;padding:0 32px;gap:14px;border-bottom:1px solid #9CC6DE}
+.seg{display:flex;background:#fff;border-radius:6px;padding:3px;border:1px solid #9CC6DE}
+.seg b{padding:7px 16px;border-radius:4px;font:500 14px Oswald;letter-spacing:.06em;text-transform:uppercase;color:#2755A2}
+.seg b.on{background:#1C3664;color:#fff}
+.sel{background:#fff;border:1px solid #9CC6DE;border-radius:6px;padding:8px 12px;font-size:14px;min-width:120px}
+.sel small{display:block;font-size:10px;color:#5C676F;text-transform:uppercase;letter-spacing:.08em}
+.tog{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:14px}
+.sw{width:42px;height:24px;background:#2755A2;border-radius:12px;position:relative}.sw:after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;background:#fff;border-radius:50%}
+.main{display:grid;grid-template-columns:1fr 360px;gap:28px;padding:24px 32px;height:768px}
+.board{background:#1C3664;border-radius:10px;padding:20px 22px 0;overflow:hidden;position:relative}
+.bh{display:flex;justify-content:space-between;align-items:baseline;color:#fff;margin-bottom:14px}
+.bh h1{font:600 26px Oswald;letter-spacing:.07em;text-transform:uppercase}
+.bh span{color:#79B6E0;font-size:13px}
+.plate{display:grid;grid-template-columns:52px 118px 1fr 64px 1fr 108px;align-items:center;height:46px;margin-bottom:6px;background:#E9EEF2;border-radius:3px;padding:0 14px;font:500 15px Oswald;letter-spacing:.05em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.plate .r{color:#5C676F}.plate .t{font-weight:600}.plate .m,.plate .d{font:400 13px "Helvetica Neue",Helvetica,sans-serif;text-transform:none;letter-spacing:0;color:#3d4a56}
+.plate .y{color:#5C676F}
+.plate.cur{box-shadow:inset 4px 0 0 #2755A2}
+.plate.rec{background:#F1A42B;color:#1C3664}
+.plate.rec .m,.plate.rec .d,.plate.rec .r,.plate.rec .y{color:#1C3664}
+.blank{display:grid;grid-template-columns:52px 118px 1fr 64px 1fr 108px;align-items:center;height:52px;margin-bottom:6px;border:2px dashed #79B6E0;border-radius:3px;padding:0 14px;color:#fff;font:500 15px Oswald;letter-spacing:.05em;text-transform:uppercase}
+.blank .m{font:400 13px Helvetica,sans-serif;text-transform:none;letter-spacing:0;color:#BFDFEF}
+.stamp{font:600 11px Oswald;letter-spacing:.12em;color:#1C3664;background:#79B6E0;padding:3px 7px;border-radius:2px;justify-self:start}
+.side{display:flex;flex-direction:column;gap:20px}
+.card{background:#fff;border-radius:10px;padding:18px 20px;border:1px solid #C9D6E0}
+.card h2{font:600 16px Oswald;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.card p.sub{font-size:13px;color:#5C676F;margin-bottom:12px}
+.q{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-top:1px solid #E3E9EE;font-size:14px}
+.q b{font:600 15px Oswald;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.q em{font-style:normal;font-size:12px;color:#5C676F}
+.q .rk{grid-row:span 2;align-self:center;font:600 13px Oswald;color:#fff;background:#2755A2;border-radius:4px;padding:6px 10px}
+.btn{display:inline-block;margin-top:12px;background:#1C3664;color:#fff;font:500 14px Oswald;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px;border-radius:6px}
+.rail{display:flex;align-items:flex-end;gap:3px;height:70px;margin-top:6px}
+.rail i{flex:1;background:#BFDFEF;border-radius:2px 2px 0 0}.rail i.c{background:#2755A2}
+.rl{display:flex;justify-content:space-between;font-size:11px;color:#5C676F;margin-top:6px}
+.fast{font-size:12px;color:#F1A42B;font-weight:600}
+</style></head><body>
+<header class="top"><div class="brand"><div class="seal">GMC</div>GMC Cross Country</div>
+<nav class="tabs"><a>Season</a><a>Athletes</a><a>Meets</a><a class="on">Records</a></nav><div class="who">Coach view · notes private</div></header>
+<div class="bar"><div class="seg"><b>Boys</b><b class="on">Girls</b></div>
+<div class="sel"><small>Event</small>5000m XC</div><div class="sel"><small>Era</small>All years · 2010–2026</div><div class="sel"><small>Show</small>Best per athlete</div>
+<div class="tog">Count Starlight (fast course)<div class="sw"></div></div></div>
+<main class="main">
+<section class="board">
+<div class="bh"><h1>Girls 5K · All-time</h1><span>188 marks · 2010–2026 · current runners marked</span></div>
+<div class="blank"><span>1</span><span>17:42.47</span><span>Ally Hyman</span><span>'29</span><span class="m">Starlight · Oct 17, 2026 <span class="fast">· fast course</span></span><span class="stamp">Unconfirmed</span></div>
+<div class="plate rec"><span class="r">2</span><span class="t">18:11.40</span><span>Morgan Summey</span><span class="y">'19</span><span class="m">Greenville County Champs</span><span class="d">Oct 20, 2018</span></div>
+<div class="plate"><span class="r">3</span><span class="t">18:27.20</span><span>Hattie Jennings</span><span class="y">'23</span><span class="m">Lake Murray Invitational</span><span class="d">Sep 17, 2022</span></div>
+<div class="plate"><span class="r">4</span><span class="t">18:29.33</span><span>Elizabeth Markwell</span><span class="y">'25</span><span class="m">Greenville County Champs</span><span class="d">Oct 29, 2022</span></div>
+<div class="plate"><span class="r">5</span><span class="t">18:29.57</span><span>Sofia DiPasqua</span><span class="y">'24</span><span class="m">Greenville County Champs</span><span class="d">Oct 29, 2022</span></div>
+<div class="plate"><span class="r">6</span><span class="t">18:41.53</span><span>Sierra Connor</span><span class="y">'26</span><span class="m">Greenville County Champs</span><span class="d">Nov 1, 2025</span></div>
+<div class="plate cur"><span class="r">7</span><span class="t">18:43.78</span><span>Ella Hammon</span><span class="y">'28</span><span class="m">Woodmont Invitational</span><span class="d">Oct 4, 2025</span></div>
+<div class="plate"><span class="r">8</span><span class="t">18:55.99</span><span>Lowndes Smith</span><span class="y">'26</span><span class="m">Greenville County Champs</span><span class="d">Nov 2, 2024</span></div>
+<div class="plate"><span class="r">9</span><span class="t">19:16.30</span><span>Lexie Shenton</span><span class="y">'26</span><span class="m">The VA XC Showcase</span><span class="d">Oct 18, 2025</span></div>
+<div class="plate"><span class="r">10</span><span class="t">19:20.64</span><span>Leah Trusty</span><span class="y">'20</span><span class="m">Lake Murray Invitational</span><span class="d">Sep 21, 2019</span></div>
+<div class="plate"><span class="r">11</span><span class="t">19:23.56</span><span>Aysia Cooper</span><span class="y">'17</span><span class="m">Greenville County</span><span class="d">Oct 22, 2016</span></div>
+<div class="plate cur"><span class="r">12</span><span class="t">19:32.93</span><span>Bella Mair</span><span class="y">'28</span><span class="m">Yellow Jacket Invitational</span><span class="d">Sep 12, 2026</span></div>
+</section>
+<aside class="side">
+<div class="card"><h2>Waiting to engrave</h2><p class="sub">2026 marks faster than the athlete's spot on the list</p>
+<div class="q"><span>Ally Hyman <em>· Starlight</em></span><span class="rk">#1</span><b>17:42.47 <em>from #8 · 18:44.33</em></b></div>
+<div class="q"><span>Ella Hammon <em>· Starlight</em></span><span class="rk">#2</span><b>18:04.97 <em>from #7 · 18:43.78</em></b></div>
+<div class="q"><span>Bella Mair <em>· Starlight</em></span><span class="rk">#7</span><b>18:38.84 <em>from #12</em></b></div>
+<div class="q"><span>Natalie Dentler <em>· Starlight</em></span><span class="rk">#10</span><b>18:57.62 <em>from #17</em></b></div>
+<span class="btn">Review &amp; engrave 6</span></div>
+<div class="card"><h2>The whole list</h2><p class="sub">Marks per season · current runners in royal</p>
+<div class="rail"><i style="height:20%"></i><i style="height:30%"></i><i style="height:45%"></i><i style="height:40%"></i><i style="height:55%"></i><i style="height:60%"></i><i style="height:42%"></i><i style="height:50%"></i><i style="height:48%"></i><i style="height:38%"></i><i style="height:30%"></i><i style="height:22%"></i><i style="height:40%"></i><i style="height:35%"></i><i class="c" style="height:58%"></i><i class="c" style="height:70%"></i><i class="c" style="height:100%"></i></div>
+<div class="rl"><span>2010</span><span>2018</span><span>2026</span></div></div>
+</aside></main></body></html>

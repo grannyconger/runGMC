@@ -1,0 +1,46 @@
+{
+  "title": "Choose the Season screen layout",
+  "question": "Three structures for Season, all in the plaque world. Lock one, steer, or re-roll.",
+  "options": [
+    {
+      "id": "lineup",
+      "kind": "assigned",
+      "kicker": "THE ROLL",
+      "label": "The Lineup Board",
+      "lineage": "The varsity seven as the plaque's top section, with scoring and cut lines engraved into the board",
+      "thesis": "Season opens on the lineup: the seven varsity plates, a rule after #5 (scorers) and #7 (the cut), with JV continuing below.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B"],
+      "materials": ["plates on navy board", "engraved rules between groups", "pack panel"],
+      "viewport": "Filter band (Boys/Girls, 5K/3K, Rank by: recent form, Starlight). Board left: 7 plates with the gap to the runner ahead, start PR → first race → best, and the last three races. Right: pack split (#1–#5), changes since the last meet.",
+      "risk": "The trend lives in numbers rather than a picture, so the 'who's improving' read is slower than in a chart.",
+      "html": ".impeccable/mocks/decision/season-lineup.html"
+    },
+    {
+      "id": "dumbbell",
+      "kind": "dealt",
+      "label": "The Progress Rail",
+      "lineage": "Each plate carries its own time rail, with start, first race, best and latest marked on one team-wide scale",
+      "thesis": "Improvement is a length: every plate draws its runner from start PR to season best on the same time scale, ranked by form.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B"],
+      "materials": ["plates with an inline time rail", "shared axis", "top-seven bracket"],
+      "viewport": "Same band. A wide board whose plates each hold a rail from 15:00 to 20:00: hollow ring = start PR, small tick = first 2026 race, filled dot = best, bar = gain. A gold bracket marks the top seven.",
+      "risk": "Dense, and the rails need a legend the first time; on phones the rail shortens to a gain bar.",
+      "html": ".impeccable/mocks/decision/season-rail.html"
+    },
+    {
+      "id": "detail",
+      "kind": "dealt",
+      "label": "Roster + Runner Chart",
+      "lineage": "A ranked roster column beside a large progression chart for whichever runner is selected",
+      "thesis": "Pick a runner from the ranked roster and see their whole season charted, 2026 against 2025 at the same meets.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B"],
+      "materials": ["narrow plate column", "line chart", "baseline reference lines"],
+      "viewport": "Left: a narrow board of ranked plates (name, form, gap) with the top seven bracketed. Right: the selected runner's chart (2026 line, 2025 dashed, start PR and first-race lines) with their meet table below.",
+      "risk": "Only one runner's trend at a time; comparing the team means clicking through.",
+      "html": ".impeccable/mocks/decision/season-detail.html"
+    }
+  ],
+  "reroll": true,
+  "buildPath": {"value": "code"},
+  "steer": true
+}

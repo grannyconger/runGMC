@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#BFDFEF;font:15px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1C3664}
+.top{height:60px;display:flex;align-items:center;padding:0 36px;gap:36px;background:#fff;border-bottom:3px solid #1C3664}
+.brand{font:700 20px Oswald;letter-spacing:.05em;text-transform:uppercase}
+.tabs{display:flex;gap:26px}.tabs a{font:500 15px Oswald;letter-spacing:.08em;text-transform:uppercase;color:#2C6CAE}.tabs a.on{color:#1C3664;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.filters{margin-left:auto;display:flex;gap:10px}.chip{border:2px solid #1C3664;border-radius:20px;padding:5px 14px;font:500 13px Oswald;letter-spacing:.06em;text-transform:uppercase}.chip.on{background:#1C3664;color:#fff}
+.wrap{padding:28px 36px;display:grid;grid-template-columns:1fr 380px;gap:28px}
+.board{background:#1C3664;border:10px solid #fff;border-radius:4px;padding:22px 30px;color:#fff}
+.board h1{font:700 46px Oswald;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.board h3{text-align:center;font:500 16px Oswald;letter-spacing:.2em;color:#79B6E0;margin-bottom:18px}
+.row{display:grid;grid-template-columns:50px 140px 1fr 80px 70px;font:600 24px Oswald;letter-spacing:.06em;text-transform:uppercase;padding:7px 0;border-bottom:1px solid #2C4A80;font-variant-numeric:tabular-nums}
+.row .n{color:#79B6E0}.row .y{color:#79B6E0;font-weight:500}
+.row.pend{color:#F1A42B}
+.sheet{background:#fff;border-radius:4px;padding:20px 22px}
+.sheet h2{font:600 18px Oswald;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.li{display:grid;grid-template-columns:34px 80px 1fr 40px;padding:8px 0;border-top:1px solid #E3E9EE;font-size:14px;font-variant-numeric:tabular-nums}
+.li b{font-weight:700}.note{margin-top:14px;background:#FFF3DF;border-left:4px solid #F1A42B;padding:12px;font-size:13px}
+</style></head><body>
+<header class="top"><div class="brand">GMC Cross Country</div><nav class="tabs"><a>Season</a><a>Athletes</a><a>Meets</a><a class="on">Records</a></nav>
+<div class="filters"><span class="chip">Boys</span><span class="chip on">Girls</span><span class="chip on">5K</span><span class="chip">Starlight on</span></div></header>
+<div class="wrap">
+<section class="board"><h1>Girls Cross Country</h1><h3>ALL-TIME TOP TEN · 5000 METERS</h3>
+<div class="row pend"><span class="n">1</span><span>17:42.47</span><span>Ally Hyman</span><span class="y">'29</span><span class="y">2026</span></div>
+<div class="row"><span class="n">2</span><span>18:11.40</span><span>Morgan Summey</span><span class="y">'19</span><span class="y">2018</span></div>
+<div class="row"><span class="n">3</span><span>18:27.20</span><span>Hattie Jennings</span><span class="y">'23</span><span class="y">2022</span></div>
+<div class="row"><span class="n">4</span><span>18:29.33</span><span>Elizabeth Markwell</span><span class="y">'25</span><span class="y">2022</span></div>
+<div class="row"><span class="n">5</span><span>18:29.57</span><span>Sofia DiPasqua</span><span class="y">'24</span><span class="y">2022</span></div>
+<div class="row"><span class="n">6</span><span>18:41.53</span><span>Sierra Connor</span><span class="y">'26</span><span class="y">2025</span></div>
+<div class="row"><span class="n">7</span><span>18:43.78</span><span>Ella Hammon</span><span class="y">'28</span><span class="y">2025</span></div>
+<div class="row"><span class="n">8</span><span>18:55.99</span><span>Lowndes Smith</span><span class="y">'26</span><span class="y">2024</span></div>
+<div class="row"><span class="n">9</span><span>19:16.30</span><span>Lexie Shenton</span><span class="y">'26</span><span class="y">2025</span></div>
+<div class="row"><span class="n">10</span><span>19:20.64</span><span>Leah Trusty</span><span class="y">'20</span><span class="y">2019</span></div>
+</section>
+<aside class="sheet"><h2>11–188</h2>
+<div class="li"><span>11</span><b>19:23.56</b><span>Aysia Cooper</span><span>'17</span></div>
+<div class="li"><span>12</span><b>19:32.93</b><span>Bella Mair</span><span>'28</span></div>
+<div class="li"><span>13</span><b>19:34.60</b><span>Lilla Norvell</span><span>'21</span></div>
+<div class="li"><span>14</span><b>19:35.86</b><span>Catherine Taylor</span><span>'23</span></div>
+<div class="li"><span>15</span><b>19:36.83</b><span>Reese Houck</span><span>'27</span></div>
+<div class="li"><span>16</span><b>19:48.82</b><span>Tabi Robinson</span><span>'16</span></div>
+<div class="li"><span>17</span><b>19:53.07</b><span>Natalie Dentler</span><span>'31</span></div>
+<div class="li"><span>18</span><b>19:53.33</b><span>Lucy Smith</span><span>'25</span></div>
+<div class="note"><b>6 new marks ready for the board.</b> Hyman's 17:42.47 at Starlight (fast course) would be #1. Apply the letters?</div>
+</aside></div></body></html>

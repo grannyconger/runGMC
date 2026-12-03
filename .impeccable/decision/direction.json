@@ -1,0 +1,96 @@
+{
+  "title": "Choose the visual world for GMC Running Stats",
+  "question": "The roll assigned The Perpetual Plaque. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "The Perpetual Plaque",
+      "kicker": "THE ROLL",
+      "lineage": "School perpetual trophy plaques: a navy board with a sublimated plate added every season",
+      "thesis": "The all-time list is GMC's perpetual plaque. Every mark is an engraved plate, and a new PR waits as a blank plate until the coach engraves it.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B", "#5C676F"],
+      "materials": ["flat sublimated aluminum plates", "navy plaque board", "engraved Oswald caps", "Helvetica copy with tabular times"],
+      "viewport": "Navy top bar with the seal and four tabs. Under it, Boys/Girls, an event, an era filter and the Starlight toggle. Left two-thirds: the list as a stack of plates, with the record holder reversed and one blank plate slotted at its would-be rank. Right: 'Waiting to engrave' and an extent rail.",
+      "risk": "Turns kitsch the moment the plates get bevels, gradients or faux brushed metal; they must stay flat printed plates.",
+      "raised": [
+        {"from": "challenger-timetable", "raise": "One type size inside the plate stack: rank is carried by weight, case and a single reversed plate (the record holder), not by sizes."},
+        {"from": "challenger-ticket-wallet", "raise": "States stamp, nothing silently changes: a pending mark is stamped UNCONFIRMED, and an engraved plate records who confirmed it and when."},
+        {"from": "challenger-acetate-tabs", "raise": "The list's whole extent is always drawn: an era rail from 2010 to 2026 shows all 188 or 265 marks, where you are, and where current runners sit."}
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "The Hallway Record Board",
+      "lineage": "The painted record board outside the gym, with die-cut vinyl letters swapped by hand",
+      "thesis": "The records page as the board every athlete walks past: painted school blue, white vinyl caps, and the top ten as the board itself.",
+      "palette": ["#BFDFEF", "#1C3664", "#FFFFFF", "#2C6CAE", "#DB3826"],
+      "materials": ["painted cinderblock ground", "die-cut vinyl caps", "hand-swapped letter slots"],
+      "viewport": "A light-blue painted ground with the top ten as a big navy board panel up top and the full list below as a plain index. Pending marks show as a vinyl sheet not yet applied.",
+      "risk": "The most familiar reading of 'school records', and most runs land here; the board metaphor only stretches to the top ten.",
+      "html": ".impeccable/mocks/decision/model-pick.html"
+    },
+    {
+      "id": "challenger-timetable",
+      "kind": "challenger",
+      "catalogId": "rw-timetable-slide-rack",
+      "label": "Timetable Slide Rack",
+      "verdict": "declined",
+      "lineage": "1971 pocket airline timetable on a light table",
+      "thesis": "Every list as a raked timetable column on a lit goldenrod bed.",
+      "palette": ["#E2A72E", "#2B2F33", "#F4EFE1", "#D8432B", "#2F6B4A"],
+      "materials": ["tinted glass slides", "goldenrod stock"],
+      "viewport": "Raked columns of times sliding laterally along an 11-degree rack.",
+      "case": "Columns of times read clearly, but the rake and lateral travel fight a 265-row list, and coaches and parents don't recognize the world.",
+      "risk": "The rake costs scanability on a phone at a meet.",
+      "kept": "One type size; rank carried by weight, case and one reversed plate."
+    },
+    {
+      "id": "challenger-ticket-wallet",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-jet-age-ticket-wallet",
+      "label": "Jet-Age Ticket Wallet",
+      "verdict": "declined",
+      "lineage": "Carbon-copy airline coupons and baggage tags",
+      "thesis": "Each season as a coupon book, with meets torn off in sequence.",
+      "palette": ["#1B2A52", "#C8202F", "#FFFFFF", "#5B3F8C"],
+      "materials": ["carbon coupons", "red VOID stamps"],
+      "viewport": "One meet per coupon, with results struck in carbon numerals.",
+      "case": "A good fit for the season flow, but a travel costume on a records list, and it breaks from the GMC blues.",
+      "risk": "Reads as travel ephemera, not school athletics.",
+      "kept": "States stamp onto the entry, so nothing silently disappears."
+    },
+    {
+      "id": "challenger-acetate-tabs",
+      "kind": "challenger",
+      "catalogId": "rw-manual-acetate-tab-board",
+      "label": "Manual Acetate Tab Board",
+      "verdict": "declined",
+      "lineage": "Boxed-software manuals with colored divider boards",
+      "thesis": "Each era as a colored divider, with entries on acetate leaves above it.",
+      "palette": ["#E8622C", "#F2C230", "#2E8B57", "#2B4FB3", "#F3F1EA"],
+      "materials": ["milk acetate", "colored divider board"],
+      "viewport": "A stepped tab rail down the edge, one tab per era, sized to its extent.",
+      "case": "The extent rail is useful, but the full-hue boards drown the school palette, and the acetate layers slow the reading.",
+      "risk": "A seven-hue wheel fights the GMC brand.",
+      "kept": "The list's whole extent drawn as a rail, sized to the marks in each era."
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code"},
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "A MileSplit/Athletic.net-style results table, done at full craft.",
+    "palette": ["#FFFFFF", "#1C3664", "#2C6CAE", "#F3F5F7"],
+    "materials": ["clean sortable table", "blue links", "filter bar"],
+    "viewport": "A white page with a navy header, filter chips and one sortable table of rank, time, athlete, year, meet and date.",
+    "risk": "Indistinguishable from the sites the coach already uses, so it is the spreadsheet with nicer fonts.",
+    "html": ".impeccable/mocks/decision/canon.html"
+  },
+  "steer": true
+}

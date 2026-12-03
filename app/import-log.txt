@@ -1,0 +1,11 @@
+FIXED time '17.06.42' -> 17:06.42 at Boys!J11
+FIXED time '18:00.0' -> 18:00.00 at Boys!AB13
+FIXED name 'Moynihan, Conner ' -> 'Moynihan, Conner' at Boys!A16
+FIXED time '13.29.32' -> 13:29.32 at Boys!C27
+FIXED time '20:53.3' -> 20:53.30 at Girls!AB8
+FIXED time '24:06.20\t' -> 24:06.20 at Girls!M9
+FIXED name 'Nye. McKinley' -> 'Nye, McKinley' at Girls!A14
+SKIPPED unreadable value 'f' at Girls!U17
+SKIPPED stray values in empty row Girls!42: V42='30:09.30'
+SKIPPED stray values in empty row Girls!45: V45='24:08.26'
+FIXED all-time name 'Taylor Wallace' -> 'Tyler Wallace' (correction in column F)

@@ -1,0 +1,101 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "helvetica",
+        "createdAt": "2026-11-28T17:26:32.525Z",
+        "reason": "Brand commitment: the official GMC branding board (brand/GMC_Branding_Board.pdf) specifies Helvetica for copy"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-28T17:26:32.544Z",
+        "reason": "Spent decision-round sketch, not shipped UI; direction already chosen"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-28T17:26:32.559Z",
+        "reason": "Spent decision-round sketch, not shipped UI; direction already chosen"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-28T17:26:32.572Z",
+        "reason": "Spent decision-round sketch, not shipped UI; direction already chosen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-28T17:40:37.586Z",
+        "reason": "Spent decision-round sketch written before DESIGN.md existed; not shipped UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-28T17:40:37.606Z",
+        "reason": "Spent decision-round sketch written before DESIGN.md existed; not shipped UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-28T17:40:37.621Z",
+        "reason": "Spent decision-round sketch written before DESIGN.md existed; not shipped UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "neue\",helvetica,arial,sans-serif",
+        "createdAt": "2026-11-28T17:49:43.859Z",
+        "reason": "False positive: DESIGN.md declares Helvetica Neue/Helvetica/Arial as the body font (brand board); detector mis-parses the quoted stack"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/season-lineup.html"
+        ],
+        "createdAt": "2026-11-28T18:02:12.824Z",
+        "reason": "Spent decision-round sketch, not shipped UI; layout already chosen"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/season-rail.html"
+        ],
+        "createdAt": "2026-11-28T18:02:12.843Z",
+        "reason": "Spent decision-round sketch, not shipped UI; layout already chosen"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/season-detail.html"
+        ],
+        "createdAt": "2026-11-28T18:02:12.859Z",
+        "reason": "Spent decision-round sketch, not shipped UI; layout already chosen"
+      }
+    ]
+  }
+}

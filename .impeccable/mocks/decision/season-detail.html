@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#EEF3F6;font:15px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1C3664}
+.top{height:64px;background:#1C3664;display:flex;align-items:center;padding:0 32px;gap:36px;color:#fff}
+.brand{font:600 19px Oswald;letter-spacing:.06em;text-transform:uppercase}
+.tabs{display:flex;height:100%}.tabs a{display:flex;align-items:center;padding:4px 18px 0;font:500 15px Oswald;letter-spacing:.09em;text-transform:uppercase;color:#BFDFEF;border-bottom:4px solid transparent}.tabs a.on{color:#fff;border-color:#F1A42B}
+.band{background:#BFDFEF;padding:12px 32px;display:flex;gap:12px;align-items:center;border-bottom:1px solid #A9CFE4}
+.seg{display:flex;background:#fff;border:1px solid #9CC6DE;border-radius:8px;padding:3px}.seg b{padding:8px 16px;border-radius:6px;font:500 14px Oswald;letter-spacing:.08em;text-transform:uppercase;color:#2755A2}.seg b.on{background:#1C3664;color:#fff}
+.f{background:#fff;border:1px solid #9CC6DE;border-radius:8px;padding:5px 10px 6px;font-size:14px;min-width:150px}.f small{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#56616A;text-transform:uppercase}
+.main{display:grid;grid-template-columns:440px 1fr;gap:28px;padding:24px 32px}
+.board{background:#1C3664;border-radius:10px;padding:18px 18px 10px;color:#fff}
+.board h1{font:600 22px Oswald;letter-spacing:.07em;text-transform:uppercase;margin-bottom:10px}
+.p{display:grid;grid-template-columns:30px 1fr 86px 56px;gap:0 10px;align-items:center;min-height:44px;padding:0 14px;margin-bottom:6px;border-radius:3px;background:#BFDFEF;color:#1C3664;font:500 15px Oswald;letter-spacing:.05em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.p .t{font-weight:700}.p .n{font-weight:600}.p .g{color:#3A4855;font-weight:400;text-align:right}
+.p.sel{background:#fff;box-shadow:0 0 0 3px #F1A42B}.p.jv{background:#E9EEF2}
+.rule{margin:4px 0 10px;font:600 11px Oswald;letter-spacing:.14em;color:#F1A42B;border-bottom:1px solid #F1A42B;padding-bottom:4px}
+.card{background:#fff;border:1px solid #C9D6E0;border-radius:10px;padding:20px 24px}
+.ch{display:flex;justify-content:space-between;align-items:baseline}.ch h2{font:600 26px Oswald;letter-spacing:.06em;text-transform:uppercase}.ch span{font-size:14px;color:#56616A}
+.stats{display:flex;gap:36px;margin:14px 0 8px}.stats div{font-size:12px;color:#56616A;text-transform:uppercase;letter-spacing:.06em;font-weight:700}.stats b{display:block;font:700 22px Oswald;color:#1C3664;letter-spacing:.03em}
+.mt{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums;font-size:14px}.mt td,.mt th{padding:6px 8px;border-top:1px solid #E9EEF2;text-align:left}.mt th{font-size:11px;color:#56616A;text-transform:uppercase;letter-spacing:.06em}
+.up{color:#1F6B3A;font-weight:600}.dn{color:#B8261C;font-weight:600}
+</style></head><body>
+<div class="top"><div class="brand">GMC Cross Country</div><div class="tabs"><a class="on">Season</a><a>Athletes</a><a>Meets</a><a>Records</a></div></div>
+<div class="band"><div class="seg"><b class="on">Boys</b><b>Girls</b></div><div class="f"><small>Event</small>5000m XC</div><div class="f"><small>Rank by</small>Recent form (best of last 3)</div></div>
+<div class="main"><section class="board"><h1>Boys · by form</h1>
+<div class="p sel"><span>1</span><span class="n">Ryan Morris</span><span class="t">15:13.35</span><span class="g">—</span></div>
+<div class="p"><span>2</span><span class="n">Liam McBryde</span><span class="t">15:20.42</span><span class="g">+7.1</span></div>
+<div class="p"><span>3</span><span class="n">Griffin Wenger</span><span class="t">15:59.26</span><span class="g">+38.8</span></div>
+<div class="p"><span>4</span><span class="n">Jackson Dunne</span><span class="t">16:04.36</span><span class="g">+5.1</span></div>
+<div class="p"><span>5</span><span class="n">Maxwell Milani</span><span class="t">16:11.47</span><span class="g">+7.1</span></div>
+<div class="p"><span>6</span><span class="n">Tyler Wallace</span><span class="t">16:46.71</span><span class="g">+35.2</span></div>
+<div class="p"><span>7</span><span class="n">Holden Sanderson</span><span class="t">16:47.49</span><span class="g">+0.8</span></div>
+<div class="rule">VARSITY CUT</div>
+<div class="p jv"><span>8</span><span class="n">Jabin Hughey</span><span class="t">17:05.99</span><span class="g">+18.5</span></div>
+<div class="p jv"><span>9</span><span class="n">Heyward Smith</span><span class="t">17:08.93</span><span class="g">+2.9</span></div>
+<div class="p jv"><span>10</span><span class="n">Brayden Tiernan</span><span class="t">17:39.67</span><span class="g">+30.7</span></div>
+</section>
+<section class="card"><div class="ch"><h2>Ryan Morris · '29</h2><span>7 races · Runner of the Week, Low Country</span></div>
+<div class="stats"><div>Start PR<b>16:40.48</b></div><div>First 2026<b>17:12.55</b></div><div>Season best<b>15:13.35</b></div><div>Gain from start<b class="up">−1:27.1</b></div></div>
+<svg width="900" height="300" viewBox="0 0 900 300" style="display:block">
+<g stroke="#E9EEF2"><line x1="50" y1="40" x2="880" y2="40"/><line x1="50" y1="100" x2="880" y2="100"/><line x1="50" y1="160" x2="880" y2="160"/><line x1="50" y1="220" x2="880" y2="220"/><line x1="50" y1="280" x2="880" y2="280"/></g>
+<g font-size="12" fill="#56616A" font-family="Helvetica"><text x="0" y="44">15:00</text><text x="0" y="104">16:00</text><text x="0" y="164">17:00</text><text x="0" y="224">18:00</text><text x="0" y="284">19:00</text></g>
+<line x1="50" x2="880" y1="140" y2="140" stroke="#56616A" stroke-dasharray="4 4"/><text x="760" y="134" font-size="12" fill="#56616A">Start PR 16:40.48</text>
+<polyline fill="none" stroke="#9CC6DE" stroke-width="2" stroke-dasharray="6 5" points="70,238 150,235 520,248 820,140"/>
+<polyline fill="none" stroke="#2755A2" stroke-width="3" points="70,172 150,133 250,120 340,204 450,53 560,149 650,103"/>
+<g fill="#2755A2"><circle cx="70" cy="172" r="5"/><circle cx="150" cy="133" r="5"/><circle cx="250" cy="120" r="5"/><circle cx="340" cy="204" r="5"/><circle cx="560" cy="149" r="5"/><circle cx="650" cy="103" r="5"/></g><circle cx="450" cy="53" r="7" fill="#F1A42B" stroke="#1C3664" stroke-width="2"/>
+</svg>
+<table class="mt"><tr><th>Meet</th><th>2026</th><th>2025 same meet</th><th>Change</th></tr>
+<tr><td>Eye Opener</td><td>17:12.55</td><td>18:15.20</td><td class="up">−1:02.7</td></tr><tr><td>Starlight · fast</td><td>15:13.35</td><td>—</td><td></td></tr><tr><td>Greenville County</td><td>16:02.68</td><td>16:40.48</td><td class="up">−37.8</td></tr></table>
+</section></div></body></html>

@@ -1,0 +1,46 @@
+{
+  "title": "Choose the Athletes page layout",
+  "question": "Three structures for Athletes, all in the plaque style. Lock one, steer, or re-roll.",
+  "options": [
+    {
+      "id": "roll",
+      "kind": "assigned",
+      "kicker": "THE ROLL",
+      "label": "Team Roll by Class",
+      "lineage": "The roster as name plates grouped by graduating class, opening in place into a full profile",
+      "thesis": "Find your runner the way a team photo is arranged, by class year, and their profile opens right under their row.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B"],
+      "materials": ["name plates in class rows", "in-place profile drawer", "search"],
+      "viewport": "Band: Boys/Girls, search. Board: class rows (Class of 2027, 2028, 2029...), each a wrap of name plates showing name and 5K PR. The selected runner's profile opens under their row: PRs by event, the season chart and the race history.",
+      "risk": "On a phone, the profile opening mid-list pushes the rest of the roster far down.",
+      "html": ".impeccable/mocks/decision/athletes-roll.html"
+    },
+    {
+      "id": "plaque",
+      "kind": "dealt",
+      "label": "Personal Plaque",
+      "lineage": "Each runner gets their own plaque: PR plates per event on top, then a board row per season",
+      "thesis": "A runner's page is their own small plaque: one plate per event PR, their all-time list rank stamped, and every season's races below.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B"],
+      "materials": ["PR plates per event", "season boards", "all-time rank stamp"],
+      "viewport": "Left: a narrow roster list to switch runners. Right: the runner's navy plaque: name and class, PR plates (5K, 3K, later track), an all-time list stamp, then 2026 and 2025 season rows with each race.",
+      "risk": "More navy on screen; the season chart is smaller than on Season.",
+      "html": ".impeccable/mocks/decision/athletes-plaque.html"
+    },
+    {
+      "id": "parent",
+      "kind": "dealt",
+      "label": "Parent-first Summary",
+      "lineage": "A plain-language headline about the runner's season, with the numbers underneath",
+      "thesis": "Open with the story a parent wants (fastest ever, how much they improved, where they rank) in plain sentences, then the details.",
+      "palette": ["#1C3664", "#BFDFEF", "#E9EEF2", "#2755A2", "#F1A42B"],
+      "materials": ["headline summary", "three big facts", "race list"],
+      "viewport": "Top: runner picker. A white summary card: 'Ally ran her fastest 5K ever, 17:42.47 at Starlight, a minute faster than last year.' Three facts (best, improvement, team rank), then the season chart and race list.",
+      "risk": "The generated sentences need care for runners with only one race or no PR coming in.",
+      "html": ".impeccable/mocks/decision/athletes-parent.html"
+    }
+  ],
+  "reroll": true,
+  "buildPath": {"value": "code"},
+  "steer": true
+}

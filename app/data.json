@@ -1,0 +1,9188 @@
+{
+ "generated": "2026-11-28",
+ "season": 2026,
+ "meets": [
+  {
+   "id": "m1",
+   "name": "WNC Carnival",
+   "date": "2026-08-29",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m2",
+   "name": "WNC Carnival",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m3",
+   "name": "Eye Opener",
+   "date": "2026-09-05",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m4",
+   "name": "Eye Opener",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m5",
+   "name": "Yellow Jacket Invitational",
+   "date": "2026-09-12",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m6",
+   "name": "Yellow Jacket Invitational",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m7",
+   "name": "SCA Invitational",
+   "date": "2026-09-18",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m8",
+   "name": "SCA Invitational",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m9",
+   "name": "Travel Trip Low Country",
+   "date": "2026-09-25",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m10",
+   "name": "Travel Trip Low Country",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m11",
+   "name": "Alexander BSN Invitational",
+   "date": "2026-10-02",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m12",
+   "name": "Alexander BSN Invitational",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m13",
+   "name": "Woodmont",
+   "date": "2026-10-03",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m14",
+   "name": "Woodmont",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m15",
+   "name": "Coaches Classic",
+   "date": "2026-10-10",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m16",
+   "name": "Coaches Classic",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m17",
+   "name": "Starlight",
+   "date": "2026-10-17",
+   "season": 2026,
+   "fast": true
+  },
+  {
+   "id": "m18",
+   "name": "Starlight",
+   "date": null,
+   "season": 2025,
+   "fast": true
+  },
+  {
+   "id": "m19",
+   "name": "Regions @ Landrum",
+   "date": "2026-10-24",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m20",
+   "name": "Regions @ Landrum",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m21",
+   "name": "Greenville County",
+   "date": "2026-10-31",
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m22",
+   "name": "Greenville County",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m23",
+   "name": "State Qualifiers",
+   "date": null,
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m24",
+   "name": "State Qualifiers",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  },
+  {
+   "id": "m25",
+   "name": "State Championships",
+   "date": null,
+   "season": 2026,
+   "fast": false
+  },
+  {
+   "id": "m26",
+   "name": "State Championships",
+   "date": null,
+   "season": 2025,
+   "fast": false
+  }
+ ],
+ "athletes": [
+  {
+   "id": "liammcbryde",
+   "first": "Liam",
+   "last": "McBryde",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 958.81,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "ryanmorris",
+   "first": "Ryan",
+   "last": "Morris",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "ROW LC",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Low Country"
+    }
+   ],
+   "startPR": {
+    "t": 1000.48,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "maxwellmilani",
+   "first": "Maxwell",
+   "last": "Milani",
+   "gender": "boys",
+   "grad": 2028,
+   "note": "ROW GC",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Greenville County"
+    }
+   ],
+   "startPR": {
+    "t": 967.96,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "jacksondunne",
+   "first": "Jackson",
+   "last": "Dunne",
+   "gender": "boys",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1038.3,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "griffinwenger",
+   "first": "Griffin",
+   "last": "Wenger",
+   "gender": "boys",
+   "grad": 2028,
+   "note": "ROW SL",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Starlight"
+    }
+   ],
+   "startPR": {
+    "t": 1018.89,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "tylerwallace",
+   "first": "Tyler",
+   "last": "Wallace",
+   "gender": "boys",
+   "grad": 2027,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 992.11,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "holdensanderson",
+   "first": "Holden",
+   "last": "Sanderson",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1051.48,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "jabinhughey",
+   "first": "Jabin",
+   "last": "Hughey",
+   "gender": "boys",
+   "grad": 2028,
+   "note": "ROW WM",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Woodmont"
+    }
+   ],
+   "startPR": {
+    "t": 1037.39,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "braydentiernan",
+   "first": "Brayden",
+   "last": "Tiernan",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "WNC ROW",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "WNC Carnival"
+    }
+   ],
+   "startPR": {
+    "t": 1158.82,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "heywardsmith",
+   "first": "Heyward",
+   "last": "Smith",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "ROW LC",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Low Country"
+    }
+   ],
+   "startPR": {
+    "t": 1112.78,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "connermoynihan",
+   "first": "Conner",
+   "last": "Moynihan",
+   "gender": "boys",
+   "grad": 2031,
+   "note": "",
+   "awards": [],
+   "startPR": null
+  },
+  {
+   "id": "braxtonpeterson",
+   "first": "Braxton",
+   "last": "Peterson",
+   "gender": "boys",
+   "grad": 2030,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 1167.2,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "gabrielhaldeman",
+   "first": "Gabriel",
+   "last": "Haldeman",
+   "gender": "boys",
+   "grad": 2030,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 1218.1,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "mylesverploegen",
+   "first": "Myles",
+   "last": "Verploegen",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "Course PR",
+   "awards": [],
+   "startPR": {
+    "t": 1242.77,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "camerondunne",
+   "first": "Cameron",
+   "last": "Dunne",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "ROW WNC",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "WNC Carnival"
+    }
+   ],
+   "startPR": {
+    "t": 1233.67,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "parkermckay",
+   "first": "Parker",
+   "last": "McKay",
+   "gender": "boys",
+   "grad": 2030,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1227.27,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "henryinman",
+   "first": "Henry",
+   "last": "Inman",
+   "gender": "boys",
+   "grad": 2027,
+   "note": "ROW SCA",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "SCA"
+    }
+   ],
+   "startPR": {
+    "t": 1266.9,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "lowensmith",
+   "first": "Lowen",
+   "last": "Smith",
+   "gender": "boys",
+   "grad": 2030,
+   "note": "ROW YJ",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Yellow Jacket"
+    }
+   ],
+   "startPR": {
+    "t": 732.31,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "liambrockinton",
+   "first": "Liam",
+   "last": "Brockinton",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1375.18,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "benjihorst",
+   "first": "Benji",
+   "last": "Horst",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": null
+  },
+  {
+   "id": "griffinharris",
+   "first": "Griffin",
+   "last": "Harris",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1330.72,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "kevinguerrero",
+   "first": "Kevin",
+   "last": "Guerrero",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 809.32,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "gabekinsman",
+   "first": "Gabe",
+   "last": "Kinsman",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 732.39,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "graysmith",
+   "first": "Gray",
+   "last": "Smith",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 819.64,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "hudsonwetterlund",
+   "first": "Hudson",
+   "last": "Wetterlund",
+   "gender": "boys",
+   "grad": 2030,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 758.94,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "coleharrison",
+   "first": "Cole",
+   "last": "Harrison",
+   "gender": "boys",
+   "grad": 2028,
+   "note": "Course PR",
+   "awards": [],
+   "startPR": {
+    "t": 1410.0,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "jeffreytownsend",
+   "first": "Jeffrey",
+   "last": "Townsend",
+   "gender": "boys",
+   "grad": 2027,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 829.89,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "davidgraham",
+   "first": "David",
+   "last": "Graham",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1491.77,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "andrewweber",
+   "first": "Andrew",
+   "last": "Weber",
+   "gender": "boys",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 973.41,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "allyhyman",
+   "first": "Ally",
+   "last": "Hyman",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "ROW GC",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Greenville County"
+    }
+   ],
+   "startPR": {
+    "t": 1124.33,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "ellahammon",
+   "first": "Ella",
+   "last": "Hammon",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "ROW GC",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Greenville County"
+    }
+   ],
+   "startPR": {
+    "t": 1123.78,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "bellamair",
+   "first": "Bella",
+   "last": "Mair",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "EYE ROW",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Eye Opener"
+    }
+   ],
+   "startPR": {
+    "t": 1174.31,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "nataliedentler",
+   "first": "Natalie",
+   "last": "Dentler",
+   "gender": "girls",
+   "grad": 2031,
+   "note": "ROW YJ",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Yellow Jacket"
+    }
+   ],
+   "startPR": {
+    "t": 1270.16,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "adajennings",
+   "first": "Ada",
+   "last": "Jennings",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "ROW BSN",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Alexander BSN"
+    }
+   ],
+   "startPR": {
+    "t": 1282.59,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "nelliemenk",
+   "first": "Nellie",
+   "last": "Menk",
+   "gender": "girls",
+   "grad": 2032,
+   "note": "",
+   "awards": [],
+   "startPR": null
+  },
+  {
+   "id": "elianaparry",
+   "first": "Eliana",
+   "last": "Parry",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1268.52,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "marlowmcgrane",
+   "first": "Marlow",
+   "last": "McGrane",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1285.72,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "mckinleynye",
+   "first": "McKinley",
+   "last": "Nye",
+   "gender": "girls",
+   "grad": 2031,
+   "note": "WNC ROW",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "WNC Carnival"
+    }
+   ],
+   "startPR": {
+    "t": 1429.93,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "reesehouck",
+   "first": "Reese",
+   "last": "Houck",
+   "gender": "girls",
+   "grad": 2027,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 1176.83,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "kalinastrong",
+   "first": "Kalina",
+   "last": "Strong",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1564.8,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "gracejohnson",
+   "first": "Grace",
+   "last": "Johnson",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1281.64,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "emilywatts",
+   "first": "Emily",
+   "last": "Watts",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1295.21,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "merynschell",
+   "first": "Meryn",
+   "last": "Schell",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1381.32,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "bellasilletti",
+   "first": "Bella",
+   "last": "Silletti",
+   "gender": "girls",
+   "grad": 2027,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1314.28,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "reaganhouck",
+   "first": "Reagan",
+   "last": "Houck",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1352.03,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "nancorey",
+   "first": "Nan",
+   "last": "Corey",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 1399.95,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "ellorysmith",
+   "first": "Ellory",
+   "last": "Smith",
+   "gender": "girls",
+   "grad": 2027,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1225.33,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "audreywestmoreland",
+   "first": "Audrey",
+   "last": "Westmoreland",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1343.45,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "brookezaryczny",
+   "first": "Brooke",
+   "last": "Zaryczny",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "CPR",
+   "awards": [],
+   "startPR": {
+    "t": 1447.91,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "ellewetterlund",
+   "first": "Elle",
+   "last": "Wetterlund",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "SPR",
+   "awards": [],
+   "startPR": null
+  },
+  {
+   "id": "irisfinnegan",
+   "first": "Iris",
+   "last": "Finnegan",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "SPR / ROW SCA",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "SCA"
+    }
+   ],
+   "startPR": {
+    "t": 934.65,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "kendallfoster",
+   "first": "Kendall",
+   "last": "Foster",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "ROW YJ",
+   "awards": [
+    {
+     "type": "ROW",
+     "meet": "Yellow Jacket"
+    }
+   ],
+   "startPR": {
+    "t": 895.86,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "kaitlyndetandt",
+   "first": "Kaitlyn",
+   "last": "Detandt",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 922.39,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "hannahwatts",
+   "first": "Hannah",
+   "last": "Watts",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 921.44,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "bellamortura",
+   "first": "Bella",
+   "last": "Mortura",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 944.21,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "anslynklessens",
+   "first": "Anslyn",
+   "last": "Klessens",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1041.14,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "auroralewis",
+   "first": "Aurora",
+   "last": "Lewis",
+   "gender": "girls",
+   "grad": 2030,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 1081.01,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "isabellalawless",
+   "first": "Isabella",
+   "last": "Lawless",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1008.48,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "elizabethfolk",
+   "first": "Elizabeth",
+   "last": "Folk",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "SPR",
+   "awards": [],
+   "startPR": {
+    "t": 1207.62,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "adamilde",
+   "first": "Ada",
+   "last": "Milde",
+   "gender": "girls",
+   "grad": 2029,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1059.55,
+    "event": "3K"
+   }
+  },
+  {
+   "id": "janerichardson",
+   "first": "Jane",
+   "last": "Richardson",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1202.0,
+    "event": "5K"
+   }
+  },
+  {
+   "id": "londonsmith",
+   "first": "London",
+   "last": "Smith",
+   "gender": "girls",
+   "grad": 2028,
+   "note": "",
+   "awards": [],
+   "startPR": {
+    "t": 1261.06,
+    "event": "5K"
+   }
+  }
+ ],
+ "results": [
+  {
+   "a": "liammcbryde",
+   "m": "m1",
+   "event": "5K",
+   "t": 982.9,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m2",
+   "event": "5K",
+   "t": 1006.2,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m3",
+   "event": "5K",
+   "t": 975.81,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m4",
+   "event": "5K",
+   "t": 970.5,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m6",
+   "event": "5K",
+   "t": 968.99,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m9",
+   "event": "5K",
+   "t": 978.85,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m11",
+   "event": "5K",
+   "t": 958.29,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m17",
+   "event": "5K",
+   "t": 920.42,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m19",
+   "event": "5K",
+   "t": 957.7,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m21",
+   "event": "5K",
+   "t": 955.77,
+   "status": null
+  },
+  {
+   "a": "liammcbryde",
+   "m": "m22",
+   "event": "5K",
+   "t": 976.26,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m2",
+   "event": "5K",
+   "t": 1098.66,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m3",
+   "event": "5K",
+   "t": 1032.55,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m4",
+   "event": "5K",
+   "t": 1095.2,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m5",
+   "event": "5K",
+   "t": 992.67,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m6",
+   "event": "5K",
+   "t": 1040.78,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m9",
+   "event": "5K",
+   "t": 979.08,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m11",
+   "event": "5K",
+   "t": 1073.32,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m17",
+   "event": "5K",
+   "t": 913.35,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m19",
+   "event": "5K",
+   "t": 1008.3,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m21",
+   "event": "5K",
+   "t": 962.68,
+   "status": null
+  },
+  {
+   "a": "ryanmorris",
+   "m": "m22",
+   "event": "5K",
+   "t": 1000.48,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m1",
+   "event": "5K",
+   "t": 982.73,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m2",
+   "event": "5K",
+   "t": 1071.98,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m4",
+   "event": "5K",
+   "t": 1046.1,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m5",
+   "event": "5K",
+   "t": 969.22,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m6",
+   "event": "5K",
+   "t": 1024.66,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m9",
+   "event": "5K",
+   "t": 999.9,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m14",
+   "event": "5K",
+   "t": 967.96,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m19",
+   "event": "5K",
+   "t": 1006.4,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m21",
+   "event": "5K",
+   "t": 971.47,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m22",
+   "event": "5K",
+   "t": 1006.34,
+   "status": null
+  },
+  {
+   "a": "maxwellmilani",
+   "m": "m23",
+   "event": "5K",
+   "t": 1053.96,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m1",
+   "event": "5K",
+   "t": 1038.3,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m3",
+   "event": "5K",
+   "t": 1051.27,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m5",
+   "event": "5K",
+   "t": 1018.15,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m9",
+   "event": "5K",
+   "t": 1032.05,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m11",
+   "event": "5K",
+   "t": 1015.63,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m17",
+   "event": "5K",
+   "t": 964.36,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m19",
+   "event": "5K",
+   "t": 1018.6,
+   "status": null
+  },
+  {
+   "a": "jacksondunne",
+   "m": "m21",
+   "event": "5K",
+   "t": 986.61,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m1",
+   "event": "5K",
+   "t": 1049.08,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m2",
+   "event": "5K",
+   "t": 1107.64,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m3",
+   "event": "5K",
+   "t": 1111.9,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m4",
+   "event": "5K",
+   "t": 1093.9,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m5",
+   "event": "5K",
+   "t": 1018.11,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m6",
+   "event": "5K",
+   "t": 1071.05,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m9",
+   "event": "5K",
+   "t": 1041.22,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m11",
+   "event": "5K",
+   "t": 1015.25,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m14",
+   "event": "5K",
+   "t": 1018.89,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m17",
+   "event": "5K",
+   "t": 959.26,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m19",
+   "event": "5K",
+   "t": 1032.0,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m21",
+   "event": "5K",
+   "t": 990.94,
+   "status": null
+  },
+  {
+   "a": "griffinwenger",
+   "m": "m22",
+   "event": "5K",
+   "t": 1046.64,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m1",
+   "event": "5K",
+   "t": 1026.42,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m2",
+   "event": "5K",
+   "t": 1097.31,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m3",
+   "event": "5K",
+   "t": 1019.13,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m4",
+   "event": "5K",
+   "t": 1063.5,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m5",
+   "event": "5K",
+   "t": 992.05,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m6",
+   "event": "5K",
+   "t": 1019.94,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m9",
+   "event": "5K",
+   "t": 1029.45,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m11",
+   "event": "5K",
+   "t": 990.64,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m14",
+   "event": "5K",
+   "t": 998.15,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m17",
+   "event": "5K",
+   "t": 1057.3,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m19",
+   "event": "5K",
+   "t": 1086.0,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m21",
+   "event": "5K",
+   "t": 1006.71,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m22",
+   "event": "5K",
+   "t": 992.11,
+   "status": null
+  },
+  {
+   "a": "tylerwallace",
+   "m": "m23",
+   "event": "5K",
+   "t": 1108.95,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m1",
+   "event": "5K",
+   "t": 1051.48,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m2",
+   "event": "5K",
+   "t": 1159.15,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m3",
+   "event": "5K",
+   "t": 1052.49,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m4",
+   "event": "5K",
+   "t": 1132.2,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m5",
+   "event": "5K",
+   "t": 1013.29,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m6",
+   "event": "5K",
+   "t": 1117.56,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m9",
+   "event": "5K",
+   "t": 1009.25,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m11",
+   "event": "5K",
+   "t": 1016.66,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m14",
+   "event": "5K",
+   "t": 1095.14,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m17",
+   "event": "5K",
+   "t": 991.56,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m19",
+   "event": "5K",
+   "t": 1020.4,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m21",
+   "event": "5K",
+   "t": 1007.49,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m22",
+   "event": "5K",
+   "t": 1075.2,
+   "status": null
+  },
+  {
+   "a": "holdensanderson",
+   "m": "m23",
+   "event": "5K",
+   "t": 1093.32,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m1",
+   "event": "5K",
+   "t": 1161.43,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m3",
+   "event": "5K",
+   "t": 1125.54,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m4",
+   "event": "5K",
+   "t": 1161.7,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m5",
+   "event": "5K",
+   "t": 1080.28,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m6",
+   "event": "5K",
+   "t": 1123.91,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m7",
+   "event": "5K",
+   "t": 1109.76,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m13",
+   "event": "5K",
+   "t": 1048.58,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m14",
+   "event": "5K",
+   "t": 1037.39,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m17",
+   "event": "5K",
+   "t": 962.76,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m19",
+   "event": "5K",
+   "t": 1080.0,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m21",
+   "event": "5K",
+   "t": 1025.99,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m22",
+   "event": "5K",
+   "t": 1046.07,
+   "status": null
+  },
+  {
+   "a": "jabinhughey",
+   "m": "m23",
+   "event": "5K",
+   "t": 1085.82,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m1",
+   "event": "5K",
+   "t": 1158.82,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m3",
+   "event": "5K",
+   "t": 1168.07,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m5",
+   "event": "5K",
+   "t": 1078.47,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m7",
+   "event": "5K",
+   "t": 1159.39,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m11",
+   "event": "5K",
+   "t": 1103.59,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m17",
+   "event": "5K",
+   "t": 1043.43,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m19",
+   "event": "5K",
+   "t": 1079.6,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m21",
+   "event": "5K",
+   "t": 1059.67,
+   "status": null
+  },
+  {
+   "a": "braydentiernan",
+   "m": "m23",
+   "event": "5K",
+   "t": 1133.25,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m1",
+   "event": "5K",
+   "t": 1169.12,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m2",
+   "event": "5K",
+   "t": 1244.65,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m3",
+   "event": "5K",
+   "t": 1168.84,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m4",
+   "event": "5K",
+   "t": 1252.3,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m5",
+   "event": "5K",
+   "t": 1081.79,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m6",
+   "event": "5K",
+   "t": 1201.74,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m7",
+   "event": "5K",
+   "t": 1185.61,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m9",
+   "event": "5K",
+   "t": 1063.57,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m11",
+   "event": "5K",
+   "t": 1063.15,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m14",
+   "event": "5K",
+   "t": 1112.78,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m17",
+   "event": "5K",
+   "t": 1028.93,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m21",
+   "event": "5K",
+   "t": 1086.17,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m22",
+   "event": "5K",
+   "t": 1267.01,
+   "status": null
+  },
+  {
+   "a": "heywardsmith",
+   "m": "m23",
+   "event": "5K",
+   "t": 1149.65,
+   "status": null
+  },
+  {
+   "a": "connermoynihan",
+   "m": "m13",
+   "event": "5K",
+   "t": 1214.78,
+   "status": null
+  },
+  {
+   "a": "connermoynihan",
+   "m": "m17",
+   "event": "5K",
+   "t": 1114.14,
+   "status": null
+  },
+  {
+   "a": "connermoynihan",
+   "m": "m19",
+   "event": "5K",
+   "t": 1115.5,
+   "status": null
+  },
+  {
+   "a": "connermoynihan",
+   "m": "m21",
+   "event": "5K",
+   "t": 1106.24,
+   "status": null
+  },
+  {
+   "a": "connermoynihan",
+   "m": "m23",
+   "event": "5K",
+   "t": 1149.87,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m1",
+   "event": "5K",
+   "t": 1167.2,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m3",
+   "event": "5K",
+   "t": 1401.31,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m5",
+   "event": "5K",
+   "t": 1141.18,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m7",
+   "event": "5K",
+   "t": 1166.96,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m13",
+   "event": "5K",
+   "t": 1127.75,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m19",
+   "event": "5K",
+   "t": 1117.6,
+   "status": null
+  },
+  {
+   "a": "braxtonpeterson",
+   "m": "m21",
+   "event": "5K",
+   "t": 1110.33,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m1",
+   "event": "5K",
+   "t": 1218.1,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m3",
+   "event": "5K",
+   "t": 1230.66,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m5",
+   "event": "5K",
+   "t": 1185.28,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m7",
+   "event": "5K",
+   "t": 1208.98,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m13",
+   "event": "5K",
+   "t": 1177.85,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m17",
+   "event": "5K",
+   "t": 1092.35,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m19",
+   "event": "5K",
+   "t": 1115.3,
+   "status": null
+  },
+  {
+   "a": "gabrielhaldeman",
+   "m": "m21",
+   "event": "5K",
+   "t": 1134.91,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m1",
+   "event": "5K",
+   "t": 1294.07,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m2",
+   "event": "5K",
+   "t": 1313.81,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m3",
+   "event": "5K",
+   "t": 1317.22,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m4",
+   "event": "5K",
+   "t": 1279.8,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m5",
+   "event": "5K",
+   "t": 1240.9,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m6",
+   "event": "5K",
+   "t": 1283.36,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m7",
+   "event": "5K",
+   "t": 1350.21,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m13",
+   "event": "5K",
+   "t": 1250.19,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m14",
+   "event": "5K",
+   "t": 1261.51,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m17",
+   "event": "5K",
+   "t": 1168.85,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m19",
+   "event": "5K",
+   "t": 1230.0,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m21",
+   "event": "5K",
+   "t": 1201.51,
+   "status": null
+  },
+  {
+   "a": "mylesverploegen",
+   "m": "m22",
+   "event": "5K",
+   "t": 1242.77,
+   "status": null
+  },
+  {
+   "a": "camerondunne",
+   "m": "m1",
+   "event": "5K",
+   "t": 1233.67,
+   "status": null
+  },
+  {
+   "a": "camerondunne",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "camerondunne",
+   "m": "m21",
+   "event": "5K",
+   "t": 1215.59,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m1",
+   "event": "5K",
+   "t": 1227.27,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m3",
+   "event": "5K",
+   "t": 1245.74,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m5",
+   "event": "5K",
+   "t": 1202.06,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m7",
+   "event": "5K",
+   "t": 1490.24,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m13",
+   "event": "5K",
+   "t": 1209.54,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m17",
+   "event": "5K",
+   "t": 1143.6,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m19",
+   "event": "5K",
+   "t": 1225.4,
+   "status": null
+  },
+  {
+   "a": "parkermckay",
+   "m": "m21",
+   "event": "5K",
+   "t": 1227.09,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m1",
+   "event": "5K",
+   "t": 1457.73,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m2",
+   "event": "5K",
+   "t": 1339.19,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m3",
+   "event": "5K",
+   "t": 1428.03,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m4",
+   "event": "5K",
+   "t": 1388.6,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m5",
+   "event": "5K",
+   "t": 1275.23,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m6",
+   "event": "5K",
+   "t": 1308.08,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m7",
+   "event": "5K",
+   "t": 1375.73,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m13",
+   "event": "5K",
+   "t": 1379.23,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m14",
+   "event": "5K",
+   "t": 1266.9,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m17",
+   "event": "5K",
+   "t": 1197.44,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m19",
+   "event": "5K",
+   "t": 1288.1,
+   "status": null
+  },
+  {
+   "a": "henryinman",
+   "m": "m21",
+   "event": "5K",
+   "t": 1237.68,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m1",
+   "event": "3K",
+   "t": 732.31,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m3",
+   "event": "5K",
+   "t": 1449.86,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m5",
+   "event": "5K",
+   "t": 1316.64,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m7",
+   "event": "5K",
+   "t": 1483.12,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m13",
+   "event": "5K",
+   "t": 1318.71,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m17",
+   "event": "5K",
+   "t": 1200.41,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m19",
+   "event": "5K",
+   "t": 1251.6,
+   "status": null
+  },
+  {
+   "a": "lowensmith",
+   "m": "m21",
+   "event": "5K",
+   "t": 1255.61,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m1",
+   "event": "5K",
+   "t": 1386.81,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m2",
+   "event": "3K",
+   "t": 755.78,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m3",
+   "event": "5K",
+   "t": 1413.35,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m4",
+   "event": "5K",
+   "t": 1352.8,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m5",
+   "event": "5K",
+   "t": 1292.63,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m6",
+   "event": "5K",
+   "t": 1382.21,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m7",
+   "event": "5K",
+   "t": 1462.69,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m14",
+   "event": "5K",
+   "t": 1385.5,
+   "status": null
+  },
+  {
+   "a": "liambrockinton",
+   "m": "m17",
+   "event": "5K",
+   "t": 1241.98,
+   "status": null
+  },
+  {
+   "a": "benjihorst",
+   "m": "m5",
+   "event": "5K",
+   "t": 1302.55,
+   "status": null
+  },
+  {
+   "a": "benjihorst",
+   "m": "m7",
+   "event": "5K",
+   "t": 1425.94,
+   "status": null
+  },
+  {
+   "a": "benjihorst",
+   "m": "m13",
+   "event": "5K",
+   "t": 1352.64,
+   "status": null
+  },
+  {
+   "a": "benjihorst",
+   "m": "m17",
+   "event": "5K",
+   "t": 1271.64,
+   "status": null
+  },
+  {
+   "a": "griffinharris",
+   "m": "m1",
+   "event": "5K",
+   "t": 1330.72,
+   "status": null
+  },
+  {
+   "a": "griffinharris",
+   "m": "m3",
+   "event": "5K",
+   "t": 1433.37,
+   "status": null
+  },
+  {
+   "a": "griffinharris",
+   "m": "m5",
+   "event": "5K",
+   "t": 1335.27,
+   "status": null
+  },
+  {
+   "a": "griffinharris",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "griffinharris",
+   "m": "m17",
+   "event": "5K",
+   "t": 1334.76,
+   "status": null
+  },
+  {
+   "a": "kevinguerrero",
+   "m": "m1",
+   "event": "3K",
+   "t": 809.32,
+   "status": null
+  },
+  {
+   "a": "kevinguerrero",
+   "m": "m3",
+   "event": "5K",
+   "t": 1461.52,
+   "status": null
+  },
+  {
+   "a": "kevinguerrero",
+   "m": "m5",
+   "event": "5K",
+   "t": 1338.89,
+   "status": null
+  },
+  {
+   "a": "kevinguerrero",
+   "m": "m7",
+   "event": "5K",
+   "t": 1443.65,
+   "status": null
+  },
+  {
+   "a": "kevinguerrero",
+   "m": "m13",
+   "event": "5K",
+   "t": 1348.09,
+   "status": null
+  },
+  {
+   "a": "kevinguerrero",
+   "m": "m17",
+   "event": "5K",
+   "t": 1304.49,
+   "status": null
+  },
+  {
+   "a": "gabekinsman",
+   "m": "m1",
+   "event": "3K",
+   "t": 732.39,
+   "status": null
+  },
+  {
+   "a": "gabekinsman",
+   "m": "m3",
+   "event": "5K",
+   "t": 1488.78,
+   "status": null
+  },
+  {
+   "a": "gabekinsman",
+   "m": "m5",
+   "event": "5K",
+   "t": 1340.9,
+   "status": null
+  },
+  {
+   "a": "gabekinsman",
+   "m": "m7",
+   "event": "5K",
+   "t": 1469.98,
+   "status": null
+  },
+  {
+   "a": "gabekinsman",
+   "m": "m13",
+   "event": "5K",
+   "t": 1473.03,
+   "status": null
+  },
+  {
+   "a": "gabekinsman",
+   "m": "m17",
+   "event": "5K",
+   "t": 1333.92,
+   "status": null
+  },
+  {
+   "a": "graysmith",
+   "m": "m1",
+   "event": "3K",
+   "t": 819.64,
+   "status": null
+  },
+  {
+   "a": "graysmith",
+   "m": "m3",
+   "event": "5K",
+   "t": 1539.78,
+   "status": null
+  },
+  {
+   "a": "graysmith",
+   "m": "m5",
+   "event": "5K",
+   "t": 1390.0,
+   "status": null
+  },
+  {
+   "a": "graysmith",
+   "m": "m7",
+   "event": "5K",
+   "t": 1462.59,
+   "status": null
+  },
+  {
+   "a": "graysmith",
+   "m": "m13",
+   "event": "5K",
+   "t": 1410.29,
+   "status": null
+  },
+  {
+   "a": "hudsonwetterlund",
+   "m": "m1",
+   "event": "3K",
+   "t": 758.94,
+   "status": null
+  },
+  {
+   "a": "hudsonwetterlund",
+   "m": "m3",
+   "event": "5K",
+   "t": 1547.68,
+   "status": null
+  },
+  {
+   "a": "hudsonwetterlund",
+   "m": "m5",
+   "event": "5K",
+   "t": 1392.08,
+   "status": null
+  },
+  {
+   "a": "hudsonwetterlund",
+   "m": "m7",
+   "event": "5K",
+   "t": 1565.3,
+   "status": null
+  },
+  {
+   "a": "hudsonwetterlund",
+   "m": "m13",
+   "event": "5K",
+   "t": 1454.44,
+   "status": null
+  },
+  {
+   "a": "coleharrison",
+   "m": "m4",
+   "event": "5K",
+   "t": 1467.0,
+   "status": null
+  },
+  {
+   "a": "coleharrison",
+   "m": "m5",
+   "event": "5K",
+   "t": 1442.67,
+   "status": null
+  },
+  {
+   "a": "coleharrison",
+   "m": "m6",
+   "event": "5K",
+   "t": 1440.34,
+   "status": null
+  },
+  {
+   "a": "coleharrison",
+   "m": "m7",
+   "event": "5K",
+   "t": 1588.1,
+   "status": null
+  },
+  {
+   "a": "coleharrison",
+   "m": "m13",
+   "event": "5K",
+   "t": 1452.23,
+   "status": null
+  },
+  {
+   "a": "coleharrison",
+   "m": "m14",
+   "event": "5K",
+   "t": 1478.42,
+   "status": null
+  },
+  {
+   "a": "jeffreytownsend",
+   "m": "m1",
+   "event": "3K",
+   "t": 829.89,
+   "status": null
+  },
+  {
+   "a": "jeffreytownsend",
+   "m": "m3",
+   "event": "5K",
+   "t": 1734.6,
+   "status": null
+  },
+  {
+   "a": "jeffreytownsend",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "davidgraham",
+   "m": "m1",
+   "event": "3K",
+   "t": 847.26,
+   "status": null
+  },
+  {
+   "a": "davidgraham",
+   "m": "m2",
+   "event": "3K",
+   "t": 960.54,
+   "status": null
+  },
+  {
+   "a": "davidgraham",
+   "m": "m3",
+   "event": "5K",
+   "t": 1759.76,
+   "status": null
+  },
+  {
+   "a": "davidgraham",
+   "m": "m4",
+   "event": "5K",
+   "t": 1757.7,
+   "status": null
+  },
+  {
+   "a": "davidgraham",
+   "m": "m6",
+   "event": "5K",
+   "t": 1828.62,
+   "status": null
+  },
+  {
+   "a": "davidgraham",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "davidgraham",
+   "m": "m14",
+   "event": "5K",
+   "t": 1491.77,
+   "status": null
+  },
+  {
+   "a": "andrewweber",
+   "m": "m4",
+   "event": "5K",
+   "t": 1030.0,
+   "status": null
+  },
+  {
+   "a": "andrewweber",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "andrewweber",
+   "m": "m14",
+   "event": "5K",
+   "t": 976.91,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m1",
+   "event": "5K",
+   "t": 1195.18,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m2",
+   "event": "5K",
+   "t": 1238.1,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m3",
+   "event": "5K",
+   "t": 1215.38,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m4",
+   "event": "5K",
+   "t": 1185.18,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m5",
+   "event": "5K",
+   "t": 1132.23,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m9",
+   "event": "5K",
+   "t": 1171.22,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m11",
+   "event": "5K",
+   "t": 1144.05,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m14",
+   "event": "5K",
+   "t": 1124.33,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m17",
+   "event": "5K",
+   "t": 1062.47,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m19",
+   "event": "5K",
+   "t": 1185.8,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m21",
+   "event": "5K",
+   "t": 1110.18,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m22",
+   "event": "5K",
+   "t": 1154.79,
+   "status": null
+  },
+  {
+   "a": "allyhyman",
+   "m": "m23",
+   "event": "5K",
+   "t": 1255.85,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m4",
+   "event": "5K",
+   "t": 1197.7,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m9",
+   "event": "5K",
+   "t": 1160.57,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m11",
+   "event": "5K",
+   "t": 1176.98,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m14",
+   "event": "5K",
+   "t": 1123.78,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m17",
+   "event": "5K",
+   "t": 1084.97,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m19",
+   "event": "5K",
+   "t": 1185.8,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m21",
+   "event": "5K",
+   "t": 1110.64,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m22",
+   "event": "5K",
+   "t": 1159.87,
+   "status": null
+  },
+  {
+   "a": "ellahammon",
+   "m": "m23",
+   "event": "5K",
+   "t": 1255.91,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m1",
+   "event": "5K",
+   "t": 1225.95,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m2",
+   "event": "5K",
+   "t": 1311.85,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m3",
+   "event": "5K",
+   "t": 1226.81,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m4",
+   "event": "5K",
+   "t": 1298.2,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m5",
+   "event": "5K",
+   "t": 1172.93,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m6",
+   "event": "5K",
+   "t": 1272.87,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m9",
+   "event": "5K",
+   "t": 1225.49,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m11",
+   "event": "5K",
+   "t": 1181.8,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m14",
+   "event": "5K",
+   "t": 1196.73,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m17",
+   "event": "5K",
+   "t": 1118.84,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m19",
+   "event": "5K",
+   "t": 1253.3,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m21",
+   "event": "5K",
+   "t": 1144.4,
+   "status": null
+  },
+  {
+   "a": "bellamair",
+   "m": "m22",
+   "event": "5K",
+   "t": 1174.31,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m1",
+   "event": "5K",
+   "t": 1270.16,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m3",
+   "event": "5K",
+   "t": 1272.33,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m4",
+   "event": "5K",
+   "t": 1446.2,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m5",
+   "event": "5K",
+   "t": 1193.07,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m9",
+   "event": "5K",
+   "t": 1243.27,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m11",
+   "event": "5K",
+   "t": 1226.25,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m14",
+   "event": "5K",
+   "t": 1356.81,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m17",
+   "event": "5K",
+   "t": 1137.62,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m19",
+   "event": "5K",
+   "t": 1250.0,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m21",
+   "event": "5K",
+   "t": 1165.06,
+   "status": null
+  },
+  {
+   "a": "nataliedentler",
+   "m": "m22",
+   "event": "5K",
+   "t": 1289.42,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m1",
+   "event": "5K",
+   "t": 1282.59,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m3",
+   "event": "5K",
+   "t": 1321.03,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m4",
+   "event": "5K",
+   "t": 1494.4,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m5",
+   "event": "5K",
+   "t": 1259.5,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m9",
+   "event": "5K",
+   "t": 1282.95,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m11",
+   "event": "5K",
+   "t": 1246.66,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m17",
+   "event": "5K",
+   "t": 1171.52,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m19",
+   "event": "5K",
+   "t": 1263.7,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m21",
+   "event": "5K",
+   "t": 1190.3,
+   "status": null
+  },
+  {
+   "a": "adajennings",
+   "m": "m22",
+   "event": "5K",
+   "t": 1298.71,
+   "status": null
+  },
+  {
+   "a": "nelliemenk",
+   "m": "m13",
+   "event": "5K",
+   "t": 1314.6,
+   "status": null
+  },
+  {
+   "a": "nelliemenk",
+   "m": "m17",
+   "event": "5K",
+   "t": 1175.98,
+   "status": null
+  },
+  {
+   "a": "nelliemenk",
+   "m": "m19",
+   "event": "5K",
+   "t": 1250.1,
+   "status": null
+  },
+  {
+   "a": "nelliemenk",
+   "m": "m21",
+   "event": "5K",
+   "t": 1194.39,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m1",
+   "event": "5K",
+   "t": 1346.59,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m2",
+   "event": "5K",
+   "t": 1312.6,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m3",
+   "event": "5K",
+   "t": 1323.75,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m4",
+   "event": "5K",
+   "t": 1424.2,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m5",
+   "event": "5K",
+   "t": 1299.89,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m6",
+   "event": "5K",
+   "t": 1377.58,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m9",
+   "event": "5K",
+   "t": 1308.69,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m11",
+   "event": "5K",
+   "t": 1283.45,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m14",
+   "event": "5K",
+   "t": 1418.41,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m17",
+   "event": "5K",
+   "t": 1190.34,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m19",
+   "event": "5K",
+   "t": 1253.9,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m21",
+   "event": "5K",
+   "t": 1238.44,
+   "status": null
+  },
+  {
+   "a": "elianaparry",
+   "m": "m23",
+   "event": "5K",
+   "t": 1300.73,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m1",
+   "event": "5K",
+   "t": 1365.44,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m2",
+   "event": "5K",
+   "t": 1495.46,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m3",
+   "event": "5K",
+   "t": 1387.79,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m4",
+   "event": "5K",
+   "t": 1444.7,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m5",
+   "event": "5K",
+   "t": 1315.2,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m6",
+   "event": "5K",
+   "t": 1453.26,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m9",
+   "event": "5K",
+   "t": 1312.13,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m14",
+   "event": "5K",
+   "t": 1360.88,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m17",
+   "event": "5K",
+   "t": 1190.98,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m19",
+   "event": "5K",
+   "t": 1261.4,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m21",
+   "event": "5K",
+   "t": 1250.21,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m22",
+   "event": "5K",
+   "t": 1349.14,
+   "status": null
+  },
+  {
+   "a": "marlowmcgrane",
+   "m": "m23",
+   "event": "5K",
+   "t": 1299.79,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m1",
+   "event": "5K",
+   "t": 1429.93,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m3",
+   "event": "5K",
+   "t": 1444.41,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m5",
+   "event": "5K",
+   "t": 1340.18,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m7",
+   "event": "5K",
+   "t": 1453.74,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m9",
+   "event": "5K",
+   "t": 1375.2,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m13",
+   "event": "5K",
+   "t": 1318.22,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m17",
+   "event": "5K",
+   "t": 1264.54,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m19",
+   "event": "5K",
+   "t": 1321.7,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m21",
+   "event": "5K",
+   "t": 1261.48,
+   "status": null
+  },
+  {
+   "a": "mckinleynye",
+   "m": "m23",
+   "event": "5K",
+   "t": 1391.45,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m1",
+   "event": "5K",
+   "t": 1370.38,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m3",
+   "event": "5K",
+   "t": 1395.95,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m4",
+   "event": "5K",
+   "t": 1306.9,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m5",
+   "event": "5K",
+   "t": 1397.51,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m6",
+   "event": "5K",
+   "t": 1300.59,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m7",
+   "event": "5K",
+   "t": 1534.1,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m13",
+   "event": "5K",
+   "t": 1346.23,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m14",
+   "event": "5K",
+   "t": 1276.2,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m17",
+   "event": "5K",
+   "t": 1226.45,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m21",
+   "event": "5K",
+   "t": 1286.29,
+   "status": null
+  },
+  {
+   "a": "reesehouck",
+   "m": "m22",
+   "event": "5K",
+   "t": 1352.95,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m1",
+   "event": "3K",
+   "t": 780.84,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m3",
+   "event": "5K",
+   "t": 1468.68,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m5",
+   "event": "5K",
+   "t": 1355.36,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m7",
+   "event": "5K",
+   "t": 1436.58,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m13",
+   "event": "5K",
+   "t": 1369.87,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m17",
+   "event": "5K",
+   "t": 1241.98,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m19",
+   "event": "5K",
+   "t": 1305.8,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m21",
+   "event": "5K",
+   "t": 1287.59,
+   "status": null
+  },
+  {
+   "a": "kalinastrong",
+   "m": "m23",
+   "event": "5K",
+   "t": 1368.06,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m1",
+   "event": "5K",
+   "t": 1378.9,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m2",
+   "event": "5K",
+   "t": 1377.72,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m3",
+   "event": "5K",
+   "t": 1450.01,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m4",
+   "event": "5K",
+   "t": 1342.7,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m5",
+   "event": "5K",
+   "t": 1344.39,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m6",
+   "event": "5K",
+   "t": 1378.19,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m7",
+   "event": "5K",
+   "t": 1429.58,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m13",
+   "event": "5K",
+   "t": 1365.47,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m14",
+   "event": "5K",
+   "t": 1302.61,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m19",
+   "event": "5K",
+   "t": 1318.8,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m21",
+   "event": "5K",
+   "t": 1295.34,
+   "status": null
+  },
+  {
+   "a": "gracejohnson",
+   "m": "m22",
+   "event": "5K",
+   "t": 1319.53,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m1",
+   "event": "5K",
+   "t": 1363.1,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m2",
+   "event": "5K",
+   "t": 1439.4,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m3",
+   "event": "5K",
+   "t": 1380.45,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m4",
+   "event": "5K",
+   "t": 1385.5,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m5",
+   "event": "5K",
+   "t": 1297.51,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m6",
+   "event": "5K",
+   "t": 1435.1,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m9",
+   "event": "5K",
+   "t": 1326.86,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m11",
+   "event": "5K",
+   "t": 1296.96,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m14",
+   "event": "5K",
+   "t": 1295.21,
+   "status": null
+  },
+  {
+   "a": "emilywatts",
+   "m": "m21",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "emilywatts",
+   "m": "m22",
+   "event": "5K",
+   "t": 1295.34,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m1",
+   "event": "5K",
+   "t": 1381.32,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m2",
+   "event": "3K",
+   "t": 795.68,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m3",
+   "event": "5K",
+   "t": 1384.82,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m4",
+   "event": "5K",
+   "t": 1470.6,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m6",
+   "event": "5K",
+   "t": 1455.28,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m13",
+   "event": "5K",
+   "t": 1368.19,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m19",
+   "event": "5K",
+   "t": 1325.2,
+   "status": null
+  },
+  {
+   "a": "merynschell",
+   "m": "m21",
+   "event": "5K",
+   "t": null,
+   "status": "DNF"
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m1",
+   "event": "5K",
+   "t": 1524.96,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m2",
+   "event": "5K",
+   "t": 1513.07,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m3",
+   "event": "5K",
+   "t": 1498.36,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m4",
+   "event": "5K",
+   "t": 1503.2,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m5",
+   "event": "5K",
+   "t": 1382.91,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m6",
+   "event": "5K",
+   "t": 1529.43,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m7",
+   "event": "5K",
+   "t": 1473.67,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m13",
+   "event": "5K",
+   "t": 1383.64,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m17",
+   "event": "5K",
+   "t": 1294.86,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m19",
+   "event": "5K",
+   "t": 1332.9,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m21",
+   "event": "5K",
+   "t": 1375.52,
+   "status": null
+  },
+  {
+   "a": "bellasilletti",
+   "m": "m23",
+   "event": "5K",
+   "t": 1456.11,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m1",
+   "event": "5K",
+   "t": 1398.19,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m4",
+   "event": "5K",
+   "t": 1440.1,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m5",
+   "event": "5K",
+   "t": 1359.9,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m6",
+   "event": "5K",
+   "t": 1500.41,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m7",
+   "event": "5K",
+   "t": 1514.93,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m13",
+   "event": "5K",
+   "t": 1375.83,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m14",
+   "event": "5K",
+   "t": 1352.03,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m17",
+   "event": "5K",
+   "t": 1309.2,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m21",
+   "event": "5K",
+   "t": 1342.69,
+   "status": null
+  },
+  {
+   "a": "reaganhouck",
+   "m": "m22",
+   "event": "5K",
+   "t": 1352.95,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m1",
+   "event": "5K",
+   "t": 1531.72,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m2",
+   "event": "5K",
+   "t": 1654.61,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m3",
+   "event": "5K",
+   "t": 1582.29,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m4",
+   "event": "5K",
+   "t": 1604.2,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m5",
+   "event": "5K",
+   "t": 1456.67,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m6",
+   "event": "5K",
+   "t": 1644.53,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m7",
+   "event": "5K",
+   "t": 1518.67,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m13",
+   "event": "5K",
+   "t": 1448.26,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m14",
+   "event": "5K",
+   "t": 1417.31,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m17",
+   "event": "5K",
+   "t": 1322.91,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m19",
+   "event": "5K",
+   "t": 1346.8,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m21",
+   "event": "5K",
+   "t": 1464.25,
+   "status": null
+  },
+  {
+   "a": "nancorey",
+   "m": "m22",
+   "event": "5K",
+   "t": 1399.95,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m3",
+   "event": "5K",
+   "t": 1497.89,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m4",
+   "event": "5K",
+   "t": 1280.4,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m5",
+   "event": "5K",
+   "t": 1366.15,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m6",
+   "event": "5K",
+   "t": 1283.44,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m7",
+   "event": "5K",
+   "t": 1486.3,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m13",
+   "event": "5K",
+   "t": 1505.08,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m14",
+   "event": "5K",
+   "t": 1225.33,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m17",
+   "event": "5K",
+   "t": 1494.68,
+   "status": null
+  },
+  {
+   "a": "ellorysmith",
+   "m": "m22",
+   "event": "5K",
+   "t": 1245.27,
+   "status": null
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m2",
+   "event": "5K",
+   "t": 1429.13,
+   "status": null
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m4",
+   "event": "5K",
+   "t": 1444.7,
+   "status": null
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m5",
+   "event": "5K",
+   "t": 1414.89,
+   "status": null
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m6",
+   "event": "5K",
+   "t": 1459.03,
+   "status": null
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNF"
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m14",
+   "event": "5K",
+   "t": 1353.19,
+   "status": null
+  },
+  {
+   "a": "audreywestmoreland",
+   "m": "m22",
+   "event": "5K",
+   "t": 1343.45,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m4",
+   "event": "5K",
+   "t": 1519.9,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m6",
+   "event": "5K",
+   "t": 1555.54,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m7",
+   "event": "5K",
+   "t": 1515.83,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m13",
+   "event": "5K",
+   "t": 1431.5,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m14",
+   "event": "5K",
+   "t": 1461.36,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m16",
+   "event": "5K",
+   "t": 1483.02,
+   "status": null
+  },
+  {
+   "a": "brookezaryczny",
+   "m": "m22",
+   "event": "5K",
+   "t": 1447.91,
+   "status": null
+  },
+  {
+   "a": "ellewetterlund",
+   "m": "m7",
+   "event": "5K",
+   "t": 1593.6,
+   "status": null
+  },
+  {
+   "a": "ellewetterlund",
+   "m": "m13",
+   "event": "5K",
+   "t": 1448.33,
+   "status": null
+  },
+  {
+   "a": "ellewetterlund",
+   "m": "m14",
+   "event": "5K",
+   "t": 1398.0,
+   "status": null
+  },
+  {
+   "a": "ellewetterlund",
+   "m": "m17",
+   "event": "5K",
+   "t": 1356.05,
+   "status": null
+  },
+  {
+   "a": "ellewetterlund",
+   "m": "m19",
+   "event": "5K",
+   "t": 1432.2,
+   "status": null
+  },
+  {
+   "a": "irisfinnegan",
+   "m": "m1",
+   "event": "3K",
+   "t": 934.65,
+   "status": null
+  },
+  {
+   "a": "irisfinnegan",
+   "m": "m3",
+   "event": "5K",
+   "t": 1793.88,
+   "status": null
+  },
+  {
+   "a": "irisfinnegan",
+   "m": "m5",
+   "event": "5K",
+   "t": 1646.03,
+   "status": null
+  },
+  {
+   "a": "irisfinnegan",
+   "m": "m7",
+   "event": "5K",
+   "t": 1715.95,
+   "status": null
+  },
+  {
+   "a": "irisfinnegan",
+   "m": "m13",
+   "event": "5K",
+   "t": 1565.56,
+   "status": null
+  },
+  {
+   "a": "irisfinnegan",
+   "m": "m17",
+   "event": "5K",
+   "t": 1500.3,
+   "status": null
+  },
+  {
+   "a": "kendallfoster",
+   "m": "m1",
+   "event": "3K",
+   "t": 895.86,
+   "status": null
+  },
+  {
+   "a": "kendallfoster",
+   "m": "m3",
+   "event": "5K",
+   "t": 1742.25,
+   "status": null
+  },
+  {
+   "a": "kendallfoster",
+   "m": "m5",
+   "event": "5K",
+   "t": 1600.06,
+   "status": null
+  },
+  {
+   "a": "kendallfoster",
+   "m": "m7",
+   "event": "5K",
+   "t": 1698.1,
+   "status": null
+  },
+  {
+   "a": "kendallfoster",
+   "m": "m13",
+   "event": "5K",
+   "t": 1616.59,
+   "status": null
+  },
+  {
+   "a": "kendallfoster",
+   "m": "m17",
+   "event": "5K",
+   "t": 1438.04,
+   "status": null
+  },
+  {
+   "a": "kaitlyndetandt",
+   "m": "m1",
+   "event": "3K",
+   "t": 922.39,
+   "status": null
+  },
+  {
+   "a": "kaitlyndetandt",
+   "m": "m3",
+   "event": "5K",
+   "t": 2099.46,
+   "status": null
+  },
+  {
+   "a": "kaitlyndetandt",
+   "m": "m5",
+   "event": "5K",
+   "t": 1737.29,
+   "status": null
+  },
+  {
+   "a": "kaitlyndetandt",
+   "m": "m7",
+   "event": "5K",
+   "t": 1803.77,
+   "status": null
+  },
+  {
+   "a": "kaitlyndetandt",
+   "m": "m13",
+   "event": "5K",
+   "t": 1660.41,
+   "status": null
+  },
+  {
+   "a": "hannahwatts",
+   "m": "m1",
+   "event": "3K",
+   "t": 921.44,
+   "status": null
+  },
+  {
+   "a": "hannahwatts",
+   "m": "m3",
+   "event": "5K",
+   "t": 2081.69,
+   "status": null
+  },
+  {
+   "a": "hannahwatts",
+   "m": "m5",
+   "event": "5K",
+   "t": 1706.0,
+   "status": null
+  },
+  {
+   "a": "hannahwatts",
+   "m": "m7",
+   "event": "5K",
+   "t": 2008.88,
+   "status": null
+  },
+  {
+   "a": "hannahwatts",
+   "m": "m13",
+   "event": "5K",
+   "t": 1809.3,
+   "status": null
+  },
+  {
+   "a": "hannahwatts",
+   "m": "m17",
+   "event": "5K",
+   "t": 1520.24,
+   "status": null
+  },
+  {
+   "a": "bellamortura",
+   "m": "m1",
+   "event": "3K",
+   "t": 944.21,
+   "status": null
+  },
+  {
+   "a": "bellamortura",
+   "m": "m3",
+   "event": "5K",
+   "t": 2027.45,
+   "status": null
+  },
+  {
+   "a": "bellamortura",
+   "m": "m5",
+   "event": "5K",
+   "t": 1706.26,
+   "status": null
+  },
+  {
+   "a": "bellamortura",
+   "m": "m13",
+   "event": "5K",
+   "t": 1968.26,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m1",
+   "event": "3K",
+   "t": 1032.18,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m2",
+   "event": "3K",
+   "t": 1041.14,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m3",
+   "event": "5K",
+   "t": 1900.85,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m5",
+   "event": "5K",
+   "t": 1720.78,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m6",
+   "event": "5K",
+   "t": 2025.93,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m7",
+   "event": "5K",
+   "t": 1936.21,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m13",
+   "event": "5K",
+   "t": 1764.5,
+   "status": null
+  },
+  {
+   "a": "anslynklessens",
+   "m": "m17",
+   "event": "5K",
+   "t": 1678.05,
+   "status": null
+  },
+  {
+   "a": "auroralewis",
+   "m": "m1",
+   "event": "3K",
+   "t": 1081.01,
+   "status": null
+  },
+  {
+   "a": "auroralewis",
+   "m": "m3",
+   "event": "5K",
+   "t": 2050.89,
+   "status": null
+  },
+  {
+   "a": "auroralewis",
+   "m": "m5",
+   "event": "5K",
+   "t": 1761.45,
+   "status": null
+  },
+  {
+   "a": "auroralewis",
+   "m": "m13",
+   "event": "5K",
+   "t": 1756.62,
+   "status": null
+  },
+  {
+   "a": "auroralewis",
+   "m": "m17",
+   "event": "5K",
+   "t": 1826.12,
+   "status": null
+  },
+  {
+   "a": "isabellalawless",
+   "m": "m1",
+   "event": "3K",
+   "t": 1008.48,
+   "status": null
+  },
+  {
+   "a": "isabellalawless",
+   "m": "m3",
+   "event": "5K",
+   "t": 1857.71,
+   "status": null
+  },
+  {
+   "a": "isabellalawless",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "elizabethfolk",
+   "m": "m1",
+   "event": "3K",
+   "t": 1207.62,
+   "status": null
+  },
+  {
+   "a": "elizabethfolk",
+   "m": "m3",
+   "event": "5K",
+   "t": 2502.31,
+   "status": null
+  },
+  {
+   "a": "elizabethfolk",
+   "m": "m5",
+   "event": "5K",
+   "t": 2205.69,
+   "status": null
+  },
+  {
+   "a": "elizabethfolk",
+   "m": "m7",
+   "event": "3K",
+   "t": 1524.01,
+   "status": null
+  },
+  {
+   "a": "elizabethfolk",
+   "m": "m13",
+   "event": "5K",
+   "t": 2135.96,
+   "status": null
+  },
+  {
+   "a": "elizabethfolk",
+   "m": "m17",
+   "event": "5K",
+   "t": 1880.87,
+   "status": null
+  },
+  {
+   "a": "adamilde",
+   "m": "m1",
+   "event": "3K",
+   "t": 1059.55,
+   "status": null
+  },
+  {
+   "a": "adamilde",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "janerichardson",
+   "m": "m2",
+   "event": "5K",
+   "t": 1328.96,
+   "status": null
+  },
+  {
+   "a": "janerichardson",
+   "m": "m4",
+   "event": "5K",
+   "t": 1312.8,
+   "status": null
+  },
+  {
+   "a": "janerichardson",
+   "m": "m6",
+   "event": "5K",
+   "t": 1285.69,
+   "status": null
+  },
+  {
+   "a": "janerichardson",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "janerichardson",
+   "m": "m14",
+   "event": "5K",
+   "t": 1202.0,
+   "status": null
+  },
+  {
+   "a": "londonsmith",
+   "m": "m4",
+   "event": "5K",
+   "t": 1309.1,
+   "status": null
+  },
+  {
+   "a": "londonsmith",
+   "m": "m13",
+   "event": "5K",
+   "t": null,
+   "status": "DNR"
+  },
+  {
+   "a": "londonsmith",
+   "m": "m14",
+   "event": "5K",
+   "t": 1308.43,
+   "status": null
+  }
+ ],
+ "alltime": {
+  "boys": [
+   {
+    "t": 895.8,
+    "name": "Jackson Tuck",
+    "grad": 2026,
+    "meet": "The VA XC Showcase",
+    "place": 4,
+    "date": "2025-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 901.95,
+    "name": "Chappell Martin",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 1,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 912.2,
+    "name": "Beason Tuck",
+    "grad": 2026,
+    "meet": "SCHSL AAA State Championship",
+    "place": 2,
+    "date": "2025-11-15",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 925.0,
+    "name": "Micah Williams",
+    "grad": 2015,
+    "meet": "Greenville County Championships",
+    "place": 1,
+    "date": "2014-10-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 947.41,
+    "name": "Caleb Aikenhead",
+    "grad": 2029,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 8,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 952.49,
+    "name": "Jake Dentler",
+    "grad": 2023,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 4,
+    "date": "2022-10-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 967.48,
+    "name": "Adam Trusty",
+    "grad": 2022,
+    "meet": "Mike Moore Lake Murray Invitational - SCRunners XC Series",
+    "place": 15,
+    "date": "2019-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 967.96,
+    "name": "Maxwell Milani",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 15,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "maxwellmilani"
+   },
+   {
+    "t": 968.03,
+    "name": "Brandon Dugar",
+    "grad": 2021,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 11,
+    "date": "2020-09-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 970.3,
+    "name": "Maddox Bucher",
+    "grad": 2025,
+    "meet": "Great American XC Festival",
+    "place": 82,
+    "date": "2023-10-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 973.41,
+    "name": "Andrew Weber",
+    "grad": 2029,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 17,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": "andrewweber"
+   },
+   {
+    "t": 975.9,
+    "name": "Liam McBryde",
+    "grad": 2029,
+    "meet": "Eye Opener",
+    "place": 25,
+    "date": "2026-09-05",
+    "fast": false,
+    "athlete": "liammcbryde"
+   },
+   {
+    "t": 976.17,
+    "name": "Felex Mikhail",
+    "grad": 2025,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 20,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 979.08,
+    "name": "Ryan Morris",
+    "grad": 2029,
+    "meet": "Low Country Invitational",
+    "place": 5,
+    "date": "2026-09-26",
+    "fast": false,
+    "athlete": "ryanmorris"
+   },
+   {
+    "t": 985.3,
+    "name": "Avery Biggerstaff",
+    "grad": 2022,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 2,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 989.1,
+    "name": "Noah Connor",
+    "grad": 2024,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 14,
+    "date": "2021-10-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 989.92,
+    "name": "Clay Verploegen",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 31,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 992.05,
+    "name": "Tyler Wallace",
+    "grad": 2027,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 22,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "tylerwallace"
+   },
+   {
+    "t": 998.56,
+    "name": "Daniel Vera",
+    "grad": 2023,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 17,
+    "date": "2022-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1004.61,
+    "name": "Cooper Schell",
+    "grad": 2018,
+    "meet": "Greenville County Championships",
+    "place": 19,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1009.25,
+    "name": "Holden Sanderson",
+    "grad": 2029,
+    "meet": "Low Country Invitational",
+    "place": 17,
+    "date": "2026-09-26",
+    "fast": false,
+    "athlete": "holdensanderson"
+   },
+   {
+    "t": 1011.0,
+    "name": "Andrew Hill",
+    "grad": 2014,
+    "meet": "Greenville County",
+    "place": 23,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1012.0,
+    "name": "Jacob Hudson",
+    "grad": 2017,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 35,
+    "date": "2016-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1012.31,
+    "name": "Adam Smith",
+    "grad": 2021,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 28,
+    "date": "2020-09-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1015.0,
+    "name": "Seth Corey",
+    "grad": 2018,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 58,
+    "date": "2017-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1018.11,
+    "name": "Griffin Wenger",
+    "grad": 2028,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 35,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "griffinwenger"
+   },
+   {
+    "t": 1018.15,
+    "name": "Jackson Dunne",
+    "grad": 2028,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 36,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "jacksondunne"
+   },
+   {
+    "t": 1022.5,
+    "name": "Cian Brady",
+    "grad": 2022,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 11,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1023.47,
+    "name": "Benjamin Richardson",
+    "grad": 2026,
+    "meet": "Woodmont Invitational",
+    "place": 50,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1024.74,
+    "name": "Titus Shenton",
+    "grad": 2024,
+    "meet": "SCHSL AA State Championship",
+    "place": 13,
+    "date": "2023-11-11",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1027.4,
+    "name": "Seth Hammon",
+    "grad": 2024,
+    "meet": "Region 1-AA",
+    "place": 7,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1031.11,
+    "name": "Samuel Shoaf",
+    "grad": 2023,
+    "meet": "Region 1-AA",
+    "place": 9,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1033.72,
+    "name": "Luke Jennings",
+    "grad": 2024,
+    "meet": "Region 1-AA",
+    "place": 10,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1036.62,
+    "name": "James Page",
+    "grad": 2013,
+    "meet": "Sandhills Invitational",
+    "place": 22,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1036.97,
+    "name": "Allen Kuria",
+    "grad": 2021,
+    "meet": "Sandhills Invitational",
+    "place": 9,
+    "date": "2017-10-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1037.39,
+    "name": "Jabin Hughey",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 55,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "jabinhughey"
+   },
+   {
+    "t": 1039.11,
+    "name": "Austin Magera",
+    "grad": 2021,
+    "meet": "SCHSL State Championships",
+    "place": 16,
+    "date": "2018-11-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1039.91,
+    "name": "Tyndle Antley",
+    "grad": 2026,
+    "meet": "Starlight Run",
+    "place": 74,
+    "date": "2023-09-30",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1040.23,
+    "name": "Chandler Schell",
+    "grad": 2015,
+    "meet": "SCHSL State Championships",
+    "place": 7,
+    "date": "2014-11-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1044.66,
+    "name": "Pryor Lucas",
+    "grad": 2022,
+    "meet": "Woodmont Invitational",
+    "place": 14,
+    "date": "2020-09-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1045.0,
+    "name": "Ryan Hofmann",
+    "grad": 2016,
+    "meet": "SCHSL State Championships",
+    "place": 8,
+    "date": "2014-11-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1053.14,
+    "name": "Matthew Stiles",
+    "grad": 2016,
+    "meet": "Charter Challenge",
+    "place": 4,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1055.63,
+    "name": "Miles Pelton",
+    "grad": 2021,
+    "meet": "SCHSL State Championships",
+    "place": 19,
+    "date": "2018-11-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1056.17,
+    "name": "Stephen Homsher",
+    "grad": 2026,
+    "meet": "Region 1-AA",
+    "place": 15,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1057.3,
+    "name": "Matthew Garrett",
+    "grad": 2020,
+    "meet": "SCHSL State Championships",
+    "place": 20,
+    "date": "2019-11-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1059.3,
+    "name": "Christian Dunn",
+    "grad": 2017,
+    "meet": "SCHSL State Championships",
+    "place": 13,
+    "date": "2014-11-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1063.57,
+    "name": "Heyward Smith",
+    "grad": 2029,
+    "meet": "Low Country Invitational",
+    "place": 48,
+    "date": "2026-09-26",
+    "fast": false,
+    "athlete": "heywardsmith"
+   },
+   {
+    "t": 1067.7,
+    "name": "Tyler Wallace",
+    "grad": 2026,
+    "meet": "AA State Qualifier",
+    "place": 14,
+    "date": "2023-11-04",
+    "fast": false,
+    "athlete": "tylerwallace"
+   },
+   {
+    "t": 1068.74,
+    "name": "Grady Woods",
+    "grad": 2023,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 4,
+    "date": "2022-10-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1074.39,
+    "name": "Josh Corey",
+    "grad": 2022,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 8,
+    "date": "2020-09-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1078.47,
+    "name": "Brayden Tiernan",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 65,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "braydentiernan"
+   },
+   {
+    "t": 1080.2,
+    "name": "Carson Hill",
+    "grad": 2024,
+    "meet": "AA State Qualifier",
+    "place": 19,
+    "date": "2023-11-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1081.0,
+    "name": "Micah Broome",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 71,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1081.79,
+    "name": "Durkin Frans",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 9,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1082.7,
+    "name": "Zackery Hileman",
+    "grad": 2017,
+    "meet": "Disney Cross Country Classic presented by New Balance",
+    "place": 15,
+    "date": "2014-10-11",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1085.0,
+    "name": "Tyler Modica",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 69,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1086.01,
+    "name": "Moises Rainey",
+    "grad": 2021,
+    "meet": "SCHSL State Championships",
+    "place": 48,
+    "date": "2018-11-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1086.61,
+    "name": "Josiah Beaton",
+    "grad": 2022,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 51,
+    "date": "2021-10-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1087.83,
+    "name": "Easton Howard",
+    "grad": 2013,
+    "meet": "SCHSL State Championships",
+    "place": 18,
+    "date": "2012-11-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1088.95,
+    "name": "Matthew Streetman",
+    "grad": 2020,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 100,
+    "date": "2019-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1091.88,
+    "name": "Corentin Serbource",
+    "grad": 2019,
+    "meet": "Woodmont meet",
+    "place": 10,
+    "date": "2015-09-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1092.41,
+    "name": "Geoffrey Barnett",
+    "grad": 2014,
+    "meet": "SCHSL State Championships",
+    "place": 24,
+    "date": "2013-11-09",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1107.06,
+    "name": "Nicholas Watts",
+    "grad": 2020,
+    "meet": "Mike Moore Lake Murray Invitational - SCRunners XC Series",
+    "place": 163,
+    "date": "2019-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1114.0,
+    "name": "Eric Avalos",
+    "grad": 2016,
+    "meet": "Greenville County",
+    "place": 94,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1116.97,
+    "name": "Tucker Glass",
+    "grad": 2026,
+    "meet": "Woodmont Invitational",
+    "place": 11,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1123.0,
+    "name": "Nick Roberson",
+    "grad": 2016,
+    "meet": "Greenville County",
+    "place": 100,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1124.41,
+    "name": "Alex Giglotti",
+    "grad": 2017,
+    "meet": "Hare & Hounds Invitational (at McAlpine Park)",
+    "place": 52,
+    "date": "2014-09-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1124.8,
+    "name": "Zach Keener",
+    "grad": 2020,
+    "meet": "Trojan Invitational",
+    "place": 25,
+    "date": "2016-09-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1125.74,
+    "name": "Zachary Szkolnicki",
+    "grad": 2026,
+    "meet": "Starlight Invitational Run",
+    "place": 19,
+    "date": "2024-11-09",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1127.0,
+    "name": "Christian Boulton",
+    "grad": 2019,
+    "meet": "Sandhills Invitational",
+    "place": 32,
+    "date": "2015-10-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1128.59,
+    "name": "Nicholas Rojo",
+    "grad": 2024,
+    "meet": "Starlight Run",
+    "place": 22,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1131.15,
+    "name": "Austin Congreve",
+    "grad": 2020,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 28,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1132.42,
+    "name": "Cory Haynes",
+    "grad": 2016,
+    "meet": "Region 2-A",
+    "place": 37,
+    "date": "2014-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1133.0,
+    "name": "Ryan Abdelnabi",
+    "grad": 2012,
+    "meet": "Region 2-A",
+    "place": 15,
+    "date": "2011-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1136.58,
+    "name": "Ethan Spencer",
+    "grad": 2027,
+    "meet": "Yellow Jacket Cross Country Invitational",
+    "place": 82,
+    "date": "2025-09-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1136.81,
+    "name": "Jacob Mitchell",
+    "grad": 2022,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 20,
+    "date": "2021-10-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1137.64,
+    "name": "Derek Hofmann",
+    "grad": 2018,
+    "meet": "Landrum XC Grill-Master Open",
+    "place": 32,
+    "date": "2015-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1140.0,
+    "name": "Connor Hart",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 119,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1140.3,
+    "name": "Nathan Sigmon",
+    "grad": 2019,
+    "meet": "WNC Carnival",
+    "place": 20,
+    "date": "2016-08-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1141.18,
+    "name": "Braxton Peterson",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 18,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "braxtonpeterson"
+   },
+   {
+    "t": 1144.0,
+    "name": "Corey Wavle",
+    "grad": 2014,
+    "meet": "Greenville County",
+    "place": 88,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1144.93,
+    "name": "Alec Pryor",
+    "grad": 2022,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 47,
+    "date": "2020-09-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1145.35,
+    "name": "Kyan Sapko",
+    "grad": 2024,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 26,
+    "date": "2021-10-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1145.6,
+    "name": "Christopher Repshis",
+    "grad": 2026,
+    "meet": "Canned Food Drive 5K",
+    "place": 12,
+    "date": "2022-09-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1146.21,
+    "name": "Nick Papstein",
+    "grad": 2014,
+    "meet": "SCHSL State Championships",
+    "place": 40,
+    "date": "2013-11-09",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1147.56,
+    "name": "Felipe Rojo",
+    "grad": 2021,
+    "meet": "Sandhills Invitational",
+    "place": 54,
+    "date": "2017-10-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1150.97,
+    "name": "Jackson Buck",
+    "grad": 2024,
+    "meet": "Starlight Run",
+    "place": 26,
+    "date": "2020-10-17",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1154.0,
+    "name": "Will Farmer",
+    "grad": 2014,
+    "meet": "Greenville County",
+    "place": 116,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1154.0,
+    "name": "Justin Woodruff",
+    "grad": 2017,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 200,
+    "date": "2016-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1157.04,
+    "name": "Miller Pelton",
+    "grad": 2016,
+    "meet": "Charter Classic",
+    "place": 16,
+    "date": "2014-10-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1163.17,
+    "name": "Chay Denne",
+    "grad": 2018,
+    "meet": "Woodmont meet",
+    "place": 13,
+    "date": "2015-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1163.72,
+    "name": "Ethan Baab",
+    "grad": 2023,
+    "meet": "Woodmont Invitational",
+    "place": 36,
+    "date": "2020-09-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1165.0,
+    "name": "Holan Cartee",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 68,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1165.0,
+    "name": "Houston Osborne",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 121,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1166.0,
+    "name": "Jose Vera",
+    "grad": 2017,
+    "meet": "Sandhills Invitational",
+    "place": 64,
+    "date": "2015-10-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1169.66,
+    "name": "Wesley Bridges",
+    "grad": 2025,
+    "meet": "Canned Food Drive 5K",
+    "place": 51,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1169.85,
+    "name": "Roman Meilinger",
+    "grad": 2018,
+    "meet": "Sandhills Invitational",
+    "place": 66,
+    "date": "2017-10-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1170.04,
+    "name": "Aaron Sedler",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 49,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1173.98,
+    "name": "Harrison Kendrick",
+    "grad": 2015,
+    "meet": "Sandhills Invitational",
+    "place": 35,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1176.0,
+    "name": "Ronak Patel",
+    "grad": 2012,
+    "meet": "SCHSL State Championships",
+    "place": 56,
+    "date": "2010-11-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1177.0,
+    "name": "Ben Childs",
+    "grad": 2018,
+    "meet": "Greenville County",
+    "place": 73,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1179.8,
+    "name": "Brennan Aliers",
+    "grad": 2022,
+    "meet": "Woodmont Invitational",
+    "place": 19,
+    "date": "2018-09-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1182.98,
+    "name": "Austin Farkas",
+    "grad": 2019,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 54,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1185.28,
+    "name": "Gabriel Haldeman",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 34,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "gabrielhaldeman"
+   },
+   {
+    "t": 1185.8,
+    "name": "Gabe Nichol",
+    "grad": 2022,
+    "meet": "Eye Opener - part of the SCRunners XC Series",
+    "place": 34,
+    "date": "2019-09-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1187.0,
+    "name": "Asa Reini",
+    "grad": 2013,
+    "meet": "Greenville County",
+    "place": 111,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1187.64,
+    "name": "Jack Curtis",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 72,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1187.67,
+    "name": "Cole Schell",
+    "grad": 2021,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 52,
+    "date": "2019-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1188.0,
+    "name": "Douglas McCord",
+    "grad": 2015,
+    "meet": "Heritage Park Invitational",
+    "place": 84,
+    "date": "2011-10-15",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1188.03,
+    "name": "Jacob Spangler",
+    "grad": 2023,
+    "meet": "Canned Food Drive 5K",
+    "place": 16,
+    "date": "2022-09-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1192.5,
+    "name": "Jackson Bass",
+    "grad": 2022,
+    "meet": "WNC Cross Country Carnival",
+    "place": 62,
+    "date": "2019-08-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1193.0,
+    "name": "Marcus Bennett",
+    "grad": 2014,
+    "meet": "Greenville County",
+    "place": 40,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1193.0,
+    "name": "Phillip Hyman",
+    "grad": 2026,
+    "meet": "Nike Cross Nationals Southeast Regional",
+    "place": 155,
+    "date": "2025-11-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1195.0,
+    "name": "Jay Roberts",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 134,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1195.01,
+    "name": "Jeremiah Shaw",
+    "grad": 2027,
+    "meet": "Woodmont Invitational",
+    "place": 41,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1196.63,
+    "name": "Drake White",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 42,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1199.0,
+    "name": "Greg Bakos",
+    "grad": 2013,
+    "meet": "Greenville County",
+    "place": 47,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1199.0,
+    "name": "Steven Barrientos",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 95,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1202.06,
+    "name": "Parker McKay",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 48,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "parkermckay"
+   },
+   {
+    "t": 1204.0,
+    "name": "Angus McCord",
+    "grad": 2019,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 114,
+    "date": "2016-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1204.29,
+    "name": "Holden Osborne",
+    "grad": 2022,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 51,
+    "date": "2021-10-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1205.68,
+    "name": "Riley Rucci",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 90,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1205.7,
+    "name": "Jack Corey",
+    "grad": 2014,
+    "meet": "Charter Challenge",
+    "place": 33,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1206.32,
+    "name": "Jadon Vest",
+    "grad": 2027,
+    "meet": "Canned Food Drive 5K",
+    "place": 13,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1208.18,
+    "name": "Frankland Watts",
+    "grad": 2020,
+    "meet": "Greenville County Championships",
+    "place": 84,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1208.4,
+    "name": "Josiah Moeder",
+    "grad": 2020,
+    "meet": "Western NC Cross Country Carnival",
+    "place": 26,
+    "date": "2018-08-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1208.53,
+    "name": "Aaron Boone",
+    "grad": 2021,
+    "meet": "Starlight Run at the Reservation - part of the SCRunners XC Seri",
+    "place": 53,
+    "date": "2019-10-19",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1209.28,
+    "name": "Cole Ashley",
+    "grad": 2025,
+    "meet": "Starlight Run",
+    "place": 86,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1210.87,
+    "name": "Matthew Holton",
+    "grad": 2014,
+    "meet": "Sandhills Invitational",
+    "place": 135,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1213.5,
+    "name": "Will Kauffman",
+    "grad": 2025,
+    "meet": "Eye Opener",
+    "place": 58,
+    "date": "2024-09-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1222.7,
+    "name": "Jacob Trusty",
+    "grad": 2025,
+    "meet": "Starlight Run",
+    "place": 102,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1223.35,
+    "name": "Joe Durrell",
+    "grad": 2022,
+    "meet": "Starlight Run",
+    "place": 103,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1224.6,
+    "name": "Justin Matthews",
+    "grad": 2016,
+    "meet": "Charter Challenge",
+    "place": 37,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1226.06,
+    "name": "Jalen Drummond",
+    "grad": 2021,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 95,
+    "date": "2019-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1228.0,
+    "name": "Keith Valdivia",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 119,
+    "date": "2011-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1228.92,
+    "name": "Stephen Baucom",
+    "grad": 2017,
+    "meet": "Charter Challenge",
+    "place": 38,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1229.0,
+    "name": "Stephen Wavle",
+    "grad": 2017,
+    "meet": "Golden Strip Invitational",
+    "place": 35,
+    "date": "2014-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1230.0,
+    "name": "Daniel Axmann",
+    "grad": 2020,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 92,
+    "date": "2017-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1230.75,
+    "name": "Christian Short",
+    "grad": 2019,
+    "meet": "Woodmont meet",
+    "place": 19,
+    "date": "2015-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1233.67,
+    "name": "Cameron Dunne",
+    "grad": 2029,
+    "meet": "WNC Cross Country Carnival 25th",
+    "place": null,
+    "date": "2026-08-29",
+    "fast": false,
+    "athlete": "camerondunne"
+   },
+   {
+    "t": 1235.0,
+    "name": "Jack Gray",
+    "grad": 2013,
+    "meet": "SCHSL State Championships",
+    "place": 79,
+    "date": "2010-11-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1235.0,
+    "name": "Matthew Anderson",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 95,
+    "date": "2016-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1236.49,
+    "name": "Jax Ternes",
+    "grad": 2024,
+    "meet": "Starlight Run",
+    "place": 121,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1236.69,
+    "name": "Wilson Seppela",
+    "grad": 2022,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 109,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1237.2,
+    "name": "Liam Blackmon",
+    "grad": 2026,
+    "meet": "Eye Opener",
+    "place": 82,
+    "date": "2024-09-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1239.15,
+    "name": "Samuel Hawthorne",
+    "grad": 2026,
+    "meet": "Canned Food Drive 5K",
+    "place": 29,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1240.9,
+    "name": "Myles Verploegen",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 75,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "mylesverploegen"
+   },
+   {
+    "t": 1242.0,
+    "name": "Tristan Whitted",
+    "grad": 2016,
+    "meet": "Greenville County",
+    "place": 146,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1242.0,
+    "name": "Andrew Plybon",
+    "grad": 2020,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 115,
+    "date": "2017-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1245.0,
+    "name": "Jared Peck",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 143,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1246.41,
+    "name": "Jr Antici",
+    "grad": 2027,
+    "meet": "Canned Food Drive 5K",
+    "place": 33,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1247.0,
+    "name": "Thye DeForest",
+    "grad": 2019,
+    "meet": "Sandhills Invitational",
+    "place": 138,
+    "date": "2015-10-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1252.0,
+    "name": "Wes Dill",
+    "grad": 2014,
+    "meet": "Eye Opener",
+    "place": 84,
+    "date": "2010-09-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1253.78,
+    "name": "Noah Lamb",
+    "grad": 2016,
+    "meet": "Sandhills Invitational",
+    "place": 94,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1255.4,
+    "name": "Mason Lea",
+    "grad": 2023,
+    "meet": "Mike Moore Lake Murray Invitational - SCRunners XC Series",
+    "place": 116,
+    "date": "2019-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1258.49,
+    "name": "Z Otto",
+    "grad": 2024,
+    "meet": "Starlight Run",
+    "place": 139,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1262.14,
+    "name": "Jonathon Swanson",
+    "grad": 2015,
+    "meet": "Sandhills Invitational",
+    "place": 105,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1266.21,
+    "name": "Lee Harris",
+    "grad": 2018,
+    "meet": "Canned Food 5K",
+    "place": 93,
+    "date": "2014-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1266.9,
+    "name": "Henry Inman",
+    "grad": 2027,
+    "meet": "Woodmont Invitational",
+    "place": 88,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "henryinman"
+   },
+   {
+    "t": 1266.91,
+    "name": "Garrett Keasler",
+    "grad": 2014,
+    "meet": "Sandhills Invitational",
+    "place": 111,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1271.09,
+    "name": "Preston Hill",
+    "grad": 2021,
+    "meet": "FIGHT like Wyatt",
+    "place": 117,
+    "date": "2020-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1272.5,
+    "name": "Jackson Ramseur",
+    "grad": 2020,
+    "meet": "Woodmont Invitational",
+    "place": 46,
+    "date": "2018-09-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1276.0,
+    "name": "Austin Williams",
+    "grad": 2015,
+    "meet": "SCTCCCA Coaches Classic",
+    "place": 87,
+    "date": "2011-09-10",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1280.23,
+    "name": "Justin Horne",
+    "grad": 2028,
+    "meet": "SCA Invitational",
+    "place": 38,
+    "date": "2024-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1281.0,
+    "name": "Tommy Tramaglia",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 120,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1281.0,
+    "name": "Grayson Osborne",
+    "grad": 2018,
+    "meet": "Greenville County",
+    "place": 119,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1281.0,
+    "name": "Ronak Kiran Patel",
+    "grad": 2012,
+    "meet": "Christ Church meet",
+    "place": 46,
+    "date": "2011-10-11",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1283.84,
+    "name": "Cole Frazier",
+    "grad": 2017,
+    "meet": "Woodmont meet",
+    "place": 27,
+    "date": "2015-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1285.0,
+    "name": "Jose Tutman",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 128,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1285.0,
+    "name": "Sutton Kanipe",
+    "grad": 2017,
+    "meet": "Canned Food 5K",
+    "place": 158,
+    "date": "2016-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1292.63,
+    "name": "Liam Brockinton",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 122,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "liambrockinton"
+   },
+   {
+    "t": 1294.1,
+    "name": "Marc Baker",
+    "grad": 2027,
+    "meet": "WNC Cross Country Carnival",
+    "place": 28,
+    "date": "2023-08-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1296.0,
+    "name": "Gabriel Stoudemayer",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 171,
+    "date": "2016-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1297.42,
+    "name": "Samuel Oehrig",
+    "grad": 2022,
+    "meet": "Woodmont Invitational",
+    "place": 82,
+    "date": "2020-09-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1298.0,
+    "name": "Braedon Grissom",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 150,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1298.08,
+    "name": "Trevor Nelson",
+    "grad": 2020,
+    "meet": "Greenville County",
+    "place": 182,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1300.4,
+    "name": "Colton Wallace",
+    "grad": 2028,
+    "meet": "WNC Cross Country Carnival",
+    "place": 69,
+    "date": "2024-08-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1302.55,
+    "name": "Benji Horst",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 131,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "benjihorst"
+   },
+   {
+    "t": 1303.9,
+    "name": "Lance Pryor",
+    "grad": 2020,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 169,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1307.86,
+    "name": "Zachary Burton",
+    "grad": 2023,
+    "meet": "Starlight Run",
+    "place": 179,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1308.0,
+    "name": "Eben Carnahan",
+    "grad": 2017,
+    "meet": "Canned Food 5K",
+    "place": 159,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1316.0,
+    "name": "Blake Keasler",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 210,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1316.64,
+    "name": "Lowen Smith",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 139,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "lowensmith"
+   },
+   {
+    "t": 1317.0,
+    "name": "Jacob Hill",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 139,
+    "date": "2011-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1319.37,
+    "name": "Jared Pressley",
+    "grad": 2017,
+    "meet": "Charter Challenge",
+    "place": 45,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1322.21,
+    "name": "Sam Layton",
+    "grad": 2021,
+    "meet": "Fight Like Wyatt Invitational",
+    "place": 42,
+    "date": "2019-08-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1325.51,
+    "name": "Elijah Dunn",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 175,
+    "date": "2014-09-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1328.0,
+    "name": "Camden Bregg",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 142,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1329.0,
+    "name": "Nathan Nelson",
+    "grad": 2017,
+    "meet": "Blue Ridge meet",
+    "place": 22,
+    "date": "2016-09-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1330.72,
+    "name": "Griffin Harris",
+    "grad": 2029,
+    "meet": "WNC Cross Country Carnival 61st",
+    "place": null,
+    "date": "2026-08-29",
+    "fast": false,
+    "athlete": "griffinharris"
+   },
+   {
+    "t": 1338.89,
+    "name": "Kevin Guerrero",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 160,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "kevinguerrero"
+   },
+   {
+    "t": 1340.67,
+    "name": "Victor Carson",
+    "grad": 2019,
+    "meet": "Canned Food Drive 5K",
+    "place": 145,
+    "date": "2018-09-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1340.9,
+    "name": "Gabe Kinsman",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 162,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "gabekinsman"
+   },
+   {
+    "t": 1346.0,
+    "name": "Patrick Short",
+    "grad": 2017,
+    "meet": "Canned Food 5K",
+    "place": 184,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1346.0,
+    "name": "Luke Bartel",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 227,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1347.0,
+    "name": "Pierce Adams",
+    "grad": 2016,
+    "meet": "SCTCCCA Coaches Classic",
+    "place": 107,
+    "date": "2012-09-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1347.0,
+    "name": "Austin Modica",
+    "grad": 2018,
+    "meet": "Greenville County",
+    "place": 148,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1348.0,
+    "name": "Blake Bargar",
+    "grad": 2017,
+    "meet": "Greenville County Championships",
+    "place": 155,
+    "date": "2014-10-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1349.83,
+    "name": "Diego Jorge",
+    "grad": 2023,
+    "meet": "Region 1-AA",
+    "place": 51,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1352.12,
+    "name": "Hunter Janes",
+    "grad": 2020,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 224,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1356.0,
+    "name": "Nick Adams",
+    "grad": 2015,
+    "meet": "Heritage Park Invitational",
+    "place": 166,
+    "date": "2011-10-15",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1357.42,
+    "name": "Blue Poteat",
+    "grad": 2014,
+    "meet": "Sandhills Invitational",
+    "place": 159,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1362.0,
+    "name": "Noah Fraleigh",
+    "grad": 2016,
+    "meet": "Greenville County",
+    "place": 117,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1363.0,
+    "name": "Trey Bargar",
+    "grad": 2014,
+    "meet": "Eye Opener",
+    "place": 193,
+    "date": "2010-09-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1363.42,
+    "name": "Phillip Johnson",
+    "grad": 2014,
+    "meet": "Charter Challenge",
+    "place": 52,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1364.65,
+    "name": "Harrison Freeman",
+    "grad": 2020,
+    "meet": "Trojan Invitational",
+    "place": 86,
+    "date": "2016-09-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1368.0,
+    "name": "Noah Harvey",
+    "grad": 2021,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 301,
+    "date": "2017-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1378.79,
+    "name": "Yusef Robinson",
+    "grad": 2014,
+    "meet": "Sandhills Invitational",
+    "place": 180,
+    "date": "2013-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1389.0,
+    "name": "Asa Kareme King",
+    "grad": 2015,
+    "meet": "Region 2-A",
+    "place": 72,
+    "date": "2011-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1390.0,
+    "name": "Gray Smith",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 196,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "graysmith"
+   },
+   {
+    "t": 1392.08,
+    "name": "Hudson Wetterlund",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 199,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "hudsonwetterlund"
+   },
+   {
+    "t": 1394.41,
+    "name": "Jonathon Hill",
+    "grad": 2016,
+    "meet": "Charter Challenge",
+    "place": 41,
+    "date": "2015-10-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1396.73,
+    "name": "Dj Mills",
+    "grad": 2026,
+    "meet": "Starlight Run",
+    "place": 244,
+    "date": "2023-09-30",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1399.0,
+    "name": "Asa Daniel Reini",
+    "grad": 2013,
+    "meet": "Christ Church meet",
+    "place": 62,
+    "date": "2011-10-11",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1399.0,
+    "name": "Scott Gifford",
+    "grad": 2019,
+    "meet": "Sandhills Invitational",
+    "place": 277,
+    "date": "2015-10-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1403.25,
+    "name": "Chase Heatley",
+    "grad": 2029,
+    "meet": "Woodmont Invitational",
+    "place": 148,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1409.6,
+    "name": "Caleb Morton",
+    "grad": 2020,
+    "meet": "Canned Food 5K",
+    "place": 155,
+    "date": "2017-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1410.0,
+    "name": "Cole Harrison",
+    "grad": 2028,
+    "meet": "Hampton Park Home Meet",
+    "place": 55,
+    "date": "2025-09-11",
+    "fast": false,
+    "athlete": "coleharrison"
+   },
+   {
+    "t": 1415.17,
+    "name": "Ryan Reed",
+    "grad": 2020,
+    "meet": "Trojan Invitational",
+    "place": 109,
+    "date": "2016-09-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1417.84,
+    "name": "Dj Hillson",
+    "grad": 2017,
+    "meet": "Furman Classic - FEATURED EVENT",
+    "place": 147,
+    "date": "2013-09-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1418.92,
+    "name": "Ian Kaiser",
+    "grad": 2018,
+    "meet": "Landrum meet",
+    "place": 67,
+    "date": "2015-08-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1419.67,
+    "name": "Aidan McMahan",
+    "grad": 2020,
+    "meet": "Sandhills Invitational",
+    "place": 252,
+    "date": "2017-10-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1419.72,
+    "name": "Jackson Cowdrey",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 159,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1425.53,
+    "name": "Justin Paris",
+    "grad": 2014,
+    "meet": "SCSDB Eye Opener",
+    "place": 162,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1428.86,
+    "name": "Nick Scheidly",
+    "grad": 2016,
+    "meet": "Sandhills Invitational",
+    "place": 198,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1433.97,
+    "name": "Eli Stoudemayer",
+    "grad": 2020,
+    "meet": "Greenville County Championships",
+    "place": 225,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1439.62,
+    "name": "Blake Cowden",
+    "grad": 2016,
+    "meet": "Sandhills Invitational",
+    "place": 202,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1440.3,
+    "name": "Walker Dennis",
+    "grad": 2028,
+    "meet": "Eye Opener",
+    "place": 481,
+    "date": "2025-08-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1440.66,
+    "name": "Isaac Wetterlund",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 157,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1444.33,
+    "name": "Jared Fisher",
+    "grad": 2019,
+    "meet": "Eye Opener",
+    "place": 457,
+    "date": "2015-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1444.46,
+    "name": "Aidyn Coppins",
+    "grad": 2027,
+    "meet": "Canned Food Drive 5K",
+    "place": 89,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1449.07,
+    "name": "Patrick Cavanaugh",
+    "grad": 2021,
+    "meet": "Greenville County Championships",
+    "place": 234,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1453.89,
+    "name": "Bowen Dillard",
+    "grad": 2023,
+    "meet": "Fight Like Wyatt Invitational",
+    "place": 93,
+    "date": "2019-08-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1464.0,
+    "name": "Ryan Bartel",
+    "grad": 2016,
+    "meet": "Greenville County Championships",
+    "place": 199,
+    "date": "2014-10-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1467.17,
+    "name": "Blake White",
+    "grad": 2021,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 282,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1473.0,
+    "name": "Cayce Cowan",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 287,
+    "date": "2016-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1488.0,
+    "name": "Asa King",
+    "grad": 2013,
+    "meet": "Schlotzsky's Invitational",
+    "place": 43,
+    "date": "2011-10-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1491.77,
+    "name": "David Graham",
+    "grad": 2029,
+    "meet": "Woodmont Invitational",
+    "place": 171,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "davidgraham"
+   },
+   {
+    "t": 1496.9,
+    "name": "Ian Downs",
+    "grad": 2021,
+    "meet": "Greenville County Championships",
+    "place": 249,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1500.0,
+    "name": "Davis Leeke",
+    "grad": 2017,
+    "meet": "Eye Opener",
+    "place": 313,
+    "date": "2010-09-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1506.1,
+    "name": "Micah Moeder",
+    "grad": 2023,
+    "meet": "Eye Opener - part of the SCRunners XC Series",
+    "place": 529,
+    "date": "2019-09-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1522.57,
+    "name": "Jacob Chisholm",
+    "grad": 2023,
+    "meet": "Canned Food Drive",
+    "place": 213,
+    "date": "2020-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1522.89,
+    "name": "Harrison Fawcett",
+    "grad": 2027,
+    "meet": "Canned Food Drive 5K",
+    "place": 102,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1533.41,
+    "name": "Jeremiah Dunn",
+    "grad": 2023,
+    "meet": "Starlight Run at the Reservation - part of the SCRunners XC Seri",
+    "place": 243,
+    "date": "2019-10-19",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1550.0,
+    "name": "Alex Poteat",
+    "grad": 2014,
+    "meet": "Christ Church meet",
+    "place": 71,
+    "date": "2012-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1557.3,
+    "name": "Kaiden Ross",
+    "grad": 2025,
+    "meet": "Eye Opener",
+    "place": 405,
+    "date": "2021-09-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1558.9,
+    "name": "Phillip Pashchuk",
+    "grad": 2021,
+    "meet": "Eye Opener - part of the SCRunners XC Series",
+    "place": 584,
+    "date": "2019-09-14",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1564.43,
+    "name": "Allen Mahon",
+    "grad": 2015,
+    "meet": "Eastside meet",
+    "place": 74,
+    "date": "2011-09-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1565.11,
+    "name": "Will Eastergard",
+    "grad": 2014,
+    "meet": "SCSDB Eye Opener",
+    "place": 464,
+    "date": "2013-09-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1576.56,
+    "name": "Cooper McCoy",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 194,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1577.4,
+    "name": "Blake Bargorio",
+    "grad": 2015,
+    "meet": "WNC Carnival",
+    "place": 163,
+    "date": "2014-08-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1578.0,
+    "name": "Ian Bradbury",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 317,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1587.33,
+    "name": "Logan Bullock",
+    "grad": 2013,
+    "meet": "SCSDB Eye Opener",
+    "place": 290,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1589.06,
+    "name": "Louden Craig",
+    "grad": 2020,
+    "meet": "Mike Moore Lake Murray Invitational - SCRunners XC Series",
+    "place": 342,
+    "date": "2019-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1600.0,
+    "name": "Jackson All",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 170,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1631.37,
+    "name": "Jaime Lara",
+    "grad": 2013,
+    "meet": "Eastside meet",
+    "place": 79,
+    "date": "2011-09-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1704.54,
+    "name": "Ryan Hirt",
+    "grad": 2016,
+    "meet": "SCSDB Eye Opener",
+    "place": 342,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1734.6,
+    "name": "Jeffrey Townsend",
+    "grad": 2027,
+    "meet": "Eye Opener",
+    "place": 657,
+    "date": "2026-09-05",
+    "fast": false,
+    "athlete": "jeffreytownsend"
+   },
+   {
+    "t": 1743.0,
+    "name": "Mata Diedhiau",
+    "grad": 2016,
+    "meet": "Charter Classic",
+    "place": 43,
+    "date": "2014-10-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1747.76,
+    "name": "Jack Frazier",
+    "grad": 2023,
+    "meet": "Conquer the Quarry",
+    "place": 47,
+    "date": "2019-10-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1816.45,
+    "name": "Caleb Sedler",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 369,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1851.0,
+    "name": "Joshua Sua-Filo",
+    "grad": 2016,
+    "meet": "Christ Church meet",
+    "place": 87,
+    "date": "2012-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1967.0,
+    "name": "Christopher Langley",
+    "grad": 2016,
+    "meet": "Christ Church meet",
+    "place": 92,
+    "date": "2012-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2498.09,
+    "name": "Graham Finch",
+    "grad": 2024,
+    "meet": "Starlight Run",
+    "place": 208,
+    "date": "2022-10-15",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 2499.0,
+    "name": "Andrew McGee",
+    "grad": 2019,
+    "meet": "Canned Food Drive 5K",
+    "place": 215,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   }
+  ],
+  "girls": [
+   {
+    "t": 1091.4,
+    "name": "Morgan Summey",
+    "grad": 2019,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 2,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1107.2,
+    "name": "Hattie Jennings",
+    "grad": 2023,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 4,
+    "date": "2022-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1109.33,
+    "name": "Elizabeth Markwell",
+    "grad": 2025,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 5,
+    "date": "2022-10-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1109.57,
+    "name": "Sofia DiPasqua",
+    "grad": 2024,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 6,
+    "date": "2022-10-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1121.53,
+    "name": "Sierra Connor",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 5,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1123.78,
+    "name": "Ella Hammon",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 2,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "ellahammon"
+   },
+   {
+    "t": 1124.33,
+    "name": "Ally Hyman",
+    "grad": 2029,
+    "meet": "Woodmont Invitational",
+    "place": 3,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "allyhyman"
+   },
+   {
+    "t": 1135.99,
+    "name": "Lowndes Smith",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 7,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1156.3,
+    "name": "Lexie Shenton",
+    "grad": 2026,
+    "meet": "The VA XC Showcase",
+    "place": 102,
+    "date": "2025-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1160.64,
+    "name": "Leah Trusty",
+    "grad": 2020,
+    "meet": "Mike Moore Lake Murray Invitational - SCRunners XC Series",
+    "place": 21,
+    "date": "2019-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1163.56,
+    "name": "Aysia Cooper",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 21,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1172.93,
+    "name": "Bella Mair",
+    "grad": 2028,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 15,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "bellamair"
+   },
+   {
+    "t": 1174.6,
+    "name": "Lilla Norvell",
+    "grad": 2021,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 2,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1175.86,
+    "name": "Catherine Taylor",
+    "grad": 2023,
+    "meet": "Region 1-AA",
+    "place": 4,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1176.83,
+    "name": "Reese Houck",
+    "grad": 2027,
+    "meet": "Starlight Invitational Run",
+    "place": 7,
+    "date": "2024-11-09",
+    "fast": true,
+    "athlete": "reesehouck"
+   },
+   {
+    "t": 1188.82,
+    "name": "Tabi Robinson",
+    "grad": 2016,
+    "meet": "SCHSL State Championships",
+    "place": 8,
+    "date": "2014-11-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1193.07,
+    "name": "Natalie Dentler",
+    "grad": 2031,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 23,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "nataliedentler"
+   },
+   {
+    "t": 1193.33,
+    "name": "Lucy Smith",
+    "grad": 2025,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 23,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1194.0,
+    "name": "Tori Cooper",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 22,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1197.3,
+    "name": "Hayden Williams",
+    "grad": 2023,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 6,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1198.2,
+    "name": "Kelsey Smith",
+    "grad": 2023,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 7,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1200.65,
+    "name": "Landen Pruden",
+    "grad": 2026,
+    "meet": "Woodmont Invitational",
+    "place": 21,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1202.0,
+    "name": "Jane Richardson",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 23,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "janerichardson"
+   },
+   {
+    "t": 1202.9,
+    "name": "Sydney Dentler",
+    "grad": 2021,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 8,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1217.0,
+    "name": "Anna Dunn",
+    "grad": 2020,
+    "meet": "SCHSL State Championships",
+    "place": 5,
+    "date": "2017-11-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1217.75,
+    "name": "Evelyne Blough",
+    "grad": 2021,
+    "meet": "Woodmont Invitational",
+    "place": 6,
+    "date": "2020-09-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1217.9,
+    "name": "Lauren Hammon",
+    "grad": 2026,
+    "meet": "Woodmont Invitational",
+    "place": 28,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1221.48,
+    "name": "Alisa Parry",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 1,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1225.0,
+    "name": "Margo Norvell",
+    "grad": 2023,
+    "meet": "2020 A/AA State Qualifier",
+    "place": 10,
+    "date": "2020-10-31",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1225.22,
+    "name": "Samantha Hofmann",
+    "grad": 2014,
+    "meet": "Charter Challenge",
+    "place": 3,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1225.33,
+    "name": "Ellory Smith",
+    "grad": 2027,
+    "meet": "Woodmont Invitational",
+    "place": 29,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "ellorysmith"
+   },
+   {
+    "t": 1234.41,
+    "name": "Bree Smith",
+    "grad": 2023,
+    "meet": "Region 1-AA",
+    "place": 8,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1234.76,
+    "name": "Julina White",
+    "grad": 2021,
+    "meet": "SCHSL State Championships",
+    "place": 15,
+    "date": "2019-11-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1245.52,
+    "name": "Ashley Barker",
+    "grad": 2014,
+    "meet": "SCHSL State Championships",
+    "place": 12,
+    "date": "2013-11-09",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1247.91,
+    "name": "Alina Pashchuk",
+    "grad": 2020,
+    "meet": "Mike Moore Lake Murray Invitational - SCRunners XC Series",
+    "place": 66,
+    "date": "2019-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1253.38,
+    "name": "Ellianna Garzony",
+    "grad": 2023,
+    "meet": "Starlight Run",
+    "place": 3,
+    "date": "2020-10-17",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1254.19,
+    "name": "Charlotte Buff",
+    "grad": 2028,
+    "meet": "Starlight Invitational Run",
+    "place": 23,
+    "date": "2024-11-09",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1257.0,
+    "name": "Holly Houston",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 46,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1259.5,
+    "name": "Ada Jennings",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 42,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "adajennings"
+   },
+   {
+    "t": 1261.66,
+    "name": "London Smith",
+    "grad": 2028,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 46,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": "londonsmith"
+   },
+   {
+    "t": 1263.0,
+    "name": "Maddie Dentler",
+    "grad": 2018,
+    "meet": "SCHSL State Championships",
+    "place": 14,
+    "date": "2017-11-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1268.52,
+    "name": "Eliana Parry",
+    "grad": 2028,
+    "meet": "AAA State Qualifier",
+    "place": 16,
+    "date": "2024-11-15",
+    "fast": false,
+    "athlete": "elianaparry"
+   },
+   {
+    "t": 1269.0,
+    "name": "Jamie Bennett",
+    "grad": 2017,
+    "meet": "SCHSL State Championships",
+    "place": 22,
+    "date": "2016-11-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1274.0,
+    "name": "Jamie Kemp",
+    "grad": 2016,
+    "meet": "SCHSL State Championships",
+    "place": 16,
+    "date": "2015-11-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1274.23,
+    "name": "Haley Summey",
+    "grad": 2021,
+    "meet": "Greenville County Championships",
+    "place": 59,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1281.0,
+    "name": "Rebekah Johnstone",
+    "grad": 2018,
+    "meet": "Greenville County",
+    "place": 59,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1281.2,
+    "name": "Lyric Rains",
+    "grad": 2024,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 44,
+    "date": "2023-10-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1281.64,
+    "name": "Grace Johnson",
+    "grad": 2028,
+    "meet": "Region 3-AAA Championship",
+    "place": 2,
+    "date": "2024-10-26",
+    "fast": false,
+    "athlete": "gracejohnson"
+   },
+   {
+    "t": 1282.41,
+    "name": "Nora Finnegan",
+    "grad": 2021,
+    "meet": "FIGHT like Wyatt",
+    "place": 25,
+    "date": "2020-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1286.6,
+    "name": "Caroline Shoaf",
+    "grad": 2024,
+    "meet": "AA State Qualifier",
+    "place": 9,
+    "date": "2021-11-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1287.0,
+    "name": "Jacey Holombo",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 63,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1295.21,
+    "name": "Emily Watts",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 4,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "emilywatts"
+   },
+   {
+    "t": 1297.0,
+    "name": "Hannah Houston",
+    "grad": 2017,
+    "meet": "Greenville County",
+    "place": 73,
+    "date": "2015-10-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1300.74,
+    "name": "Emma Hoskins",
+    "grad": 2025,
+    "meet": "Starlight Run",
+    "place": 81,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1307.0,
+    "name": "Rebekah Johnston",
+    "grad": 2018,
+    "meet": "Canned Food 5K",
+    "place": 42,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1309.2,
+    "name": "Annalena Griffin",
+    "grad": 2020,
+    "meet": "SCHSL State Championships",
+    "place": 36,
+    "date": "2018-11-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1312.13,
+    "name": "Marlow McGrane",
+    "grad": 2029,
+    "meet": "Low Country Invitational",
+    "place": 52,
+    "date": "2026-09-26",
+    "fast": false,
+    "athlete": "marlowmcgrane"
+   },
+   {
+    "t": 1314.28,
+    "name": "Bella Silletti",
+    "grad": 2027,
+    "meet": "Starlight Invitational Run",
+    "place": 42,
+    "date": "2024-11-09",
+    "fast": true,
+    "athlete": "bellasilletti"
+   },
+   {
+    "t": 1320.0,
+    "name": "Kari Bradford",
+    "grad": 2015,
+    "meet": "SCHSL State Championships",
+    "place": 26,
+    "date": "2011-11-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1323.35,
+    "name": "Alex Johnson",
+    "grad": 2026,
+    "meet": "Region 1-AA",
+    "place": 19,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1323.78,
+    "name": "Olivia Kissinger",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 89,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1326.0,
+    "name": "Jessica Rhame",
+    "grad": 2012,
+    "meet": "Greenville County",
+    "place": 15,
+    "date": "2011-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1332.24,
+    "name": "Annie Martin",
+    "grad": 2027,
+    "meet": "Yellow Jacket Cross Country Invitational",
+    "place": 1,
+    "date": "2025-09-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1340.18,
+    "name": "McKinley Nye",
+    "grad": 2031,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 4,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "mckinleynye"
+   },
+   {
+    "t": 1343.45,
+    "name": "Audrey Westmoreland",
+    "grad": 2029,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 19,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": "audreywestmoreland"
+   },
+   {
+    "t": 1343.72,
+    "name": "Julia DiPasqua",
+    "grad": 2026,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 16,
+    "date": "2022-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1350.94,
+    "name": "Dalaney Hall",
+    "grad": 2028,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 21,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1352.03,
+    "name": "Reagan Houck",
+    "grad": 2029,
+    "meet": "Woodmont Invitational",
+    "place": 11,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": "reaganhouck"
+   },
+   {
+    "t": 1353.17,
+    "name": "Manuela Castro",
+    "grad": 2017,
+    "meet": "Charter Challenge",
+    "place": 12,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1355.36,
+    "name": "Kalina Strong",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 5,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "kalinastrong"
+   },
+   {
+    "t": 1356.71,
+    "name": "Sydney Fletcher",
+    "grad": 2022,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 18,
+    "date": "2020-09-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1358.0,
+    "name": "Jessica Elizabeth Rhame",
+    "grad": 2012,
+    "meet": "Christ Church meet",
+    "place": 23,
+    "date": "2011-10-11",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1358.0,
+    "name": "Madison Massengale-Roberts",
+    "grad": 2014,
+    "meet": "Furman Invitational",
+    "place": 88,
+    "date": "2011-10-08",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1359.3,
+    "name": "Alyssa Singh",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 18,
+    "date": "2023-10-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1365.31,
+    "name": "Bailey Bishop",
+    "grad": 2017,
+    "meet": "Charter Challenge",
+    "place": 13,
+    "date": "2013-10-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1377.98,
+    "name": "Amelia Hill",
+    "grad": 2025,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 15,
+    "date": "2024-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1378.65,
+    "name": "Elle Wetterlund",
+    "grad": 2028,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 31,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": "ellewetterlund"
+   },
+   {
+    "t": 1381.13,
+    "name": "Karmen Norvell",
+    "grad": 2025,
+    "meet": "Canned Food Drive 5K",
+    "place": 29,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1381.32,
+    "name": "Meryn Schell",
+    "grad": 2028,
+    "meet": "WNC Cross Country Carnival 55th",
+    "place": null,
+    "date": "2026-08-29",
+    "fast": false,
+    "athlete": "merynschell"
+   },
+   {
+    "t": 1384.0,
+    "name": "Madelynn Mathis",
+    "grad": 2019,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 247,
+    "date": "2017-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1385.57,
+    "name": "Carsyn Pryor",
+    "grad": 2024,
+    "meet": "Canned Food Drive 5K",
+    "place": 13,
+    "date": "2022-09-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1388.2,
+    "name": "Abigail Mills",
+    "grad": 2022,
+    "meet": "AA State Qualifier",
+    "place": 22,
+    "date": "2021-11-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1391.93,
+    "name": "Yianna Kyriacou",
+    "grad": 2014,
+    "meet": "SCSDB Eye Opener",
+    "place": 93,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1399.95,
+    "name": "Nan Corey",
+    "grad": 2028,
+    "meet": "Ed Boehmke Greenville County Cross Country Championships",
+    "place": 33,
+    "date": "2025-11-01",
+    "fast": false,
+    "athlete": "nancorey"
+   },
+   {
+    "t": 1401.45,
+    "name": "Emily Salvato",
+    "grad": 2025,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 26,
+    "date": "2022-10-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1402.0,
+    "name": "Makenna Hill",
+    "grad": 2018,
+    "meet": "Canned Food Drive 5K",
+    "place": 75,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1402.0,
+    "name": "Mandy Farmer",
+    "grad": 2018,
+    "meet": "Canned Food Drive 5K",
+    "place": 76,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1418.18,
+    "name": "Lucy Wavle",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 61,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1423.0,
+    "name": "Isabel Finnegan",
+    "grad": 2019,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 209,
+    "date": "2016-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1426.0,
+    "name": "Chloe Duncan",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 52,
+    "date": "2013-10-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1432.89,
+    "name": "Danika Seppala",
+    "grad": 2019,
+    "meet": "Greenville County Championships",
+    "place": 126,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1441.5,
+    "name": "Eliana Boone",
+    "grad": 2020,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 50,
+    "date": "2019-11-02",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1448.4,
+    "name": "Annika Mertens",
+    "grad": 2017,
+    "meet": "Region 2-A",
+    "place": 44,
+    "date": "2014-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1449.84,
+    "name": "Madison Custer",
+    "grad": 2027,
+    "meet": "Region 1 AA Championship",
+    "place": 20,
+    "date": "2023-10-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1458.0,
+    "name": "Sarah Claire Mullis",
+    "grad": 2019,
+    "meet": "Mike Moore Lake Murray Invitational",
+    "place": 100,
+    "date": "2016-09-17",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1458.0,
+    "name": "Nicole Hartin",
+    "grad": 2013,
+    "meet": "SCHSL State Championships",
+    "place": 46,
+    "date": "2010-11-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1458.0,
+    "name": "Emmy Roberts",
+    "grad": 2017,
+    "meet": "Canned Food Drive 5K",
+    "place": 99,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1465.33,
+    "name": "Meredith Gentry",
+    "grad": 2015,
+    "meet": "SCHSL State Championships",
+    "place": 43,
+    "date": "2012-11-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1474.34,
+    "name": "Kaylee Baker",
+    "grad": 2029,
+    "meet": "Woodmont Invitational",
+    "place": 45,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1479.4,
+    "name": "Sally Earle",
+    "grad": 2014,
+    "meet": "SCSDB Eye Opener",
+    "place": 135,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1483.0,
+    "name": "Malena Waters",
+    "grad": 2026,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 63,
+    "date": "2023-10-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1484.0,
+    "name": "Georgia Kaliope",
+    "grad": 2020,
+    "meet": "SCTCCCA Bob Jenkins Coaches Classic - FEATURED EVENT 97th P",
+    "place": null,
+    "date": "2016-09-10",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1484.44,
+    "name": "Katie Lea",
+    "grad": 2023,
+    "meet": "Region 1-AA",
+    "place": 37,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1488.05,
+    "name": "Molly Swartz",
+    "grad": 2023,
+    "meet": "Region 1-AA",
+    "place": 38,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1488.5,
+    "name": "Sarah MicKinkle",
+    "grad": 2020,
+    "meet": "WNC Cross Country Carnival",
+    "place": 11,
+    "date": "2019-08-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1491.18,
+    "name": "Juliet Campbell",
+    "grad": 2027,
+    "meet": "Woodmont Invitational",
+    "place": 53,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1493.0,
+    "name": "Heidi Fitch",
+    "grad": 2015,
+    "meet": "Region 2-A",
+    "place": 35,
+    "date": "2011-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1500.0,
+    "name": "Tori Bennett",
+    "grad": 2014,
+    "meet": "Greenville County",
+    "place": 103,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1502.0,
+    "name": "Nikki Carrilho",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 50,
+    "date": "2011-09-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1508.0,
+    "name": "Carrie Bailey",
+    "grad": 2018,
+    "meet": "WNC Carnival",
+    "place": 127,
+    "date": "2015-08-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1509.55,
+    "name": "Courtney Garrett",
+    "grad": 2021,
+    "meet": "Riverside IRMA Run",
+    "place": 119,
+    "date": "2017-09-09",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1515.83,
+    "name": "Brooke Zaryczny",
+    "grad": 2030,
+    "meet": "SCA Invitational 26th",
+    "place": null,
+    "date": "2026-09-18",
+    "fast": false,
+    "athlete": "brookezaryczny"
+   },
+   {
+    "t": 1519.0,
+    "name": "Laurel Williams",
+    "grad": 2017,
+    "meet": "Greenville County Championships",
+    "place": 81,
+    "date": "2014-10-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1519.78,
+    "name": "Ashley Vidovich",
+    "grad": 2015,
+    "meet": "Canned Food 5K",
+    "place": 62,
+    "date": "2014-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1525.0,
+    "name": "Kaia Cooper",
+    "grad": 2020,
+    "meet": "Canned Food 5K",
+    "place": 85,
+    "date": "2016-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1525.4,
+    "name": "Brylee Biggerstaff",
+    "grad": 2025,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 82,
+    "date": "2023-10-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1528.78,
+    "name": "Brooke Vidovich",
+    "grad": 2016,
+    "meet": "Canned Food 5K",
+    "place": 67,
+    "date": "2014-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1529.0,
+    "name": "Amity Hoffman",
+    "grad": 2016,
+    "meet": "Greenville County",
+    "place": 105,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1532.15,
+    "name": "Linh Watts",
+    "grad": 2028,
+    "meet": "Woodmont Invitational",
+    "place": 64,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1544.6,
+    "name": "Courtney Arndt",
+    "grad": 2014,
+    "meet": "SCSDB Eye Opener",
+    "place": 148,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1561.0,
+    "name": "Lucy Barrientos",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 133,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1578.97,
+    "name": "Gabi Laserna",
+    "grad": 2016,
+    "meet": "Canned Food 5K",
+    "place": 100,
+    "date": "2014-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1593.84,
+    "name": "Kate Earle",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 151,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1600.06,
+    "name": "Kendall Foster",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 98,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "kendallfoster"
+   },
+   {
+    "t": 1600.41,
+    "name": "Celia Long",
+    "grad": 2023,
+    "meet": "ICS Patriot Classic",
+    "place": 61,
+    "date": "2021-09-11",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1603.6,
+    "name": "Allison Pierce",
+    "grad": 2016,
+    "meet": "SCSDB Eye Opener",
+    "place": 152,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1606.22,
+    "name": "Holly Cannady",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 154,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1610.68,
+    "name": "Sophia Horne",
+    "grad": 2026,
+    "meet": "Yellow Jacket Cross Country Invitational",
+    "place": 61,
+    "date": "2025-09-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1617.0,
+    "name": "Megan Riddle",
+    "grad": 2016,
+    "meet": "Greenville County",
+    "place": 118,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1620.87,
+    "name": "Isabella Brockinton",
+    "grad": 2024,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 100,
+    "date": "2022-10-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1624.35,
+    "name": "Kajsa Mertens",
+    "grad": 2018,
+    "meet": "Canned Food 5K",
+    "place": 116,
+    "date": "2014-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1633.66,
+    "name": "Karen Stegall",
+    "grad": 2016,
+    "meet": "Canned Food 5K",
+    "place": 121,
+    "date": "2014-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1635.0,
+    "name": "Teresa Burt",
+    "grad": 2021,
+    "meet": "Woodmont Invitational",
+    "place": 37,
+    "date": "2018-09-29",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1638.42,
+    "name": "Peyton McCartney",
+    "grad": 2027,
+    "meet": "Canned Food Drive 5K",
+    "place": 28,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1646.03,
+    "name": "Iris Finnegan",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 111,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "irisfinnegan"
+   },
+   {
+    "t": 1661.0,
+    "name": "Anna Caroline Mos",
+    "grad": 2017,
+    "meet": "Canned Food Drive 5K",
+    "place": 158,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1662.42,
+    "name": "Caroline Furr",
+    "grad": 2025,
+    "meet": "Starlight Run",
+    "place": 135,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1675.0,
+    "name": "Elizabeth Pennington",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 86,
+    "date": "2012-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1676.29,
+    "name": "Chloe Shockling",
+    "grad": null,
+    "meet": "SCSDB Eye Opener",
+    "place": 158,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1676.39,
+    "name": "Emily Jennings",
+    "grad": 2019,
+    "meet": "Greenville County",
+    "place": 179,
+    "date": "2016-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1681.47,
+    "name": "Sophie Broome",
+    "grad": 2019,
+    "meet": "Greenville County Championships",
+    "place": 146,
+    "date": "2017-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1691.25,
+    "name": "Bea Brady",
+    "grad": 2026,
+    "meet": "Woodmont Invitational",
+    "place": 127,
+    "date": "2025-10-04",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1698.0,
+    "name": "Kaylee Sparrow",
+    "grad": 2018,
+    "meet": "Canned Food 5K",
+    "place": 182,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1706.0,
+    "name": "Hannah Watts",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 133,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "hannahwatts"
+   },
+   {
+    "t": 1706.26,
+    "name": "Bella Mortura",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 134,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "bellamortura"
+   },
+   {
+    "t": 1720.78,
+    "name": "Anslyn Klessens",
+    "grad": 2028,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 143,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "anslynklessens"
+   },
+   {
+    "t": 1724.0,
+    "name": "Kaitlyn Fretwurst",
+    "grad": 2015,
+    "meet": "Region 2-A",
+    "place": 50,
+    "date": "2011-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1724.21,
+    "name": "Olivia Rozsa",
+    "grad": 2026,
+    "meet": "Region 1-AA",
+    "place": 50,
+    "date": "2022-10-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1727.0,
+    "name": "Sarah Weaver",
+    "grad": 2014,
+    "meet": "SCHSL State Championships",
+    "place": 87,
+    "date": "2010-11-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1730.0,
+    "name": "Mata Diedhiou",
+    "grad": 2016,
+    "meet": "Golden Strip Invitational",
+    "place": 75,
+    "date": "2014-10-18",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1730.68,
+    "name": "Riley Poole",
+    "grad": 2029,
+    "meet": "SCA Invitational",
+    "place": 80,
+    "date": "2025-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1735.0,
+    "name": "Victoria Campbell",
+    "grad": 2015,
+    "meet": "SCA Invitational",
+    "place": 102,
+    "date": "2011-09-19",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1737.29,
+    "name": "Kaitlyn Detandt",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 149,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "kaitlyndetandt"
+   },
+   {
+    "t": 1740.0,
+    "name": "Kaylee Sherburne",
+    "grad": 2017,
+    "meet": "Canned Food Drive 5K",
+    "place": 172,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1740.71,
+    "name": "Bayleigh Weber",
+    "grad": 2025,
+    "meet": "Starlight Run",
+    "place": 160,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 1758.0,
+    "name": "Emily Alfakir",
+    "grad": 2013,
+    "meet": "Greenville County",
+    "place": 127,
+    "date": "2011-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1761.45,
+    "name": "Aurora Lewis",
+    "grad": 2030,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 156,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "auroralewis"
+   },
+   {
+    "t": 1762.31,
+    "name": "Sveja Anderson",
+    "grad": 2014,
+    "meet": "Sandhills Invitational",
+    "place": 118,
+    "date": "2012-10-13",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1767.0,
+    "name": "Nuala Dickson",
+    "grad": 2028,
+    "meet": "Eye Opener",
+    "place": 314,
+    "date": "2024-09-07",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1779.32,
+    "name": "Savannah Ingles",
+    "grad": null,
+    "meet": "SCSDB Eye Opener",
+    "place": 162,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1782.0,
+    "name": "Cassie Haynes",
+    "grad": 2018,
+    "meet": "Greenville County Championships",
+    "place": 159,
+    "date": "2014-10-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1809.22,
+    "name": "Abby Hawthorne",
+    "grad": 2025,
+    "meet": "2021 Landrum Grillmaster Invitational",
+    "place": 18,
+    "date": "2021-09-30",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1822.35,
+    "name": "Sydney Langley",
+    "grad": 2019,
+    "meet": "Woodmont meet",
+    "place": 27,
+    "date": "2015-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1826.79,
+    "name": "Ava Becker",
+    "grad": 2026,
+    "meet": "Canned Food Drive 5K",
+    "place": 62,
+    "date": "2023-09-27",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1847.42,
+    "name": "Giovanna Throckmorton",
+    "grad": 2023,
+    "meet": "Canned Food Drive 5K",
+    "place": 115,
+    "date": "2019-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1857.8,
+    "name": "Isabella Lawless",
+    "grad": 2028,
+    "meet": "Eye Opener",
+    "place": 247,
+    "date": "2026-09-05",
+    "fast": false,
+    "athlete": "isabellalawless"
+   },
+   {
+    "t": 1860.0,
+    "name": "Bekah Robinson",
+    "grad": 2019,
+    "meet": "Canned Food 5K",
+    "place": 217,
+    "date": "2015-09-23",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1862.87,
+    "name": "Lauren Stone",
+    "grad": 2015,
+    "meet": "Schlotzsky's Invitational",
+    "place": 17,
+    "date": "2011-10-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1863.72,
+    "name": "Rebekah Logan",
+    "grad": 2013,
+    "meet": "Christ Church meet",
+    "place": 40,
+    "date": "2012-09-05",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1872.0,
+    "name": "Kendall Miller",
+    "grad": 2015,
+    "meet": "Greenville County",
+    "place": 135,
+    "date": "2011-10-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1882.3,
+    "name": "Kaleigh Stoia",
+    "grad": 2022,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 206,
+    "date": "2018-10-20",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1888.93,
+    "name": "Paisely Brown",
+    "grad": 2028,
+    "meet": "SCA Invitational",
+    "place": 106,
+    "date": "2024-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1903.0,
+    "name": "Kelly McCord",
+    "grad": 2012,
+    "meet": "Canned Food Drive 5K",
+    "place": 136,
+    "date": "2011-09-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1920.38,
+    "name": "Tabitha Hawthorne",
+    "grad": 2028,
+    "meet": "SCA Invitational",
+    "place": 108,
+    "date": "2024-09-24",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1933.0,
+    "name": "Lindsey Sears",
+    "grad": 2014,
+    "meet": "SCHSL State Championships",
+    "place": 109,
+    "date": "2010-11-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1965.0,
+    "name": "Madison Adams",
+    "grad": 2017,
+    "meet": "Canned Food Drive 5K",
+    "place": 175,
+    "date": "2013-09-25",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1981.68,
+    "name": "Sierra Attridge",
+    "grad": 2016,
+    "meet": "SCSDB Eye Opener",
+    "place": 163,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1981.78,
+    "name": "Kayleigh Standard",
+    "grad": 2015,
+    "meet": "SCSDB Eye Opener",
+    "place": 164,
+    "date": "2012-09-01",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 1983.46,
+    "name": "Anna Stoudemayer",
+    "grad": 2024,
+    "meet": "Ed Boehmke Greenville County Championships",
+    "place": 63,
+    "date": "2020-10-03",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2003.21,
+    "name": "Kaylee Hawkins",
+    "grad": 2019,
+    "meet": "Woodmont meet",
+    "place": 29,
+    "date": "2015-09-16",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2021.0,
+    "name": "Sarah Doster",
+    "grad": 2020,
+    "meet": "Canned Food 5K",
+    "place": 232,
+    "date": "2016-09-21",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2084.0,
+    "name": "Shelby Sousa",
+    "grad": 2014,
+    "meet": "Schlotzsky's Invitational",
+    "place": 46,
+    "date": "2012-09-22",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2114.0,
+    "name": "Ashley Butler",
+    "grad": 2014,
+    "meet": "SCHSL State Championships",
+    "place": 115,
+    "date": "2010-11-06",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2194.25,
+    "name": "Chloe Allen",
+    "grad": 2024,
+    "meet": "Starlight Run",
+    "place": 224,
+    "date": "2021-10-16",
+    "fast": true,
+    "athlete": null
+   },
+   {
+    "t": 2205.69,
+    "name": "Elizabeth Folk",
+    "grad": 2029,
+    "meet": "Yellow Jacket Cross Country Invitational (FULL)",
+    "place": 211,
+    "date": "2026-09-12",
+    "fast": false,
+    "athlete": "elizabethfolk"
+   },
+   {
+    "t": 2284.1,
+    "name": "Kaydence Cunningham",
+    "grad": 2026,
+    "meet": "Canned Food Drive 5K",
+    "place": 101,
+    "date": "2022-09-28",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2353.74,
+    "name": "Olivia Jebens",
+    "grad": 2018,
+    "meet": "Landrum meet",
+    "place": 69,
+    "date": "2014-08-26",
+    "fast": false,
+    "athlete": null
+   },
+   {
+    "t": 2979.06,
+    "name": "Chloe Aikenhead",
+    "grad": 2027,
+    "meet": "Hillcrest Scrimmage",
+    "place": 37,
+    "date": "2023-08-12",
+    "fast": false,
+    "athlete": null
+   }
+  ]
+ },
+ "source": {
+  "season": "2026 Cross Country Stats - Copy for Weaver.xlsx",
+  "lists": "Copy of GMC lists - XC.xlsx"
+ }
+}

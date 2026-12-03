@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;background:#EEF3F6;font:15px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1C3664}
+.top{height:64px;background:#1C3664;display:flex;align-items:center;padding:0 32px;gap:36px;color:#fff}
+.brand{font:600 19px Oswald;letter-spacing:.06em;text-transform:uppercase}
+.tabs{display:flex;height:100%}.tabs a{display:flex;align-items:center;padding:4px 18px 0;font:500 15px Oswald;letter-spacing:.09em;text-transform:uppercase;color:#BFDFEF;border-bottom:4px solid transparent}.tabs a.on{color:#fff;border-color:#F1A42B}
+.band{background:#BFDFEF;padding:12px 32px;display:flex;gap:12px;align-items:center;border-bottom:1px solid #A9CFE4}
+.seg{display:flex;background:#fff;border:1px solid #9CC6DE;border-radius:8px;padding:3px}.seg b{padding:8px 16px;border-radius:6px;font:500 14px Oswald;letter-spacing:.08em;text-transform:uppercase;color:#2755A2}.seg b.on{background:#1C3664;color:#fff}
+.f{background:#fff;border:1px solid #9CC6DE;border-radius:8px;padding:5px 10px 6px;font-size:14px;min-width:150px}.f small{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#56616A;text-transform:uppercase}
+.board{margin:24px 32px;background:#1C3664;border-radius:10px;padding:20px 22px 16px;color:#fff;position:relative}
+.bh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.bh h1{font:600 28px Oswald;letter-spacing:.07em;text-transform:uppercase}
+.leg{display:flex;gap:18px;font-size:13px;color:#BFDFEF}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.axis,.p{display:grid;grid-template-columns:36px 190px 40px 92px 1fr 90px;gap:0 12px;align-items:center}
+.axis{padding:6px 16px;font:500 12px Oswald;letter-spacing:.12em;color:#79B6E0}
+.ticks{display:flex;justify-content:space-between}
+.p{min-height:46px;padding:0 16px;margin-bottom:6px;border-radius:3px;background:#BFDFEF;color:#1C3664;font:500 15px Oswald;letter-spacing:.05em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.p.jv{background:#E9EEF2}.p .g{color:#3A4855;font-weight:400}.p .t{font-weight:700}.p .n{font-weight:600}
+.rail{position:relative;height:20px}.rail:before{content:"";position:absolute;left:0;right:0;top:9px;border-top:1px solid #9CC6DE}
+.bar{position:absolute;top:6px;height:8px;background:#2755A2;border-radius:4px}
+.ring{position:absolute;top:3px;width:14px;height:14px;border:2px solid #1C3664;border-radius:50%;background:#fff;margin-left:-7px}
+.tk{position:absolute;top:2px;width:2px;height:16px;background:#56616A;margin-left:-1px}
+.dot{position:absolute;top:3px;width:14px;height:14px;border-radius:50%;background:#1C3664;margin-left:-7px}
+.gain{font:600 15px Helvetica,sans-serif;text-transform:none;letter-spacing:0;color:#1F6B3A;justify-self:end}
+.bracket{position:absolute;left:8px;top:126px;height:362px;border-left:3px solid #F1A42B}
+.btxt{position:absolute;left:-2px;top:300px;transform:rotate(-90deg);transform-origin:left top;font:600 11px Oswald;letter-spacing:.14em;color:#F1A42B}
+</style></head><body>
+<div class="top"><div class="brand">GMC Cross Country</div><div class="tabs"><a class="on">Season</a><a>Athletes</a><a>Meets</a><a>Records</a></div></div>
+<div class="band"><div class="seg"><b class="on">Boys</b><b>Girls</b></div><div class="f"><small>Event</small>5000m XC</div><div class="f"><small>Rank by</small>Recent form (best of last 3)</div><div class="f"><small>Gain from</small>Start PR and first race</div></div>
+<section class="board"><div class="bracket"></div>
+<div class="bh"><h1>Boys · progress 2026</h1><div class="leg"><span><i style="border:2px solid #fff"></i>Start PR</span><span><i style="background:#56616A;border-radius:0;width:2px"></i>First race</span><span><i style="background:#fff"></i>Season best</span></div></div>
+<div class="axis"><span>#</span><span>ATHLETE</span><span>CLASS</span><span>FORM</span><div class="ticks"><span>15:00</span><span>16:00</span><span>17:00</span><span>18:00</span><span>19:00</span><span>20:00</span></div><span style="text-align:right">GAIN</span></div>
+<div class="p"><span>1</span><span class="n">Ryan Morris</span><span class="g">'29</span><span class="t">15:13.35</span><div class="rail"><div class="bar" style="left:4%;width:24%"></div><div class="ring" style="left:28%"></div><div class="tk" style="left:44%"></div><div class="dot" style="left:4%"></div></div><span class="gain">−1:27.1</span></div>
+<div class="p"><span>2</span><span class="n">Liam McBryde</span><span class="g">'29</span><span class="t">15:20.42</span><div class="rail"><div class="bar" style="left:7%;width:13%"></div><div class="ring" style="left:20%"></div><div class="tk" style="left:28%"></div><div class="dot" style="left:7%"></div></div><span class="gain">−38.4</span></div>
+<div class="p"><span>3</span><span class="n">Griffin Wenger</span><span class="g">'28</span><span class="t">15:59.26</span><div class="rail"><div class="bar" style="left:20%;width:13%"></div><div class="ring" style="left:33%"></div><div class="tk" style="left:50%"></div><div class="dot" style="left:20%"></div></div><span class="gain">−59.6</span></div>
+<div class="p"><span>4</span><span class="n">Jackson Dunne</span><span class="g">'28</span><span class="t">16:04.36</span><div class="rail"><div class="bar" style="left:21%;width:25%"></div><div class="ring" style="left:46%"></div><div class="tk" style="left:46%"></div><div class="dot" style="left:21%"></div></div><span class="gain">−1:13.9</span></div>
+<div class="p"><span>5</span><span class="n">Maxwell Milani</span><span class="g">'28</span><span class="t">16:11.47</span><div class="rail"><div class="ring" style="left:22%"></div><div class="tk" style="left:28%"></div><div class="dot" style="left:23%"></div></div><span class="gain" style="color:#B8261C">+1.3</span></div>
+<div class="p"><span>6</span><span class="n">Tyler Wallace</span><span class="g">'27</span><span class="t">16:46.71</span><div class="rail"><div class="bar" style="left:30%;width:1%"></div><div class="ring" style="left:31%"></div><div class="tk" style="left:42%"></div><div class="dot" style="left:30%"></div></div><span class="gain">−1.5</span></div>
+<div class="p"><span>7</span><span class="n">Holden Sanderson</span><span class="g">'29</span><span class="t">16:47.49</span><div class="rail"><div class="bar" style="left:30%;width:20%"></div><div class="ring" style="left:50%"></div><div class="tk" style="left:50%"></div><div class="dot" style="left:30%"></div></div><span class="gain">−59.9</span></div>
+<div class="p jv"><span>8</span><span class="n">Jabin Hughey</span><span class="g">'28</span><span class="t">17:05.99</span><div class="rail"><div class="bar" style="left:21%;width:22%"></div><div class="ring" style="left:43%"></div><div class="tk" style="left:87%"></div><div class="dot" style="left:21%"></div></div><span class="gain">−1:14.6</span></div>
+<div class="p jv"><span>9</span><span class="n">Heyward Smith</span><span class="g">'29</span><span class="t">17:08.93</span><div class="rail"><div class="bar" style="left:43%;width:28%"></div><div class="ring" style="left:71%"></div><div class="tk" style="left:89%"></div><div class="dot" style="left:43%"></div></div><span class="gain">−1:23.9</span></div>
+<div class="p jv"><span>10</span><span class="n">Brayden Tiernan</span><span class="g">'29</span><span class="t">17:39.67</span><div class="rail"><div class="bar" style="left:48%;width:38%"></div><div class="ring" style="left:86%"></div><div class="tk" style="left:86%"></div><div class="dot" style="left:48%"></div></div><span class="gain">−1:55.4</span></div>
+</section></body></html>

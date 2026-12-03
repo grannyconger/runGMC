@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T17:40:01Z",
+  "title": "Design System: GMC Cross Country",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Plaque Navy",
+        "canonical": "#1C3664",
+        "tonalRamp": [
+          "#000825",
+          "#08214D",
+          "#264170",
+          "#466395",
+          "#6887BB",
+          "#8CACE2",
+          "#B4CFFD",
+          "#E6EFFE"
+        ]
+      },
+      "navy-hi": {
+        "role": "secondary",
+        "displayName": "Navy Lift",
+        "canonical": "#243F70",
+        "tonalRamp": [
+          "#000826",
+          "#08214F",
+          "#264172",
+          "#466397",
+          "#6786BD",
+          "#8BABE4",
+          "#B3CFFF",
+          "#E6EFFF"
+        ]
+      },
+      "royal": {
+        "role": "secondary",
+        "displayName": "Action Royal",
+        "canonical": "#2755A2",
+        "tonalRamp": [
+          "#000825",
+          "#032052",
+          "#0F3D88",
+          "#3261AF",
+          "#5485D6",
+          "#7DABF7",
+          "#B3CFFD",
+          "#E6EFFE"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Signal Sky",
+        "canonical": "#79B6E0",
+        "tonalRamp": [
+          "#000D18",
+          "#01273D",
+          "#0E4768",
+          "#2C6990",
+          "#518DB5",
+          "#76B3DD",
+          "#9ED5FC",
+          "#E0F1FE"
+        ]
+      },
+      "light": {
+        "role": "primary",
+        "displayName": "Lobby Light Blue",
+        "canonical": "#BFDFEF",
+        "tonalRamp": [
+          "#000D15",
+          "#0B2834",
+          "#2B4754",
+          "#4B6876",
+          "#6D8B9A",
+          "#91B0C0",
+          "#B4D3E3",
+          "#DBF3FF"
+        ]
+      },
+      "light-soft": {
+        "role": "neutral",
+        "displayName": "Light Wash",
+        "canonical": "#DCEDF6",
+        "tonalRamp": [
+          "#030D13",
+          "#19262D",
+          "#37454C",
+          "#57666E",
+          "#798991",
+          "#9EAEB6",
+          "#C0D1DA",
+          "#E1F2FB"
+        ]
+      },
+      "band-edge": {
+        "role": "neutral",
+        "displayName": "Band Edge",
+        "canonical": "#9CC6DE",
+        "tonalRamp": [
+          "#000D16",
+          "#032838",
+          "#20475B",
+          "#42697E",
+          "#648CA3",
+          "#88B1C9",
+          "#AAD5ED",
+          "#DEF2FE"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Silver Plate",
+        "canonical": "#E9EEF2",
+        "tonalRamp": [
+          "#080C0E",
+          "#212527",
+          "#3F4346",
+          "#606467",
+          "#82878A",
+          "#A7ABAF",
+          "#CACED2",
+          "#EAEFF3"
+        ]
+      },
+      "plate-hover": {
+        "role": "neutral",
+        "displayName": "Silver Plate Hover",
+        "canonical": "#F5F8FA",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#222426",
+          "#404344",
+          "#616465",
+          "#848688",
+          "#A8ABAD",
+          "#CBCED0",
+          "#ECEFF1"
+        ]
+      },
+      "light-hover": {
+        "role": "neutral",
+        "displayName": "Light Plate Hover",
+        "canonical": "#CFE7F3",
+        "tonalRamp": [
+          "#000D15",
+          "#142730",
+          "#32464F",
+          "#526771",
+          "#748A95",
+          "#98AFBA",
+          "#BAD2DE",
+          "#DDF3FD"
+        ]
+      },
+      "gold": {
+        "role": "tertiary",
+        "displayName": "Record Gold",
+        "canonical": "#F1A42B",
+        "tonalRamp": [
+          "#130900",
+          "#341F01",
+          "#5A3B0C",
+          "#86590F",
+          "#B3781A",
+          "#E59916",
+          "#FBC278",
+          "#FEEBD5"
+        ]
+      },
+      "gold-hover": {
+        "role": "tertiary",
+        "displayName": "Record Gold Hover",
+        "canonical": "#F4B14A",
+        "tonalRamp": [
+          "#130900",
+          "#331F00",
+          "#593C09",
+          "#855909",
+          "#B27912",
+          "#DE9C31",
+          "#FEC169",
+          "#FFEBD2"
+        ]
+      },
+      "fast-ink": {
+        "role": "neutral",
+        "displayName": "Fast-Course Umber",
+        "canonical": "#7A3F0C",
+        "tonalRamp": [
+          "#160700",
+          "#391B03",
+          "#663305",
+          "#8F5224",
+          "#B57548",
+          "#DC996C",
+          "#FDBE95",
+          "#FFEADD"
+        ]
+      },
+      "gain-green": {
+        "role": "neutral",
+        "displayName": "Gain Green",
+        "canonical": "#1F6B3A",
+        "tonalRamp": [
+          "#010F04",
+          "#052C13",
+          "#085026",
+          "#2A7443",
+          "#509965",
+          "#75BE88",
+          "#98E2AA",
+          "#C9FED4"
+        ]
+      },
+      "loss-red": {
+        "role": "neutral",
+        "displayName": "Loss Red",
+        "canonical": "#B8261C",
+        "tonalRamp": [
+          "#1E0101",
+          "#480603",
+          "#7F0A06",
+          "#B42218",
+          "#DF4E3F",
+          "#FA8373",
+          "#FDBBB0",
+          "#FFE9E5"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#3A4855",
+        "tonalRamp": [
+          "#030C16",
+          "#192531",
+          "#364451",
+          "#566573",
+          "#798897",
+          "#9DADBC",
+          "#BFD0E0",
+          "#E3F0FE"
+        ]
+      },
+      "gray": {
+        "role": "neutral",
+        "displayName": "Cool Gray",
+        "canonical": "#56616A",
+        "tonalRamp": [
+          "#050C13",
+          "#1C252D",
+          "#39444C",
+          "#5A656E",
+          "#7C8891",
+          "#A0ADB7",
+          "#C3D0DA",
+          "#E4F0FB"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "canonical": "#EEF3F6",
+        "tonalRamp": [
+          "#090C0E",
+          "#212527",
+          "#3F4345",
+          "#606466",
+          "#82878A",
+          "#A7ACAE",
+          "#CACED1",
+          "#EAEFF2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Panel Line",
+        "canonical": "#C9D6E0",
+        "tonalRamp": [
+          "#040C13",
+          "#1B252D",
+          "#39444C",
+          "#5A656E",
+          "#7C8891",
+          "#A0ADB6",
+          "#C3D0DA",
+          "#E3F1FB"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#424242",
+          "#636363",
+          "#868686",
+          "#ABABAB",
+          "#CECECE",
+          "#EEEEEE"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Board title; 22px on phones."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Side-panel titles."
+      },
+      "plate": {
+        "displayName": "Plate",
+        "purpose": "Engraved cells: rank, time, name, class. The one size in the stack."
+      },
+      "plate-copy": {
+        "displayName": "Plate Copy",
+        "purpose": "Meet and date cells inside a plate."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Top-bar tabs; 13px in the phone bottom bar."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, segments, role switch."
+      },
+      "column-head": {
+        "displayName": "Column Head",
+        "purpose": "Sky labels above the plate stack."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Blank-plate stamp tab; 10px floor."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default copy."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Panel descriptions, board notes, rail axis and legend."
+      },
+      "field-label": {
+        "displayName": "Field Label",
+        "purpose": "Uppercase label above each band field."
+      }
+    },
+    "shadows": [
+      {
+        "name": "toast-lift",
+        "value": "0 8px 24px rgba(16, 32, 60, .28)",
+        "purpose": "The toast only."
+      },
+      {
+        "name": "gold-ring",
+        "value": "0 0 0 2px #F1A42B",
+        "purpose": "Selected rail year; 3px in the engrave settle keyframe."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 0 0 2px #DCEDF6",
+        "purpose": "Band field focus halo, paired with a royal border."
+      },
+      {
+        "name": "switch-knob",
+        "value": "0 1px 2px rgba(0,0,0,.25)",
+        "purpose": "Toggle knob only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All system motion."
+      },
+      {
+        "name": "engrave-cut",
+        "value": "clip-path inset(0 100% 0 0) to inset(0) 750ms ease-out, +60ms per cell",
+        "purpose": "Letters sweep in left to right on a newly engraved plate. Removed under reduced motion."
+      },
+      {
+        "name": "engrave-settle",
+        "value": "900ms ease-out from white background with 3px gold ring",
+        "purpose": "The new plate settles into its stock. Removed under reduced motion."
+      },
+      {
+        "name": "flip-slide",
+        "value": "translateY(dy) to none, 600ms ease-out",
+        "purpose": "Plates below slide to their new slots. Skipped under reduced motion."
+      },
+      {
+        "name": "hover",
+        "value": "background 150ms",
+        "purpose": "Plate stock hover."
+      },
+      {
+        "name": "switch",
+        "value": "transform 250ms ease-out",
+        "purpose": "Toggle knob."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stacked",
+        "value": "1180px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Plate Stack",
+      "kind": "custom",
+      "refersTo": "plate",
+      "description": "The signature unit: a navy board with past (silver), current (light blue) and record (gold) plates, one 15px size throughout.",
+      "html": "<div class=\"ds-board\"><ol class=\"ds-stack\"><li class=\"ds-plate ds-record\"><span class=\"ds-rk\">1</span><span class=\"ds-tm\">18:11.40</span><span class=\"ds-nm\">Morgan Summey</span><span class=\"ds-gy\">'19</span><span class=\"ds-mt\">Greenville County Champs</span></li><li class=\"ds-plate ds-now\"><span class=\"ds-rk\">6</span><span class=\"ds-tm\">18:43.78</span><span class=\"ds-nm\">Ella Hammon</span><span class=\"ds-gy\">'28</span><span class=\"ds-mt\"><span class=\"ds-mn\">Woodmont Invitational</span><b class=\"ds-move\">&nbsp;· moving to #2</b></span></li><li class=\"ds-plate\"><span class=\"ds-rk\">8</span><span class=\"ds-tm\">18:55.99</span><span class=\"ds-nm\">Lowndes Smith</span><span class=\"ds-gy\">'26</span><span class=\"ds-mt\"><span class=\"ds-mn\">Starlight Invitational</span><b>&nbsp;· fast course</b></span></li></ol></div>",
+      "css": ".ds-board{background:var(--navy,#1C3664);border-radius:10px;padding:22px 22px 16px;color:#fff}.ds-stack{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}.ds-plate{display:grid;grid-template-columns:40px 86px minmax(140px,1fr) 40px minmax(180px,1.6fr);gap:0 12px;align-items:center;min-height:46px;padding:0 16px;border-radius:3px;background:#E9EEF2;color:#1C3664;font:500 15px/1.2 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.05em;text-transform:uppercase;font-variant-numeric:tabular-nums;cursor:pointer;transition:background .15s}.ds-plate:hover{background:#F5F8FA}.ds-plate:focus-visible{outline:3px solid #F1A42B;outline-offset:2px}.ds-plate.ds-now{background:#BFDFEF}.ds-plate.ds-now:hover{background:#CFE7F3}.ds-plate.ds-record{background:#F1A42B}.ds-plate.ds-record:hover{background:#F4B14A}.ds-rk{color:#3A4855}.ds-tm{font-weight:700}.ds-nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-gy{color:#3A4855;font-weight:400}.ds-record .ds-rk,.ds-record .ds-gy,.ds-record .ds-mt{color:#1C3664}.ds-mt{display:flex;min-width:0;font:400 15px/1.25 'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:none;letter-spacing:0;color:#3A4855;white-space:nowrap}.ds-mn{overflow:hidden;text-overflow:ellipsis;min-width:0}.ds-mt b{flex:none;font-weight:600;color:#7A3F0C}.ds-mt b.ds-move{color:#2755A2}"
+    },
+    {
+      "name": "Blank Plate",
+      "kind": "custom",
+      "refersTo": "plate-blank",
+      "description": "An unconfirmed mark waiting at its would-be rank, with its stamp tab and gold Engrave action.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-blank\"><span class=\"ds-stamp\">Unconfirmed · #1 if engraved</span><span class=\"ds-rk\" aria-hidden=\"true\">–</span><span class=\"ds-tm\">17:42.47</span><span class=\"ds-nm\">Ally Hyman</span><span class=\"ds-gy\">'29</span><span class=\"ds-mt\">Starlight<b>&nbsp;· fast course</b><b>&nbsp;· from #7</b></span><span><button class=\"ds-engrave\" type=\"button\"><svg viewBox=\"0 0 24 24\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20 14 10\"/><path d=\"m14 10 3-3 3 3-3 3z\"/><path d=\"M4 20h7\"/></svg>Engrave</button></span></div></div>",
+      "css": ".ds-board{background:#1C3664;border-radius:10px;padding:22px;color:#fff}.ds-blank{position:relative;margin-top:8px;display:grid;grid-template-columns:40px 86px minmax(120px,1fr) 40px minmax(180px,1.6fr) auto;gap:0 12px;align-items:center;min-height:52px;padding:0 10px 0 14px;border:2px dashed #79B6E0;border-radius:3px;color:#fff;font:500 15px/1.2 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.05em;text-transform:uppercase;font-variant-numeric:tabular-nums}.ds-stamp{position:absolute;top:-9px;left:12px;font:600 10px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.14em;color:#1C3664;background:#79B6E0;padding:3px 6px;border-radius:2px}.ds-rk{color:#79B6E0}.ds-tm{font-weight:700}.ds-nm{font-weight:600}.ds-gy{color:#BFDFEF;font-weight:400}.ds-mt{display:flex;font:400 15px/1.25 'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:none;letter-spacing:0;color:#BFDFEF;white-space:nowrap}.ds-mt b{color:#F1A42B;font-weight:600}.ds-engrave{display:inline-flex;align-items:center;gap:6px;border:0;cursor:pointer;background:#F1A42B;color:#1C3664;border-radius:5px;padding:8px 10px;font:600 13px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.1em;text-transform:uppercase}.ds-engrave:hover{background:#F6B957}.ds-engrave:focus-visible{outline:3px solid #F1A42B;outline-offset:2px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Full-width navy action at the foot of a panel, e.g. Engrave all.",
+      "html": "<button class=\"ds-btn\" type=\"button\">Engrave all 23</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;background:#1C3664;color:#fff;border:0;border-radius:7px;padding:12px 16px;cursor:pointer;font:500 14px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:background .15s}.ds-btn:hover{background:#2755A2}.ds-btn:focus-visible{outline:3px solid #2755A2;outline-offset:2px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outlined navy recovery action, e.g. Show the whole list.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Show the whole list</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#1C3664;border:1px solid #1C3664;border-radius:7px;padding:12px 16px;cursor:pointer;font:500 14px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.1em;text-transform:uppercase}.ds-btn-ghost:hover{background:#1C3664;color:#fff}.ds-btn-ghost:focus-visible{outline:3px solid #2755A2;outline-offset:2px}"
+    },
+    {
+      "name": "Small Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline-sm",
+      "description": "Per-row action in side panels, beside the royal rank badge.",
+      "html": "<span class=\"ds-go\"><span class=\"ds-would\">#1</span><button class=\"ds-small\" type=\"button\">Engrave</button></span>",
+      "css": ".ds-go{display:inline-flex;flex-direction:column;align-items:flex-end;gap:6px}.ds-would{font:600 13px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.06em;color:#fff;background:#2755A2;border-radius:4px;padding:6px 9px}.ds-small{border:1px solid #1C3664;background:#fff;color:#1C3664;border-radius:5px;padding:6px 10px;cursor:pointer;font:600 12px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.1em;text-transform:uppercase}.ds-small:hover{background:#1C3664;color:#fff}.ds-small:focus-visible{outline:3px solid #2755A2;outline-offset:2px}"
+    },
+    {
+      "name": "Band Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Labelled select or search box in the light-blue filter band.",
+      "html": "<div class=\"ds-band\"><div class=\"ds-field\"><label for=\"ds-q\">Find a runner</label><input id=\"ds-q\" type=\"search\" placeholder=\"Name\"></div></div>",
+      "css": ".ds-band{background:#BFDFEF;padding:12px 16px}.ds-field{display:inline-flex;flex-direction:column;gap:2px;background:#fff;border:1px solid #9CC6DE;border-radius:8px;padding:5px 10px 6px}.ds-field label{font:700 11px/1.4 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#56616A}.ds-field input{border:0;padding:0;background:transparent;font:14px 'Helvetica Neue',Helvetica,Arial,sans-serif;color:#1C3664;min-width:170px;outline:none}.ds-field input::placeholder{color:#6B7680}.ds-field:focus-within{border-color:#2755A2;box-shadow:0 0 0 2px #DCEDF6}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segmented",
+      "description": "Two-way choice in the band, e.g. Boys / Girls.",
+      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Team\"><button type=\"button\" aria-pressed=\"false\">Boys</button><button type=\"button\" aria-pressed=\"true\">Girls</button></div>",
+      "css": ".ds-seg{display:inline-flex;background:#fff;border:1px solid #9CC6DE;border-radius:8px;padding:3px}.ds-seg button{border:0;background:none;padding:8px 16px;border-radius:6px;cursor:pointer;font:500 14px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#2755A2}.ds-seg button:hover{background:#DCEDF6}.ds-seg button[aria-pressed=true]{background:#1C3664;color:#fff}.ds-seg button:focus-visible{outline:3px solid #2755A2;outline-offset:2px}"
+    },
+    {
+      "name": "Top Bar Tabs",
+      "kind": "nav",
+      "refersTo": "nav-tab",
+      "description": "Navy top bar tabs with the gold active rule; they move to a bottom bar on phones.",
+      "html": "<nav class=\"ds-top\" aria-label=\"Sections\"><a href=\"#\">Season</a><a href=\"#\">Athletes</a><a href=\"#\">Meets</a><a href=\"#\" aria-current=\"page\">Records</a></nav>",
+      "css": ".ds-top{display:flex;gap:2px;height:64px;background:#1C3664;padding:0 16px}.ds-top a{display:flex;align-items:center;padding:4px 18px 0;font:500 15px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#BFDFEF;text-decoration:none;border-bottom:4px solid transparent}.ds-top a:hover{color:#fff;background:#243F70}.ds-top a[aria-current=page]{color:#fff;border-bottom-color:#F1A42B}.ds-top a:focus-visible{outline:3px solid #F1A42B;outline-offset:-3px}"
+    },
+    {
+      "name": "Current Tag",
+      "kind": "chip",
+      "refersTo": "tag-current",
+      "description": "Stamp-style tag reinforcing current-runner stock; also carries Runner of the Week.",
+      "html": "<span class=\"ds-tag\">Current</span>",
+      "css": ".ds-tag{display:inline-block;font:600 11px/1 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:4px 6px;border-radius:2px;background:#1C3664;color:#fff}"
+    },
+    {
+      "name": "Side Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "White bordered panel beside or above the board.",
+      "html": "<section class=\"ds-panel\"><h2>Waiting to engrave</h2><p>2026 marks faster than the athlete's spot on the plaque.</p></section>",
+      "css": ".ds-panel{background:#fff;border:1px solid #C9D6E0;border-radius:10px;padding:18px 20px 20px;color:#1C3664;max-width:320px}.ds-panel h2{margin:0 0 4px;font:600 17px/1.2 \"Oswald\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;letter-spacing:.08em;text-transform:uppercase}.ds-panel p{margin:0;font:13px/1.4 'Helvetica Neue',Helvetica,Arial,sans-serif;color:#56616A}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Perpetual Plaque",
+    "overview": "The app is the trophy plaque in the school lobby. Every mark is a flat, sublimated aluminum plate on a navy board. Engraved Oswald capitals carry the athlete, and plain Helvetica carries the meet and date. A new mark does not slip into a table with a \"new\" badge. It waits as a dashed blank plate at its would-be rank until the coach engraves it, and the engraving is the one moment the system animates.\n\nThe world is dense, flat and literal. Rank is read from position, weight, case and plate stock, not from type size or decoration. Color comes straight from the GMC branding board: navy for the board and chrome, light blue for the filter band and current runners, royal for actions, and one gold plate for the record holder. Everything sits on a cool, pale ground, so the navy board reads as the object on the wall.\n\nRecords is the first surface. Season, Athletes and Meets are built later in the same shell, and they inherit this system: the navy top bar with tabs, the light-blue filter band, white side panels, and the plate as the unit for any ranked row.",
+    "keyCharacteristics": [
+      "Navy plaque board holding flat plates with a 6px gap and a 3px corner.",
+      "Plate stock encodes status: silver for past runners, light blue for current runners, gold for the single record plate, and a dashed outline for an unconfirmed mark.",
+      "Oswald engraved caps with tabular figures inside plates, and Helvetica for annotation copy.",
+      "One type size (15px) across the plate stack.",
+      "Stamped state labels that say exactly what is unconfirmed.",
+      "One signature motion: the engrave cut, plus a slide of the plates below."
+    ],
+    "rules": [
+      {
+        "name": "The One Gold Plate Rule",
+        "body": "Only the record holder's plate is gold, one per board. Gold elsewhere is for things the coach acts on (Engrave, the waiting hatch, selection), never for a second \"highlight\" row.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plate Stock Rule",
+        "body": "Status is the plate's stock, not a badge, stripe or icon: silver is a past runner, light blue a current runner, gold the record, and a dashed sky outline an unconfirmed mark. The small \"Current\" tag only reinforces the stock.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Size Stack Rule",
+        "body": "Every text cell in the plate stack is 15px. Rank is carried by weight, case and the single gold record plate, never by enlarging a row or a column. Tags and stamps are attachments to the plate, not plate text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Engraved / Printed Rule",
+        "body": "If it would be cut into the plate (rank, time, name, class), it is Oswald caps. If it is context (meet, date, annotation), it is Helvetica in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Meet Cell Rule",
+        "body": "Annotations after a meet name (\"· fast course\", \"· moving to #N\", \"· from #N\") never truncate. The meet name truncates first, with an ellipsis.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Plate Rule",
+        "body": "Plates and boards never cast shadows. A ring is a state (selected, just cut), not elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** render any ranked list on a future surface (Season, Athletes, Meets) as plates on a navy board, using one shared column template for the header and every plate.",
+      "**Do** keep every text cell in the plate stack at 15px, and carry rank with weight, case, position and the gold record plate.",
+      "**Do** put current runners on light-blue stock and past runners on silver.",
+      "**Do** show any unconfirmed value as a dashed sky blank plate, with a stamp stating its condition (\"Unconfirmed · #N if engraved\") and \"–\" in place of a rank.",
+      "**Do** keep meet annotations whole and truncate the meet name first.",
+      "**Do** use the gold focus ring on navy surfaces and the royal ring elsewhere (3px, 2px offset).",
+      "**Do** remove the slide and the cut under reduced motion, and keep the Undo toast.",
+      "**Do** move primary navigation to the bottom bar at 760px and below."
+    ],
+    "donts": [
+      "**Don't** make more than one plate gold on a board, or use gold to highlight a row for any other reason.",
+      "**Don't** add bevels, sheen, shading gradients, faux brushed metal or colored side-bars to plates. The diagonal gold hatch for \"waiting\" is a pattern, not shading, and stays.",
+      "**Don't** enlarge the record or top rows to signal rank.",
+      "**Don't** mark status with a \"new\" badge on a zebra table row. Status is the plate's stock or a blank plate.",
+      "**Don't** give plates or boards drop shadows. The only floating shadow belongs to the toast.",
+      "**Don't** use the dashed outline for anything except an unconfirmed mark.",
+      "**Don't** invent marks beyond the GMC seal, or take hex values from the branding board's printed codes where they disagree with the sampled swatches."
+    ]
+  }
+}

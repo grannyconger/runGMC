@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Records · GMC Cross Country</title>
+<meta name="theme-color" content="#1C3664">
+<link rel="icon" href="assets/gmc-seal.webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#records" aria-label="GMC Cross Country home">
+    <img src="assets/gmc-seal.webp" alt="" width="40" height="40">
+    <span><span class="gmc">GMC </span><b>Cross Country</b></span>
+  </a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#season" data-tab="season">Season</a>
+    <a href="#athletes" data-tab="athletes">Athletes</a>
+    <a href="#meets" data-tab="meets">Meets</a>
+    <a href="#records" data-tab="records">Records</a>
+  </nav>
+  <div class="role" role="group" aria-label="Viewing as">
+    <span class="role-label">Viewing as</span>
+    <button type="button" data-role="coach" aria-pressed="true">Coach</button>
+    <button type="button" data-role="team" aria-pressed="false">Team</button>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
